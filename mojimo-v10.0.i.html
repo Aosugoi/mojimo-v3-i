@@ -9,7 +9,7 @@ async function launch(){
  const response=await fetch('mojimo-v9.1.i.html',{cache:'default'});if(!response.ok)throw Error('Base game unavailable');
  let html=await response.text();const tail='<script>render();opening821.setReady();<'+'/script>';
  if(!html.includes(tail)||!html.includes('mojimo-voice910.i.js'))throw Error('Unexpected base version');
- html=html.replace(/9\.1\.i/g,'10.0.i').replace('src="mojimo-voice910.i.js"','src="mojimo-voice910.i.js?v=1001"').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"></head>').replace(tail,'<script src="mojimo-1000-curriculum.i.js"><'+'/script><script src="mojimo-1000.i.js?v=1001"><'+'/script>'+tail);
+ html=html.replace(/9\.1\.i/g,'10.0.i').replace('src="mojimo-voice910.i.js"','src="mojimo-voice910.i.js?v=1001"').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"></head>').replace(tail,'<script src="mojimo-1000-curriculum.i.js"><'+'/script><script src="mojimo-1000.i.js?v=1001"><'+'/script><script src="hanae-read-10.i.js?v=1010"><'+'/script>'+tail);
  document.open();document.write(html);document.close();
  }catch(e){status.textContent='The game could not finish loading. Check your connection and retry.';retry.hidden=false;console.error(e)}
 }
