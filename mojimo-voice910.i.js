@@ -52,3 +52,14 @@ const voice910PrevRender=render;render=function(){let result=voice910PrevRender(
 if(document.addEventListener){document.addEventListener('pointerdown',()=>{voice910.unlocked=true},{passive:true,capture:true});document.addEventListener('visibilitychange',()=>{if(document.hidden)voice910Stop()})}
 const title910=opening821.showTitle;opening821.showTitle=function(){voice910Stop();return title910()};
 history8111.unshift(['9.1.i',CH8111('Voice acting test','ボイス テスト','Uji pengisi suara'),[CH8111('Original Japanese character introductions and reusable recorded dialogue lines, voice studio, separate student and Mojimo volume, automatic recorded dialogue, and optional device study playback. Existing progress is unchanged. Not all dialogue is recorded.','キャラクターの こえ、ボイス スタジオ、こえの せってい。','Perkenalan dan dialog rekaman Jepang, studio suara, volume terpisah, dialog otomatis, dan suara belajar perangkat opsional. Tidak semua dialog direkam.')]]);
+
+/* Shared 9.1 / 10.0 daily VN layout patch; reuse the original painterly book asset. */
+const preNotebookTop911=artTop841;
+artTop841=function(d,times,day){
+  const previous=preNotebookTop911(d,times,day);
+  const label=esc(local84(l84('Mojimo notebook','モジモ ノート','Buku catatan Mojimo')));
+  const oldLabel='aria-label="'+esc(w841('bond'))+' '+d.bond+'"';
+  return previous.replace(artIcon841('paw'),artIcon841('book','notebook-shortcut911'))
+    .replace(oldLabel,'aria-label="'+label+' · '+esc(w841('bond'))+' '+d.bond+'" title="'+label+'"');
+};
+history8111.unshift(['UI hotfix',CH8111('Compact conversations & notebook shortcut','かいわと ノート','Percakapan dan catatan'),[CH8111('Dialogue now fits its content, choices and listening controls stay separate, and the notebook shortcut replaces the paw without losing the bond count.','かいわと こたえを かさねない。ノートの アイコン。','Dialog lebih ringkas, pilihan tetap terlihat, ikon buku catatan menggantikan jejak kaki.')]]); 
