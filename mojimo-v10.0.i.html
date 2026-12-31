@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mojimo Academy · 10.0.i Test</title>
+<style>html,body{height:100%;margin:0;background:#193b38;color:#f6e7cc;font-family:Georgia,serif}body{display:grid;place-items:center}.loading{max-width:28rem;margin:1rem;padding:2rem;text-align:center;border:1px solid #b89a65;background:#24423d}h1{font-weight:normal;font-size:clamp(25px,5vw,44px);margin:0 0 1rem}p{font:16px/1.5 system-ui}a{color:#f3d4a2}button{background:#e9d8b7;color:#243d37;border:1px solid #bd9f64;padding:.65rem 1rem;border-radius:.3rem;font:16px system-ui;cursor:pointer}</style></head>
+<body><main class="loading"><h1>✿ Mojimo Academy</h1><p id="status" role="status">Preparing the 10.0 test…</p><button id="retry" hidden onclick="launch()">Retry</button><p><a href="mojimo-v9.1.i.html">Return to 9.1 test</a></p></main>
+<script>
+async function launch(){
+ const status=document.getElementById('status'),retry=document.getElementById('retry');retry.hidden=true;status.textContent='Preparing the 10.0 test…';
+ try{
+ const response=await fetch('mojimo-v9.1.i.html',{cache:'default'});if(!response.ok)throw Error('Base game unavailable');
+ let html=await response.text();const tail='<script>render();opening821.setReady();<'+'/script>';
+ if(!html.includes(tail)||!html.includes('mojimo-voice910.i.js'))throw Error('Unexpected base version');
+ html=html.replace(/9\.1\.i/g,'10.0.i').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"></head>').replace(tail,'<script src="mojimo-1000-curriculum.i.js"><'+'/script><script src="mojimo-1000.i.js"><'+'/script>'+tail);
+ document.open();document.write(html);document.close();
+ }catch(e){status.textContent='The game could not finish loading. Check your connection and retry.';retry.hidden=false;console.error(e)}
+}
+launch();
+</script></body></html>
