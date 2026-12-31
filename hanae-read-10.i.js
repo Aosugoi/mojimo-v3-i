@@ -14,7 +14,7 @@ function hanaeReadKey1010(key,lang=language){return lang+'|'+key}
 function hanaeReadPack1010(i){
  if(hanaeRead1010.cache.has(i))return Promise.resolve(hanaeRead1010.cache.get(i));
  if(hanaeRead1010.pending.has(i))return hanaeRead1010.pending.get(i);
- const p=fetch('hanae-read-10-'+i+'.i.json?v=1',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('Narration pack unavailable');return r.json()}).then(rows=>{if(!Array.isArray(rows))return [];for(const c of rows)if(c?.file?.startsWith('data:audio/mpeg;base64,')&&Array.isArray(c.keys))for(const k of c.keys)hanaeRead1010.clips.set(k,c);hanaeRead1010.cache.set(i,rows);return rows}).catch(()=>[]).finally(()=>hanaeRead1010.pending.delete(i));
+ const p=fetch('hanae-read-10-'+i+'.i.json?v=1',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('Narration pack unavailable');return r.json()}).then(rows=>{if(!Array.isArray(rows))return [];for(const c of rows)if(c?.file?.startsWith('data:audio/mpeg;base64,')&&Array.isArray(c.keys))for(const k of c.keys)if(hanaeRead1010.manifest?.keys?.[k]?.pack===i)hanaeRead1010.clips.set(k,c);hanaeRead1010.cache.set(i,rows);return rows}).catch(()=>[]).finally(()=>hanaeRead1010.pending.delete(i));
  hanaeRead1010.pending.set(i,p);return p
 }
 async function hanaeReadResolve1010(key){
