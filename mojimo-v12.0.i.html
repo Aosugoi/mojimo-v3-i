@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mojimo Academy · 12.0.i Beta</title>
+<style>html,body{height:100%;margin:0;background:#193b38;color:#f6e7cc;font-family:Georgia,serif}body{display:grid;place-items:center}.loading{max-width:28rem;margin:1rem;padding:2rem;text-align:center;border:1px solid #b89a65;background:#24423d}h1{font-weight:normal;font-size:clamp(25px,5vw,44px);margin:0 0 1rem}p{font:16px/1.5 system-ui}a{color:#f3d4a2}button{background:#e9d8b7;color:#243d37;border:1px solid #bd9f64;padding:.65rem 1rem;border-radius:.3rem;font:16px system-ui;cursor:pointer}</style></head>
+<body><main class="loading"><h1>✿ Mojimo Academy</h1><p id="status" role="status">Preparing the Academy…</p><button id="retry" hidden onclick="launch()">Retry</button><p><a href="mojimo-v11.0.i-academy.html">Return to 11.0.i</a></p></main>
+<script type="text/plain" id="study11">const aids1000=[["Ame nara, eigakan ni ikimasu. Hare nara, kouen ni ikimasu.","Where do they go if it rains?","Ke mana mereka pergi jika hujan?"],["Au jikan o sanji kara yoji ni kaemashita.","What time will they meet?","Pukul berapa mereka bertemu?"],["Kinou wa yoru osoku made benkyou shita node, kyou wa nemui desu.","Why is the speaker sleepy?","Mengapa pembicara mengantuk?"],["Kyou wa muri o shinaide, ie de yasunde kudasai.","What does the speaker recommend?","Apa saran pembicara?"],["Basu ga konai node, eki made arukimasu.","How will they get to the station?","Bagaimana cara mereka ke stasiun?"],["Kaisoku wa tomarimasen. Futsuu densha ni notte kudasai.","Which train should you take?","Kereta mana yang harus Anda naiki?"],["Kyonen wa ryouri ga nigate deshita ga, ima wa maishuu tsukutte imasu.","How often do they cook now?","Seberapa sering mereka memasak sekarang?"],["Hajime wa muzukashikatta desu ga, ima wa tanoshiku hikemasu.","How is playing the instrument going now?","Bagaimana pengalaman bermain alat musik sekarang?"],["Toshokan wa kouji no tame, getsuyou kara suiyou made yasumimasu.","What is expected on Thursday?","Bagaimana jadwal hari Kamis?"],["Moushikomisho wa gogo goji made ni jimushitsu e onegai shimasu.","Where should you submit the form?","Di mana formulir harus diserahkan?"],["Onrain jugyou wa benri da ga, chokusetsu hanasu kikai ga sukunai.","What problem does the writer identify?","Masalah apa yang disebutkan penulis?"],["Kakaku wa miryokuteki desu ga, hinshitsu mo kouryo subeki desu.","What else should be considered?","Apa lagi yang perlu dipertimbangkan?"],["Uriage wa heru to yosoku sareta ga, shinshouhin ga ninki o atsumeta.","What actually happened?","Apa yang sebenarnya terjadi?"],["Junbi busoku datta ni mo kakawarazu, happyou wa kouhyou deshita.","How was the presentation received?","Bagaimana tanggapan terhadap presentasi itu?"],["Kaijou no tsugou de kaishi jikoku o sanjuppun okurasemasu.","What will change?","Apa yang akan berubah?"],["Tantousha ni kakunin shita ue de, orikaeshi go-renraku shimasu.","What will the speaker do before calling back?","Apa yang akan dilakukan sebelum menelepon kembali?"],["Chiiki de wa youki o sairiyou suru mise ga fuete iru.","What are the shops doing?","Apa yang dilakukan toko-toko itu?"],["Setsuden no tame, tsukatte inai heya no shoumei o keshite kudasai.","Which rooms should have their lights switched off?","Lampu di ruangan mana yang harus dimatikan?"],["Houkoku ni wa suuchi ga aru ga, chousa houhou no setsumei ga nai.","What information is missing?","Informasi apa yang kurang?"],["Mada shouko ga fujuubun na node, ketsuron o dasu no wa hayai desu.","What should be done?","Apa yang sebaiknya dilakukan?"],["Tantousha ni sairyou o ataetsutsu, kekka ni taisuru sekinin no shozai o meikaku ni shita.","What was clarified?","Apa yang diperjelas?"],["Shojijou ni yori, keikaku no minaoshi o yoginaku saremashita.","What became necessary?","Apa yang akhirnya diperlukan?"],["Soukan ga aru koto wa, kanarazushimo inga kankei o shimesu wake de wa nai.","What does the writer argue?","Apa pendapat penulis?"],["Suuchi no shussho o seisa sezu ni hyouka suru no wa datou to wa iemasen.","What needs to be checked?","Apa yang perlu diperiksa?"],["Seido no kouheisei o takameru ippou, genba no futan o fuyasanai kufuu mo motomerareru.","Which two aims must be balanced?","Dua tujuan apa yang perlu diseimbangkan?"],["Ichiritsu no taiou de wa naku, koko no jijou ni sokushita shien o kentou shimasu.","What kind of support is proposed?","Dukungan seperti apa yang diusulkan?"],["Chosha wa gijutsu sono mono o hitei shite iru no de wa naku, riyou houhou ni gimon o teishite iru.","What does the author question?","Apa yang dipersoalkan penulis?"],["Konkai no kekka wa kasetsu o shiji suru mono no, dantei ni wa itarimasen.","How should the results be interpreted?","Bagaimana hasil ini perlu ditafsirkan?"],["Shiryou dake de wa gokai ga shouji kanenai tame, koutou de mo hosoku suru.","Why add an oral explanation?","Mengapa perlu penjelasan lisan tambahan?"],["Kankeisha no ninshiki ni sogo ga nai ka, jizen ni suriawasemashou.","What should happen in advance?","Apa yang perlu dilakukan sebelumnya?"]];
+const roman1000=new Map();
+/* 9.2–9.4: original advanced Academy practice units. Each row is independently taught. */
+const advanced1000=[
+[3,'Making plans','予定を立てる','Membuat rencana',
+['予定','plan','rencana','yotei','予定を変えます。','I will change my plans.','これから何をするか決めたものは？',['予定','理由','結果']],
+['～ことにする','decide to do','memutuskan','koto ni suru','明日から走ることにしました。','I decided to run starting tomorrow.','自分で決めました。明日から走る（　）。',['ことにしました','そうです','はずです']],
+['約束','promise; appointment','janji','yakusoku','友達と約束しました。','I made a promise with a friend.','約束の読み方は？',['やくそく','ようそく','やくぞく']],
+['雨なら、映画館に行きます。晴れなら、公園に行きます。','If it rains we will go to the cinema; if sunny, the park.','雨の日はどこに行きますか。',['映画館','公園','学校']],
+['会う時間を三時から四時に変えました。','We changed the meeting time from three to four.','何時に会いますか。',['四時','三時','五時']]],
+[3,'Advice and health','助言と健康','Saran dan kesehatan',
+['休憩','break','istirahat','kyuukei','少し休憩しましょう。','Let’s take a short break.','少し仕事や勉強をやめて休むことは？',['休憩','出発','準備']],
+['～たほうがいい','had better do','sebaiknya','ta hou ga ii','疲れたら早く寝たほうがいいです。','If tired, it is better to sleep early.','疲れています。早く寝（　）。',['たほうがいい','るはずがない','るところだ']],
+['原因','cause','penyebab',"gen'in",'原因を調べます。','I will investigate the cause.','原因の読み方は？',['げんいん','げんきん','げいいん']],
+['昨日は夜遅くまで勉強したので、今日は眠いです。','I studied late yesterday, so I am sleepy today.','なぜ眠いのですか。',['夜遅くまで勉強したから','早く寝たから','朝ご飯を食べたから']],
+['今日は無理をしないで、家で休んでください。','Please don’t push yourself today; rest at home.','何を勧めていますか。',['家で休む','運動する','学校に行く']]],
+[3,'Transport changes','交通と変更','Transportasi dan perubahan',
+['遅れる','be late','terlambat','okureru','電車が遅れています。','The train is delayed.','決まった時間より後になることは？',['遅れる','間に合う','急ぐ']],
+['～ために','for the purpose of','agar','tame ni','間に合うために早く出ます。','I leave early in order to arrive on time.','時間に間に合う（　）、早く出ます。',['ために','のに','ばかり']],
+['乗換','transfer','pindah kendaraan','norikae','次の駅で乗換です。','Transfer at the next station.','乗換の読み方は？',['のりかえ','のりかけ','のりもの']],
+['バスが来ないので、駅まで歩きます。','The bus is not coming, so I will walk to the station.','駅までどうやって行きますか。',['歩いて','バスで','車で']],
+['快速は止まりません。普通電車に乗ってください。','The rapid train does not stop there. Take the local train.','どの電車に乗りますか。',['普通電車','快速','特急']]],
+[3,'Sharing experiences','経験を話す','Berbagi pengalaman',
+['経験','experience','pengalaman','keiken','面白い経験をしました。','I had an interesting experience.','実際に何かをしたことは？',['経験','意見','予定']],
+['～ようになる','come to be able to','menjadi bisa','you ni naru','日本語で話せるようになりました。','I became able to speak Japanese.','練習して泳げる（　）。',['ようになりました','ことがあります','ところです']],
+['続','continue','lanjut','tsuzu','練習を続けます。','I will continue practicing.','続けるの読み方は？',['つづける','つずける','さける']],
+['去年は料理が苦手でしたが、今は毎週作っています。','I was bad at cooking last year, but now I cook every week.','今はどのくらい料理しますか。',['毎週','毎日','毎月']],
+['初めは難しかったですが、今は楽しく弾けます。','It was hard initially, but now I enjoy playing.','今はどうですか。',['楽しく弾ける','まだ弾けない','やめた']]],
+[3,'School notices','学校のお知らせ','Pengumuman sekolah',
+['締切','deadline','batas waktu','shimekiri','締切は金曜日です。','The deadline is Friday.','提出できる最後の日は？',['締切','休日','開始']],
+['～なければならない','must do','harus','nakereba naranai','書類を出さなければなりません。','I must submit the documents.','必ず出す必要があります。書類を出さ（　）。',['なければなりません','なくてもいいです','ないようです']],
+['提出','submission','penyerahan','teishutsu','宿題を提出します。','I submit the homework.','提出の読み方は？',['ていしゅつ','ていしつ','たいしゅつ']],
+['図書館は工事のため、月曜から水曜まで休みます。','The library is closed Monday through Wednesday due to construction.','木曜日はどうですか。',['開いている予定','休み','工事を始める']],
+['申込書は午後五時までに事務室へお願いします。','Please submit applications to the office by five.','申込書はどこへ出しますか。',['事務室','教室','食堂']]],
+[4,'Comparing viewpoints','意見を比べる','Membandingkan pendapat',
+['見解','viewpoint','pandangan','kenkai','異なる見解を聞きます。','I listen to different viewpoints.','物事についての考え方は？',['見解','景色','見本']],
+['～一方で','whereas; on the other hand','di sisi lain','ippou de','便利な一方で、費用が高いです。','It is convenient, but expensive.','便利な（　）、費用が高い。',['一方で','ために','とたん']],
+['賛成','agreement','persetujuan','sansei','提案に賛成します。','I agree with the proposal.','賛成の読み方は？',['さんせい','さんしょう','ざんせい']],
+['オンライン授業は便利だが、直接話す機会が少ない。','Online classes are convenient, but offer fewer chances to speak face to face.','筆者が挙げる問題は？',['直接話す機会が少ない','授業料が高い','時間が短い']],
+['価格は魅力的ですが、品質も考慮すべきです。','The price is attractive, but quality should also be considered.','何を考慮する必要がありますか。',['品質','天気','人数']]],
+[4,'Unexpected outcomes','予想外の結果','Hasil tak terduga',
+['傾向','tendency','kecenderungan','keikou','利用者が増える傾向があります。','Users tend to increase.','一定の方向へ変化する様子は？',['傾向','程度','姿勢']],
+['～にもかかわらず','despite','meskipun','nimo kakawarazu','雨にもかかわらず、大勢が来ました。','Despite the rain, many came.','雨（　）、大勢が来た。',['にもかかわらず','に伴って','を通じて']],
+['予測','prediction','prediksi','yosoku','結果を予測します。','I predict the result.','予測の読み方は？',['よそく','よしょく','よせき']],
+['売上は減ると予想されたが、新商品が人気を集めた。','Sales were expected to fall, but the new product became popular.','実際には何が起きましたか。',['新商品が人気になった','新商品が中止された','店が閉店した']],
+['準備不足だったにもかかわらず、発表は好評でした。','Despite insufficient preparation, the presentation was well received.','発表の評価は？',['好評だった','不評だった','評価されなかった']]],
+[4,'Requests and arrangements','依頼と調整','Permintaan dan pengaturan',
+['都合','convenience; availability','kesesuaian waktu','tsugou','ご都合をお聞かせください。','Please let me know your availability.','日時を選ぶ際の事情は？',['都合','規則','条件']],
+['～に応じて','according to','sesuai dengan','ni oujite','状況に応じて変更します。','We change it according to circumstances.','人数（　）、部屋を変えます。',['に応じて','に反して','を除いて']],
+['承認','approval','persetujuan','shounin','申請の承認を待ちます。','We await the approval of the application.','承認の読み方は？',['しょうにん','しょうじん','じょうにん']],
+['会場の都合で開始時刻を三十分遅らせます。','For venue reasons we will delay the start by thirty minutes.','何が変更されますか。',['開始時刻','会場','参加費']],
+['担当者に確認した上で、折り返しご連絡します。','I will contact you again after checking with the person in charge.','何をしてから連絡しますか。',['担当者に確認する','料金を支払う','会場へ行く']]],
+[4,'Community and environment','地域と環境','Komunitas dan lingkungan',
+['資源','resources','sumber daya','shigen','資源を大切に使います。','We use resources carefully.','生活や生産に役立つ材料などは？',['資源','資料','資金']],
+['～につれて','as; in proportion to','seiring dengan','ni tsurete','人口が増えるにつれて、交通量も増えました。','As the population grew, traffic grew too.','気温が上がる（　）、冷房の利用が増える。',['につれて','に限って','に代わって']],
+['削減','reduction','pengurangan','sakugen','ごみを削減します。','We reduce waste.','削減の読み方は？',['さくげん','さっげん','さくけん']],
+['地域では容器を再利用する店が増えている。','More stores in the area are reusing containers.','店が行っていることは？',['容器の再利用','容器の廃止','店の閉鎖']],
+['節電のため、使っていない部屋の照明を消してください。','To save electricity, turn off lights in unused rooms.','どの部屋の照明を消しますか。',['使っていない部屋','すべての部屋','使用中の部屋']]],
+[4,'Information and evidence','情報と根拠','Informasi dan bukti',
+['根拠','basis; grounds','dasar','konkyo','根拠を示してください。','Please show the grounds.','判断や主張を支えるものは？',['根拠','感想','結論']],
+['～に基づいて','based on','berdasarkan','ni motozuite','調査結果に基づいて判断します。','We decide based on survey results.','資料（　）、計画を作る。',['に基づいて','に加えて','に反して']],
+['検討','consideration','pertimbangan','kentou','提案を検討します。','We will consider the proposal.','検討の読み方は？',['けんとう','けんどう','げんとう']],
+['報告には数値があるが、調査方法の説明がない。','The report includes numbers but no explanation of the survey method.','不足している情報は？',['調査方法','数値','報告の題名']],
+['まだ証拠が不十分なので、結論を出すのは早いです。','The evidence is insufficient, so it is too early to conclude.','どうするべきですか。',['結論を急がない','すぐ結論を出す','証拠を無視する']]],
+[5,'Nuance and responsibility','表現のニュアンスと責任','Nuansa dan tanggung jawab',
+['裁量','discretion','keleluasaan','sairyou','担当者の裁量に任せます。','We leave it to the person in charge’s discretion.','自ら判断して処理できる権限は？',['裁量','容量','力量']],
+['～を余儀なくされる','be compelled to','terpaksa','o yoginaku sareru','悪天候で中止を余儀なくされた。','Bad weather forced the cancellation.','事故のため計画の変更（　）。',['を余儀なくされた','を皮切りにした','に即した']],
+['遂行','execution; carrying out','pelaksanaan','suikou','任務を遂行する。','Carry out the duty.','遂行の読み方は？',['すいこう','ついこう','すいぎょう']],
+['担当者に裁量を与えつつ、結果に対する責任の所在を明確にした。','While granting discretion, they clarified who was responsible for the outcome.','何を明確にしたか。',['責任の所在','任務の期間','予算の金額']],
+['諸事情により、計画の見直しを余儀なくされました。','Circumstances compelled us to reexamine the plan.','何が必要になったか。',['計画の見直し','計画の即時実施','責任者の交代']]],
+[5,'Evaluating claims','主張を吟味する','Mengevaluasi klaim',
+['妥当','reasonable','wajar','datou','妥当な判断です。','It is a reasonable judgment.','理にかなっていて適切なことは？',['妥当','過剰','曖昧']],
+['～にほかならない','nothing other than','tidak lain adalah','ni hoka naranai','成功は努力の結果にほかならない。','Success is nothing other than the result of effort.','これは偶然ではなく、努力の結果（　）。',['にほかならない','にひきかえ','にともなう']],
+['精査','close examination','pemeriksaan teliti','seisa','資料を精査する。','Examine the materials closely.','精査の読み方は？',['せいさ','しょうさ','せいしゃ']],
+['相関があることは、必ずしも因果関係を示すわけではない。','Correlation does not necessarily indicate causation.','筆者の主張は？',['相関だけで因果を断定できない','相関は常に因果を示す','相関の調査は不要だ']],
+['数値の出所を精査せずに評価するのは妥当とは言えません。','It is not reasonable to evaluate figures without examining their source.','何を確認するべきか。',['数値の出所','評価者の年齢','資料の色']]],
+[5,'Public policy tradeoffs','制度と利害','Kebijakan dan kompromi',
+['是正','correction; rectification','perbaikan','zesei','格差を是正する。','Rectify disparities.','不適切な状態を正すことは？',['是正','維持','放置']],
+['～に即して','in accordance with','sesuai dengan','ni sokushite','実情に即して判断する。','Judge in accordance with actual circumstances.','現場の実情（　）、制度を見直す。',['に即して','に先立たず','をよそに']],
+['施策','policy measure','langkah kebijakan','shisaku','施策を実施する。','Implement a policy measure.','施策の読み方は？',['しさく','せさく','しざく']],
+['制度の公平性を高める一方、現場の負担を増やさない工夫も求められる。','While improving fairness, measures to avoid greater burden on the front line are also needed.','両立すべき点は？',['公平性と負担の抑制','公平性と予算の増加','制度の廃止と負担の増加']],
+['一律の対応ではなく、個々の事情に即した支援を検討します。','We will consider support tailored to individual circumstances rather than a uniform response.','どのような支援か。',['個別事情に合わせた支援','一律の支援','支援の打ち切り']]],
+[5,'Critical interpretation','批判的な読解','Interpretasi kritis',
+['示唆','suggestion; implication','implikasi','shisa','結果は新たな可能性を示唆する。','The results suggest a new possibility.','間接的に何かを示すことは？',['示唆','断定','否定']],
+['～とあって','given the special circumstance','karena keadaan khusus','to atte','連休とあって、駅は混雑していた。','Given the long holiday, the station was crowded.','人気作家の講演（　）、席はすぐ埋まった。',['とあって','といえども','にすぎず']],
+['趣旨','purpose; intent','maksud','shushi','発言の趣旨を確認する。','Confirm the intent of the remark.','趣旨の読み方は？',['しゅし','しゅじ','しゅうし']],
+['著者は技術そのものを否定しているのではなく、利用方法に疑問を呈している。','The author is not rejecting technology itself, but questions its use.','著者が問題視するのは？',['技術の利用方法','技術そのもの','技術の存在']],
+['今回の結果は仮説を支持するものの、断定には至りません。','The results support the hypothesis but do not permit a definitive conclusion.','結果の位置づけは？',['仮説を支持するが断定できない','仮説を完全に否定する','すでに断定できる']]],
+[5,'Professional communication','職場の意思疎通','Komunikasi profesional',
+['齟齬','discrepancy','ketidaksesuaian','sogo','認識の齟齬を解消する。','Resolve discrepancies in understanding.','意見や理解が食い違うことは？',['齟齬','合意','確認']],
+['～にあたって','on the occasion of','dalam rangka','ni atatte','変更にあたって説明会を開く。','Hold a briefing when making the change.','導入（　）、十分な説明を行う。',['にあたって','にひきかえ','をものともせず']],
+['懸念','concern','kekhawatiran','kenen','懸念を共有する。','Share concerns.','懸念の読み方は？',['けねん','けんねん','かねん']],
+['資料だけでは誤解が生じかねないため、口頭でも補足する。','The documents alone could cause misunderstandings, so add oral explanations.','口頭で補足する理由は？',['誤解を防ぐため','資料を廃止するため','発表時間を延ばすため']],
+['関係者の認識に齟齬がないか、事前にすり合わせましょう。','Let’s align our understanding beforehand to ensure no discrepancies.','事前に何を行うか。',['認識のすり合わせ','契約の解除','費用の計算']]]
+];
+const advancedIds1000={3:[],4:[],5:[]};
+const advancedID1000=[["Saya akan mengubah rencana saya.","Saya memutuskan untuk mulai berlari besok.","Saya membuat janji dengan seorang teman.","Jika hujan, kita akan pergi ke bioskop; jika cerah, ke taman.","Kami mengubah waktu pertemuan dari pukul tiga menjadi pukul empat."],["Mari kita beristirahat sebentar.","Jika lelah, sebaiknya tidur lebih awal.","Saya akan menyelidiki penyebabnya.","Kemarin saya belajar sampai larut malam, jadi hari ini saya mengantuk.","Jangan memaksakan diri hari ini; beristirahatlah di rumah."],["Kereta terlambat.","Saya berangkat lebih awal agar tiba tepat waktu.","Pindah kereta di stasiun berikutnya.","Bus tidak datang, jadi saya akan berjalan kaki ke stasiun.","Kereta cepat tidak berhenti di sana. Naiklah kereta lokal."],["Saya mendapat pengalaman yang menarik.","Saya menjadi mampu berbicara bahasa Jepang.","Saya akan terus berlatih.","Tahun lalu saya tidak pandai memasak, tetapi sekarang saya memasak setiap minggu.","Awalnya sulit, tetapi sekarang saya menikmati bermain musik."],["Batas waktunya hari Jumat.","Saya harus menyerahkan dokumen.","Saya menyerahkan pekerjaan rumah.","Perpustakaan tutup dari Senin sampai Rabu karena renovasi.","Harap serahkan formulir permohonan ke kantor sebelum pukul lima."],["Saya mendengarkan berbagai sudut pandang.","Ini praktis, tetapi mahal.","Saya setuju dengan usulan itu.","Kelas daring praktis, tetapi memberikan lebih sedikit kesempatan untuk berbicara tatap muka.","Harganya menarik, tetapi kualitasnya juga perlu dipertimbangkan."],["Jumlah pengguna cenderung meningkat.","Meskipun hujan, banyak orang datang.","Saya memperkirakan hasilnya.","Penjualan diperkirakan turun, tetapi produk baru itu menjadi populer.","Meskipun persiapannya kurang, presentasi itu diterima dengan baik."],["Tolong beri tahu saya kapan Anda tersedia.","Kami mengubahnya sesuai keadaan.","Kami menunggu persetujuan permohonan itu.","Karena kendala tempat, kami akan menunda waktu mulai selama tiga puluh menit.","Saya akan menghubungi Anda kembali setelah memeriksa dengan penanggung jawab."],["Kami menggunakan sumber daya dengan hati-hati.","Seiring bertambahnya populasi, lalu lintas juga meningkat.","Kami mengurangi limbah.","Semakin banyak toko di daerah ini menggunakan kembali wadah.","Untuk menghemat listrik, matikan lampu di ruangan yang tidak digunakan."],["Tolong tunjukkan dasar alasannya.","Kami mengambil keputusan berdasarkan hasil survei.","Kami akan mempertimbangkan usulan itu.","Laporan itu memuat angka, tetapi tidak menjelaskan metode survei.","Buktinya belum cukup, sehingga terlalu dini untuk menarik kesimpulan."],["Kami menyerahkannya pada kebijaksanaan penanggung jawab.","Cuaca buruk memaksa pembatalan.","Laksanakan kewajiban itu.","Sambil memberikan keleluasaan, mereka memperjelas siapa yang bertanggung jawab atas hasilnya.","Keadaan memaksa kami untuk meninjau kembali rencana itu."],["Itu penilaian yang masuk akal.","Keberhasilan tidak lain adalah hasil usaha.","Periksa bahan-bahan itu dengan teliti.","Korelasi belum tentu menunjukkan hubungan sebab akibat.","Tidak masuk akal menilai angka tanpa meneliti sumbernya."],["Perbaiki kesenjangan.","Buat penilaian sesuai keadaan yang sebenarnya.","Terapkan kebijakan itu.","Sambil meningkatkan keadilan, perlu juga ada langkah guna mencegah beban tambahan bagi petugas di lapangan.","Kami akan mempertimbangkan bantuan sesuai keadaan masing-masing, bukan penanganan yang seragam."],["Hasilnya menunjukkan suatu kemungkinan baru.","Karena libur panjang, stasiun itu ramai.","Pastikan maksud dari pernyataan itu.","Penulis tidak menolak teknologi itu sendiri, tetapi mempertanyakan penggunaannya.","Hasilnya mendukung hipotesis tersebut, tetapi belum memungkinkan kesimpulan yang pasti."],["Atasi perbedaan pemahaman.","Adakan pengarahan saat melakukan perubahan.","Sampaikan kekhawatiran bersama.","Dokumen saja dapat menimbulkan kesalahpahaman, jadi tambahkan penjelasan lisan.","Mari menyelaraskan pemahaman terlebih dahulu agar tidak ada perbedaan."]];
+function advancedRows1000(u){
+ const [band,title,jp,id,v,g,k,r,l]=u;
+ const trans=advancedID1000[advanced1000.indexOf(u)];
+ const n=advanced1000.indexOf(u)*2,A=aids1000[n],B=aids1000[n+1];
+ for(const [phrase,roma] of [[v[0],v[3]],[g[0],g[3]],[k[0],k[3]],[r[0],A[0]],[l[0],B[0]]])roman1000.set(phrase,roma);
+ const item=(cat,x,question,options,i)=>row900(cat,x[0],x[1],x[2],x[3],x[4],x[5],trans[i],question,question,question,options);
+ return [item('vocab',v,v[6],v[7],0),item('grammar',g,g[6],g[7],1),item('kanji',k,k[6],k[7],2),row900('reading',r[0],r[1],trans[3],A[0],r[0],r[1],trans[3],r[0]+' '+A[1],r[0]+' '+r[2],r[0]+' '+A[2],r[3]),row900('listening',l[0],l[1],trans[4],B[0],l[0],l[1],trans[4],B[1],l[2],B[2],l[3])];
+}
+for(const [i,u] of advanced1000.entries()){const index=27+i;advancedIds1000[u[0]].push(index);const unit=registerUnit820([u[1],u[2],u[3],advancedRows1000(u)],index,false);alphaUnitMap.set(index,unit);curriculum860[index]=unit}
+
+/* Academy 10.0 test: integrated progression, review, notes and portable saves. */
+const game1000={revision:'10.0.i',drill:null,reviewBack:null,backupStatus:''};
+const t1000=(en,ja,id)=>esc(local84(l84(en,ja,id)));
+const band1000=()=>Math.max(1,Math.min(5,level84()||1));
+const ids1000=(b=band1000())=>b===1?alphaN5Ids:b===2?alphaN4Ids:advancedIds1000[b]||[];
+const allIds1000=()=>Array.from({length:band1000()},(_,i)=>ids1000(i+1)).flat();
+const allowed1000=o=>allIds1000().includes(o.unit);
+const bandName1000=(b=band1000())=>'N'+(6-b);
+const reviewable1000=(d,cat=null,allowKana=true,allowListening=true)=>{const rec=mastery860(d).records,ids=ids1000();let rows=objectives860.filter(o=>allowed1000(o)&&rec[o.mid]?.seen&&(!cat||o.cat===cat)&&(allowListening||o.cat!=='listening')).map(o=>({key:o.mid,cat:o.cat,current:ids.includes(o.unit),get:()=>question860(o,d,'review')}));if(allowKana&&(!cat||['hiragana','katakana'].includes(cat)))for(const k of kanaCatalog850)if(rec['kana:'+k.key]?.seen&&(!cat||k.script===cat))rows.push({key:'kana:'+k.key,cat:k.script,current:true,get:()=>kanaQuestion860(k,d)});const priority=x=>{let r=rec[x.key];return (r.lastDay===d.day?-200:0)+(r.lastWrong?70:0)+(x.current?35:0)+(5-rank860(r))*9+Math.min(30,d.day-(r.lastDay||0))};return rows.sort((a,b)=>priority(b)-priority(a)||a.key.localeCompare(b.key))};
+unit860=d=>ids1000().find(i=>!mastery860(d).completed.includes(i))??-1;
+currentObjectives860=d=>objectives860.filter(o=>o.unit===unit860(d));
+due860=(d,count,allowKana=true,allowListening=true)=>reviewable1000(d,null,allowKana,allowListening).slice(0,count).map(x=>x.get());
+lesson84=function(){let d=schedule84(),u=d&&alphaUnitMap.get(unit860(d));return {level:bandName1000(),example:u?.example||'復習しましょう。',explain:u?.explain||alphaL('Review with Hanae Sensei.','ふくしゅうしましょう。','Ulangi bersama Hanae Sensei.'),qs:d?(u?currentObjectives860(d).map(q=>question860(q,d,'class')):due860(d,5)):[]}};
+const beforeQuestions1000=questions84;
+function conversation1000(d){const seen=mastery860(d).records,units=ids1000(),qs=objectives860.filter(o=>units.includes(o.unit)&&seen[o.mid]?.seen&&['vocab','grammar','reading'].includes(o.cat)).sort((a,b)=>(seen[a.mid]?.lastDay||0)-(seen[b.mid]?.lastDay||0));return qs.length?question860(qs[(d.day+d.slot)%Math.min(5,qs.length)],d,'conversation'):null}
+questions84=function(id,d){if(!d)return beforeQuestions1000(id,d);if(d.active?.id===id&&Array.isArray(d.active.questions))return d.active.questions;if(id==='lesson')return lesson84().qs;if(['review','rev','evenStudy','studyNight','weekendStudy'].includes(id)){let q=due860(d,5);if(q.length)return q}if(['chat','lunch'].includes(id)){let q=conversation1000(d);if(q)return [q]}return beforeQuestions1000(id,d)};
+const oldText1000=reviewQuestion847;reviewQuestion847=d=>{let q=conversation1000(d);return q?{...q,reviewDay:d.day}:oldText1000(d)};
+keysN5820=cat=>['hiragana','katakana'].includes(cat)?kanaCatalog850.filter(k=>k.script===cat).map(k=>'kana:'+k.key):objectives860.filter(o=>ids1000().includes(o.unit)&&o.cat===cat).map(o=>o.mid);
+masteryN5820=function(d){let rec=mastery860(d).records;return n5Cats820.map(([cat,en,ja,id])=>{if(cat==='conversation'){let list=(d.academic813?.attempts||[]).filter(a=>a.source==='conversation'&&ids1000().includes(objectiveBy860[a.key]?.unit)).slice(-20);return {cat,label:t1000(en,ja,id),pct:list.length>=10?Math.round(100*list.filter(a=>a.correct).length/list.length):0,count:list.length}}let keys=keysN5820(cat);return {cat,label:t1000(en,ja,id),pct:keys.length?Math.round(100*keys.reduce((sum,k)=>sum+rank860(rec[k]),0)/(5*keys.length)):0,count:keys.length}})};
+gateN5820=function(d){let rows=masteryN5820(d),ids=ids1000(),completed=ids.filter(x=>mastery860(d).completed.includes(x)).length;return {rows,completed,total:ids.length,ready:ids.length>0&&completed===ids.length&&rows.every(r=>r.pct>=85)}};
+masteryGate860=d=>{const g=gateN5820(d);return {moduleReady:g.ready,eligible:g.ready,reason:t1000('Complete every unit and reach 85% in every skill.','すべての じゅぎょうと 85%以上。','Selesaikan semua unit dan capai 85% setiap keterampilan.')}};
+const oldExamMake1000=makeExam820;
+makeExam820=function(d){if(band1000()<=2)return oldExamMake1000(d);const out=[];for(const k of shuffle820(kanaCatalog850.filter(k=>k.category===0)).slice(0,5)){const other=kanaCatalog850.filter(x=>x.category===0&&x.script!==k.script),same=other.find(x=>x.sound===k.sound);if(!same)continue;let options=shuffle820([same.glyph,...shuffle820(other.filter(x=>x.sound!==k.sound)).slice(0,3).map(x=>x.glyph)]);out.push({cat:'kana',prompt:k.glyph+' → '+(k.script==='hiragana'?'カタカナ':'ひらがな'),options,correct:options.indexOf(same.glyph)})}for(const cat of ['vocab','grammar','kanji','reading','listening'])for(const o of shuffle820(objectives860.filter(o=>ids1000().includes(o.unit)&&o.cat===cat)).slice(0,5)){let options=shuffle820(o.options);out.push({cat,prompt:o.p.ja,options,correct:options.indexOf(o.options[o.correct]),audio:o.spoken||''})}return out};
+examEligible820=d=>!d.graduated1000&&gateN5820(d).ready&&weekday84(d)===4&&d.slot===5&&!d.active&&!academicProgress820(d).active&&!academicProgress820(d).attempts.some(x=>x.day===d.day);
+startAdvancement820=function(){const d=schedule84();if(!d||ui841.open!=='advancement820'||!examEligible820(d))return;const g=gateN5820(d),questions=makeExam820(d);if(questions.length!==30)return;academicProgress820(d).active={band:band1000(),day:d.day,questions,answers:[],chosen:null,mastery:Math.min(...g.rows.map(x=>x.pct))};examUI820.heard=-1;saveDay84();render()};
+finishAdvance820=function(d,a){const g=academicProgress820(d);if(g.active!==a||a.questions.length!==30||a.answers.length!==30)return;const b=a.band||band1000(),correct=a.questions.filter((q,i)=>q.correct===a.answers[i]).length,score=Math.round(correct/30*100),passed=correct>=24&&a.mastery>=85,categories={};a.questions.forEach((q,i)=>{let c=categories[q.cat]??={correct:0,total:0};c.total++;if(q.correct===a.answers[i])c.correct++});g.attempts.push({day:d.day,score,correct,total:30,passed,categories,band:b});g.active=null;if(passed){if(b<5){d.earnedAdvancements812??={};d.earnedAdvancements812[bandName1000(b+1)]={exam:score,mastery:a.mastery,curriculumComplete:true,day:d.day};d.promotion820=b+1;friendState851(d)}else d.graduated1000={day:d.day,score,mastery:a.mastery}}saveDay84();render()};
+function meters1000(d){const g=gateN5820(d);return '<section class="gate860"><h3>'+bandName1000()+' · '+g.completed+'/'+g.total+' '+t1000('units','じゅぎょう','unit')+'</h3>'+g.rows.map(r=>'<div class="master-meter860"><span>'+r.label+'</span><b>'+r.pct+'%</b><progress max="100" value="'+r.pct+'"></progress></div>').join('')+'<p>'+masteryGate860(d).reason+'</p></section>'}
+masteryNotebook860=d=>meters1000(d)+'<button class="paper-small841" onclick="openAdvancement820()">'+t1000('Advancement exam','しんきゅう テスト','Ujian kenaikan')+'</button>';
+const beforeExamPanel1000=advancementPanel820;
+advancementPanel820=function(d){const a=academicProgress820(d).active,last=academicProgress820(d).attempts.at(-1);if(a)return beforeExamPanel1000(d).replace(/· N[1-5]/,'· '+bandName1000(a.band||band1000()));return '<header class="chapter820"><h2>'+t1000('Academy advancement exam','しんきゅう テスト','Ujian kenaikan')+'</h2><button class="paper-small841" onclick="closeAdvancement820()">‹ '+t1000('Back','もどる','Kembali')+'</button></header>'+(d.graduated1000?'<div class="gate860"><h2>✿ '+t1000('Academy graduation','そつぎょう','Kelulusan Akademi')+'</h2><p>N1 · '+d.graduated1000.score+'%</p><p>'+t1000('Keep studying and spending time with your friends and Mojimo.','これからも いっしょに べんきょうしましょう。','Terus belajar bersama teman dan Mojimo.')+'</p></div>':'')+(last&&!last.paused?'<section class="gate860"><h3>'+bandName1000(last.band||1)+' · '+last.score+'% · '+(last.passed?t1000('Passed','ごうかく','Lulus'):t1000('Practice and try next Friday','また れんしゅうしよう','Latihan dan coba Jumat depan'))+'</h3>'+Object.entries(last.categories||{}).map(([k,v])=>'<p>'+esc(k)+' · '+v.correct+'/'+v.total+'</p>').join('')+'</section>':'')+'<p>'+t1000('Friday 18:00 · 30 questions · 80% pass · Japanese audio required · no romaji or translations. Academy exam, not an official JLPT certificate.','きんようび 18:00・30もん・80%以上・ローマ字と ほんやく なし。','Jumat 18:00 · 30 soal · lulus 80% · audio Jepang · tanpa romaji atau terjemahan.')+'</p>'+meters1000(d)+'<button class="paper-small841" onclick="startAdvancement820()" '+(examEligible820(d)?'':'disabled')+'>'+t1000('Start exam','テストを はじめる','Mulai ujian')+'</button>'};
+const oldGrowth1000=growthPanel812;growthPanel812=function(d){return oldGrowth1000(d).replace(/<p class="growth-note812">[^<]*<\/p>/,'<p class="growth-note812">'+t1000('Evolution needs an earned Academy promotion and the required bond. Placement alone does not evolve your Mojimo.','しんきゅう テストと きずなで しんかします。','Evolusi membutuhkan kenaikan akademi dan ikatan.')+'</p>')};
+/* 9.6–9.7: review only taught material, first attempt evidence, no repeat rewards. */
+function openReview1000(){const d=schedule84();if(view!=='schoolDay'||!d||d.active||d.advancement820?.active||assemblyDue851(d))return;game1000.reviewBack=ui841.open;game1000.drill=null;ui841.open='review1000';ui841.hide=false;render()}
+function selectReview1000(cat){const d=schedule84();if(!d||ui841.open!=='review1000'||game1000.drill||!['all',...n5Cats820.map(x=>x[0])].includes(cat)||cat==='conversation')return;let rec=mastery860(d).records,rows=reviewable1000(d,cat==='all'?null:cat).filter(x=>!rec[x.key]?.events?.includes(d.day+':review')).slice(0,5);game1000.drill={cat,qs:rows.map(x=>x.get()),index:0,answers:[],heard:false,feedback:null,token:0};render()}
+function hearReview1000(){const g=game1000.drill,q=g?.qs[g.index];if(!q?.say860||g.feedback!==null||g.heard)return;const token=++g.token;const fail=()=>{if(game1000.drill===g&&g.token===token){g.error=true;render()}};if(!recordedStudy1001(q.say860,()=>{if(game1000.drill===g&&g.token===token){g.heard=true;g.error=false;render()}},fail))fail()}
+function skipReviewAudio1001(){const g=game1000.drill,q=g?.qs[g.index];if(!q?.say860||g.feedback!==null)return;voice910Stop();g.index++;g.heard=false;g.error=false;g.token++;render()}
+function answerReview1000(i){const d=schedule84(),g=game1000.drill,q=g?.qs[g.index];if(!d||ui841.open!=='review1000'||!q||g.feedback!==null||!Number.isInteger(i)||i<0||i>=q.a.length||q.say860&&!g.heard)return;const yes=i===q.c;g.answers.push(yes);g.feedback=i;evidence860(d,q.mid,yes,'review');saveDay84();render()}
+function nextReview1000(){const g=game1000.drill;if(!g||g.feedback===null)return;g.index++;g.feedback=null;g.heard=false;g.error=false;g.token++;render()}
+function closeReview1000(){voice910Stop();game1000.drill=null;ui841.open=game1000.reviewBack||'bond';ui841.hide=false;render()}
+function drillPanel1000(d){const g=game1000.drill;if(!g)return '<h2>'+t1000('Mojimo study desk','モジモの ふくしゅう','Meja belajar Mojimo')+'</h2><p>'+t1000('Choose a skill. Five previously taught items, no reward farming; one mastery attempt per item each day.','まえに ならった ことを ふくしゅう。','Pilih keterampilan. Lima materi yang telah dipelajari; satu percobaan per hari.')+'</p><div class="grid1000">'+[['all','Mixed review','まぜて ふくしゅう','Ulasan campuran'],...n5Cats820.filter(x=>x[0]!=='conversation')].map(([k,en,ja,id])=>'<button class="paper-small841" onclick="selectReview1000(\''+k+'\')">'+t1000(en,ja,id)+'</button>').join('')+'</div>';
+ if(g.index>=g.qs.length)return '<h2>'+t1000(g.qs.length?'Review complete':'Nothing due today',g.qs.length?'ふくしゅう おわり':'きょうは おわり',g.qs.length?'Ulasan selesai':'Tidak ada ulasan hari ini')+'</h2><p>'+(g.qs.length?g.answers.filter(Boolean).length+'/'+g.qs.length:'')+'</p><p>'+t1000('Your Mojimo is proud of your effort. Come back tomorrow for more practice.','よく がんばったね。また あした！','Mojimo bangga dengan usahamu. Sampai besok!')+'</p><button class="paper-small841" onclick="closeReview1000()">'+t1000('Finish','おわり','Selesai')+'</button>';
+ const q=g.qs[g.index],p=teaching861[q.mid];return '<h2>'+t1000('Review','ふくしゅう','Ulasan')+' '+(g.index+1)+'/'+g.qs.length+'</h2><h3>'+esc(q.say860&&!advanced1000.some(u=>u[8][2]===q.p?.ja)?local84(l84('Listen, then choose.','きいて えらんでね。','Dengarkan lalu pilih.')):local84(q.p))+'</h3>'+(q.say860?'<button class="paper-small841" onclick="hearReview1000()">♪ '+t1000('Listen','きく','Dengarkan')+'</button><button class="paper-small841" onclick="skipReviewAudio1001()">'+t1000('Skip without credit','スキップ','Lewati tanpa kredit')+'</button>':'')+(g.error?'<p>'+t1000('Recording unavailable. Skip without mastery credit.','日本語の おとが ありません。','Audio Jepang tidak tersedia.')+'</p>':'')+'<div class="grid1000">'+q.a.map((s,i)=>'<button class="paper-small841 '+(g.feedback!==null?(i===q.c?'correct1000':i===g.feedback?'wrong1000':''):'')+'" onclick="answerReview1000('+i+')" '+(g.feedback!==null||q.say860&&!g.heard?'disabled':'')+'>'+esc(s)+'</button>').join('')+'</div>'+(g.feedback!==null?'<p>'+t1000(g.feedback===q.c?'Correct!':'Let’s remember this one.',g.feedback===q.c?'せいかい！':'おぼえよう。',g.feedback===q.c?'Benar!':'Mari ingat.')+' · '+esc(q.a[q.c])+'</p>'+(p?'<p>'+esc(local84(p.meaning))+' — '+esc(local84(p.exampleMeaning))+'</p>':'')+'<button class="paper-small841" onclick="nextReview1000()">'+t1000('Continue','つぎへ','Lanjut')+' →</button>':'')
+}
+function notes1000(d){const rec=mastery860(d).records;return '<h2>'+t1000('Lesson journal','じゅぎょう ノート','Catatan pelajaran')+'</h2>'+Array.from({length:band1000()},(_,i)=>i+1).reverse().map(b=>'<h3>'+bandName1000(b)+'</h3>'+ids1000(b).map(i=>{const unit=alphaUnitMap.get(i),list=objectives860.filter(o=>o.unit===i),seen=list.filter(o=>rec[o.mid]?.seen);return '<details class="gate860"><summary>'+esc(local84(unit.title))+' · '+seen.length+'/'+list.length+'</summary>'+list.map(o=>{let p=teaching861[o.mid];return rec[o.mid]?.seen&&p?'<article class="note1000"><b lang="ja">'+esc(p.phrase)+'</b>'+(roman1000.has(p.phrase)?'<details><summary>Romaji</summary>'+esc(roman1000.get(p.phrase))+'</details>':'')+'<p>'+esc(local84(p.meaning))+'</p><p lang="ja">'+esc(p.example)+'</p><small>'+esc(local84(p.exampleMeaning))+'</small></article>':'<p>????</p>'}).join('')+'</details>'}).join('')).join('')}
+function openNotes1000(){if(view!=='schoolDay'||!schedule84()||schedule84().advancement820?.active)return;ui841.open='notes1000';ui841.hide=false;render()}
+/* 9.8: explicit player-scoped portable backup; no network or account required. */
+function exportSave1000(){try{const s=getStory();if(!s)throw Error();const body=JSON.stringify({format:'mojimo-academy-save-1',edition:'i',player:chosen,story:s},null,2),a=document.createElement('a'),url=URL.createObjectURL(new Blob([body],{type:'application/json'}));a.href=url;a.download='mojimo-'+chosen.replace(/[^a-z0-9-]/gi,'')+'-save.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);game1000.backupStatus='exported'}catch{game1000.backupStatus='error'}render()}
+function validSave1000(x){const s=x?.story;return x?.format==='mojimo-academy-save-1'&&x.edition==='i'&&x.player===chosen&&s&&Array.isArray(s.offers)&&s.offers.length===2&&new Set(s.offers).size===2&&s.offers.every(y=>normalMojimo.includes(y))&&(!s.chosen||s.offers.includes(s.chosen))&&storyViews.includes(s.screen)&&s.schedule&&Number.isInteger(s.schedule.day)&&s.schedule.day>=1&&Number.isInteger(s.schedule.slot)&&s.schedule.slot>=0&&s.schedule.slot<=6}
+async function restoreSave1000(input){const f=input.files?.[0];if(!f||f.size>8000000)return;try{const x=JSON.parse(await f.text());if(!validSave1000(x))throw Error();if(!confirm(local84(l84('Replace the selected student’s current save with this backup? Export your current save first.','いまの セーブを かえますか。','Ganti simpanan siswa saat ini? Ekspor dulu.'))))return;localStorage.setItem(storyKey(),JSON.stringify(x.story));storyCache[storyKey()]=x.story;location.reload()}catch{game1000.backupStatus='error';render()}}
+const previousMenu1000=menuContent841;
+menuContent841=function(d,a,p){if(ui841.open==='review1000')return {kind:'review1000',html:drillPanel1000(d)};if(ui841.open==='notes1000')return {kind:'notes1000',html:notes1000(d)};const m=previousMenu1000(d,a,p);if(m?.kind==='bond'||m?.kind==='settings')m.html='<div class="toolbar1000"><button class="paper-small841" onclick="openReview1000()" '+(a||d.advancement820?.active?'disabled':'')+'>'+t1000('Study desk','ふくしゅう','Meja belajar')+'</button><button class="paper-small841" onclick="openNotes1000()">'+t1000('Lesson journal','じゅぎょう ノート','Catatan pelajaran')+'</button></div>'+m.html;if(m?.kind==='settings')m.html+='<section class="gate860"><h3>'+t1000('Save backup','セーブの バックアップ','Cadangan simpanan')+'</h3><p>'+t1000('Export or restore the selected student’s local progress.','いまの セーブを ほぞん・よみこみ。','Ekspor atau pulihkan progres siswa ini.')+'</p><button class="paper-small841" onclick="exportSave1000()">'+t1000('Export save','セーブを ほぞん','Ekspor simpanan')+'</button><label class="restore1000">'+t1000('Restore backup','セーブを よみこむ','Pulihkan cadangan')+'<input type="file" accept=".json,application/json" onchange="restoreSave1000(this)"></label>'+(game1000.backupStatus?'<p role="status">'+t1000(game1000.backupStatus==='error'?'Could not read or write the backup.':'Backup download requested.',game1000.backupStatus==='error'?'セーブの エラー':'ほぞんしました。',game1000.backupStatus==='error'?'Cadangan gagal.':'Unduhan diminta.')+'</p>':'')+'</section>';return m};
+const prevClose1000=close841;close841=function(){if(ui841.open==='review1000')return closeReview1000();if(ui841.open==='notes1000'){ui841.open='bond';render();return}return prevClose1000()};
+for(const [code,dict] of Object.entries(words841))Object.assign(dict,{review1000:code==='ja'?'ふくしゅう':code==='id'?'Ulasan':'Study desk',notes1000:code==='ja'?'じゅぎょう ノート':code==='id'?'Catatan pelajaran':'Lesson journal'});
+const milestone1000=[
+['9.2.i','N3 Academy lessons','N3 の じゅぎょう','Pelajaran N3','Five original units, 25 practice questions.'],
+['9.3.i','N2 Academy lessons','N2 の じゅぎょう','Pelajaran N2','Five original units, 25 practice questions.'],
+['9.4.i','N1 Academy lessons','N1 の じゅぎょう','Pelajaran N1','Five original units, 25 practice questions.'],
+['9.5.i','All-level advancement','しんきゅう テスト','Ujian kenaikan','85% mastery of every skill, 30-question Friday exam, 80% pass, earned evolution and N1 graduation record.'],
+['9.6.i','Mojimo study desk','ふくしゅう','Meja belajar','Choose a review category, focus on seen material, no repeated evidence or ticket rewards.'],
+['9.7.i','Lesson journal','じゅぎょう ノート','Catatan pelajaran','Level-filtered taught examples and locked unknown items; existing conversation notebook stays.'],
+['9.8.i','Portable saves','セーブ','Cadangan simpanan','Player-scoped JSON export and confirmed restore.'],
+['9.9.i','Integrated review and exam UI','テストと ノート','Ulasan dan ujian','Unified lesson selection and level-aware practice; readable feedback and mobile scrolling.'],
+['10.0.i','Academy test consolidation','がくえん テスト','Uji Akademi','All milestones in one test build, 9.1 voices and existing art retained. Advanced curriculum is a starter sample, not full JLPT coverage. Advanced reading and listening include English and Indonesian prompts and optional journal romaji.']];
+for(const [v,en,ja,id,desc] of milestone1000)history8111.unshift([v,CH8111(en,ja,id),[CH8111(desc,desc,desc)]]);
+
+
+</script><script type="text/plain" id="stories11">const stories110={"Haru":["A wave washed away the sandcastle before Haru could finish the sketch.","はるさんが かいているとき、なみが すなの おしろを けした。","Ombak menghapus istana pasir sebelum sketsa Haru selesai."],"Miles":["Miles taps out a rhythm on the table. His trumpet solo starts on the offbeat.","マイルズさんは テーブルで リズムを とる。","Miles mengetuk meja mengikuti irama solo trompetnya."],"Bima":["Bima needs someone to hold the camera for the final shot.","ビマさんは カメラを もつ ひとを さがしている。","Bima butuh bantuan memegang kamera untuk adegan terakhir."],"Caio":["Caio recorded the school bell, but a sparrow sang over it.","チャイムと いっしょに すずめの こえが はいった。","Caio merekam bel sekolah sekaligus kicau burung."],"Tobi":["Tobi has one move left to save the queen.","トビさんは あと いってで クイーンを まもる。","Tobi punya satu langkah untuk menyelamatkan ratu."],"Yui":["Yui unfolds a fabric flower. One petal is missing.","ゆいさんの ぬのの はなは はなびらが ひとつ たりない。","Bunga kain Yui kurang satu kelopak."],"Hazel":["Hazel found an unfamiliar leaf on the way to school.","ヘイゼルさんは しらない はっぱを みつけた。","Hazel menemukan daun asing di jalan ke sekolah."],"Febri":["Febri is mixing the exact pink of the first blossom she saw in Bali.","フェブリさんは バリで みた はなの いろを つくる。","Febri mencampur warna merah muda bunga yang dia lihat di Bali."],"Iara":["Iara has two different endings for the same comic.","イアラさんの まんがには おわりが ふたつ ある。","Iara punya dua akhir untuk komik yang sama."],"Amara":["Amara wants an honest opinion on the first line of her story.","アマラさんは おはなしの はじめを よんだ。","Amara ingin pendapat jujur tentang kalimat pembuka ceritanya."],"Jun":["Jun thinks he heard a kingfisher behind the gym.","ジュンさんは たいいくかんの うらで とりの こえを きいた。","Jun mendengar burung di belakang gedung olahraga."],"Elio":["Elio forgot a line and improvised a better one.","エリオさんは せりふを わすれて、あたらしい せりふを つくった。","Elio lupa dialog lalu membuat kalimat yang lebih baik."],"Nils":["Nils has carved a tiny boat. It keeps tipping to the left.","ニルスさんの きの ふねは ひだりに かたむく。","Perahu kayu kecil Nils selalu miring ke kiri."],"Nito":["Nito has a game that takes two people to finish.","ニトさんの ゲームは ふたりで あそぶ。","Gim Nito perlu dua pemain untuk tamat."],"Luc":["Luc drew a fishing boat. A cat has claimed the best seat.","リュックさんの えでは ねこが ふねに のっている。","Di gambar Luc, seekor kucing duduk di perahu."],"Seo-yun":["Seo-yun wants to tie a lucky knot for a nervous friend.","ソユンさんは ともだちに おまもりを つくる。","Seo-yun ingin membuat simpul keberuntungan untuk temannya."],"Giulia":["Giulia can remember the recipe by smell, but never wrote it down.","ジュリアさんは りょうりの においを おぼえている。","Giulia ingat resep dari aromanya tetapi belum pernah menuliskannya."],"Linnea":["Linnea pressed a leaf from home between two blank pages.","リンネアさんの ノートに ふるさとの はっぱが ある。","Linnea menyimpan daun dari kampung halaman di buku catatannya."],"Maria":["Maria flips through a notebook and a butterfly seems to fly out.","マリアさんの ノートの ちょうが うごく。","Kupu-kupu di buku Maria seakan terbang saat halamannya dibalik."],"Inès":["Inès wants to find the same stars she saw in Marseille.","イネスさんは マルセイユで みた ほしを さがす。","Inès ingin menemukan bintang yang dilihatnya di Marseille."],"Peter":["Peter knows the beat on a drum kit. Today he tries it on a taiko for the first time.","ピーターさんは はじめて たいこを たたく。","Peter mencoba irama drumnya pada taiko untuk pertama kali."],"Jorja":["Jorja has a recording of a V8 engine. Can you tell which car it is?","ジョージャさんが くるまの おとを きかせてくれた。","Jorja memutar rekaman mesin V8. Mobil apa itu?"]};
+const trails11=[
+['いっしょに しましょう。','Let’s do it together.','Ayo lakukan bersama.','Issho ni shimashou.'],
+['もっと みたいです。','I want to see more.','Saya ingin melihat lebih banyak.','Motto mitai desu.'],
+['もう一度、お願いします。','One more time, please.','Sekali lagi, ya.','Mou ichido, onegai shimasu.'],
+['だいじょうぶ。がんばって！','It’s okay. You can do it!','Tidak apa-apa. Semangat!','Daijoubu. Ganbatte!'],
+['今日、話せてよかった！','I’m glad we talked today!','Senang bisa bicara hari ini!','Kyou, hanasete yokatta!'],
+['これからも よろしくね。','Let’s stay close.','Mari terus berteman.','Kore kara mo yoroshiku ne.']];
+const hobbies11={...interests820,Peter:['taiko practice','たいこの れんしゅう','latihan taiko'],Jorja:['model cars','くるまの もけい','miniatur mobil'],Nito:['a new project','あたらしい けいかく','proyek baru']};
+const profile11=relProfile880,stage11=stage841,view11=memoryView880;
+function ready11(d,n){return !!d&&!d.active&&!d.advancement820?.active&&contact880(d,n)&&!assemblyDue851(d)}
+function path11(d,n){return rel880(d,n).walks11||[]}
+relProfile880=function(d){
+ const h=profile11(d),n=relUI880.name;if(!n||!ready11(d,n))return h;
+ const p=path11(d,n),label=p.length>=3?T880('Replay your outing','もういちど','Ulangi cerita'):p.at(-1)?.day===d.day?T880('Next chapter tomorrow','つづきは あした','Lanjut besok'):T880('After class','ほうかご','Sepulang sekolah')+' '+(p.length+1)+'/3';
+ return h.replace('</header>','</header><button class="paper-small841" style="margin:4px;min-height:44px" '+(p.length<3&&p.at(-1)?.day===d.day?'disabled':'onclick="walk11()"')+'>✿ '+label+'</button>')
+};
+function walk11(){
+ const d=schedule84(),n=relUI880.name;if(ui841.open!=='relationships880'||!ready11(d,n))return;
+ const p=path11(d,n);if(p.length<3&&p.at(-1)?.day===d.day)return;
+ const rec=mastery860(d).records,seen=objectives860.filter(o=>allowed1000(o)&&rec[o.mid]?.seen&&teaching861[o.mid]?.example);
+ relUI880.walk={n,step:0,chapter:p.length%3,branch:p[0]?.branch,review:seen.sort((x,y)=>Number(!!rec[y.mid].lastWrong)-Number(!!rec[x.mid].lastWrong)||(rec[x.mid].lastDay||0)-(rec[y.mid].lastDay||0))[0]?.mid,roma:false,replay:p.length>=3};
+ relUI880.memory='walk11';ui841.open='memory880';ui841.hide=false;render()
+}
+function current11(){return ui841.open==='memory880'&&relUI880.memory==='walk11'?relUI880.walk:null}
+function leave11(){const g=current11();if(g){relUI880.memory=null;openRelationships880(g.n)}}
+function choose11(step,i){
+ const g=current11(),d=schedule84();if(!g||step!==g.step||!ready11(d,g.n))return;
+ if(i===9){g.roma=!g.roma;render();return}
+ if(step===1){if(!g.chapter)g.branch=i;g.reply=i}
+ if(step===3){
+ const r=rel880(d,g.n),p=r.walks11??=[];
+ if(!g.replay&&p.length===g.chapter&&p.at(-1)?.day!==d.day){
+ p.push({day:d.day,branch:g.branch,reply:g.reply,level:band1000()});r.count++;d.links[g.n]=(d.links[g.n]||0)+1;d.bond++;saveDay84()}
+ if(g.replay&&g.chapter<2){g.chapter++;g.step=0;render();return}leave11();return}
+ g.step++;render()
+}
+stage841=function(d,a){const g=current11();if(!g)return stage11(d,a);
+ const bg=g.chapter===0?restaurantArt890:g.chapter===1?(g.branch?shopArt811:arcadeArt810):sceneArt842.campus;
+ return '<section class="scene841" style="--scene-bg841:url('+bg+')"></section>'};
+memoryView880=function(d){
+ const g=current11();if(!g)return view11(d);
+ const n=g.n,name=esc(friendName84(n)),h=T880(...(hobbies11[n]||hobbies11.Nito)),c=g.chapter,k=g.step,review=teaching861[g.review],L=T880;
+ const intro=[L('At the café, '+name+' opens a notebook. The first page is about '+h+'.','カフェで '+name+'さんが ノートを ひらく。'+h+'。',name+' membuka catatan tentang '+h+' di kafe.'),
+ g.branch?L('You asked to see more. At the shop, '+name+' shows you the first design for the school display.','おみせで '+name+'さんが えを みせてくれた。',name+' menunjukkan rancangan pertama di toko.'):L('You agreed to help. At the arcade, you rehearse together over the noise.','ゲームセンターで いっしょに れんしゅうする。','Kalian berlatih bersama di tengah keramaian arkade.'),
+ g.branch?L('Your class gathers around the display. '+name+' saves the first page for you.','みんなが あつまった。さいしょの ページは あなたの ため。','Teman sekelas berkumpul. Halaman pertama untukmu.'):L('Back at school, '+name+' asks you to give the opening cue.','がっこうで '+name+'さんが あいずを まっている。',name+' menunggu aba-abamu di sekolah.')][c];
+ const opts=[[0,1],[2,3],[4,5]][c],idx=k===1?(c===0?0:c===1?1:4):k===2?[[3,0],[0,4],[5,4]][c][g.reply]:null,line=trails11[idx];
+ const button=(i,t)=>'<button class="paper-small841" onclick="choose11('+k+','+i+')">'+t+'</button>';
+ const art=(x,side,m)=>'<img class="daily-vn-student844 vn-bust845 '+side+'844" src="'+vnPortrait845(x,m)+'" alt="'+esc(friendName84(x))+'">';
+ let body=k===0?'<p>'+(!c&&stories110[n]?L(...stories110[n]):intro)+'</p>':k===3?(review?'<p class="practice11">'+esc(review.example)+'</p><small>'+esc(local84(review.exampleMeaning))+'</small>':'<p>'+intro+'</p>'):'<p lang="ja">'+esc(line[0])+'</p><small>'+gloss880(line)+(g.roma?' · '+line[3]:'')+'</small>';
+ if(k===3&&review)body+='<button class="paper-small841" onclick="listenExample110(this)">♪ '+L('Listen','きく','Dengarkan')+'</button>';
+ let actions=k===1?opts.map((x,i)=>button(i,trails11[x][0]+(g.roma?' · '+trails11[x][3]:'')+' '+gloss880(trails11[x]))).join(''):button(0,k===3&&!g.replay?L('Save memory','おもいでを のこす','Simpan kenangan')+' ♡ +1':L('Next','つぎへ','Lanjut'));
+ return '<div class="daily-vn-cast844 walkCast110">'+art(chosen,'left',k>=2?'happy':'listen')+art(n,'right',k===2?'happy':k===1?'talk':'listen')+'</div><button class="memory-back880" onclick="leave11()">‹ '+L('Friends','ともだち','Teman')+'</button><section class="daily-vn-dialogue844 memory-dialogue880 walk11"><strong>'+name+'</strong> · '+(c+1)+'/3 · '+bandName1000()+' '+body+'<div>'+(line?button(9,'Romaji'):'')+actions+'</div></section>'
+};
+
+function listenExample110(b){
+ const g=current11(),ex=teaching861[g?.review]?.example;
+ const fail=()=>b.textContent=voiceMissing1001();
+ if(!ex||!recordedStudy1001(ex,()=>{},fail))fail()
+}
+const scenes110=[["おちゃをください。","Ocha o kudasai.","Ask for tea at the rehearsal café.","練習のあと、おちゃをたのむ。","Pesan teh di kafe latihan."],["いくらですか。","Ikura desu ka.","Ask the price of a model car.","くるまのおもちゃのねだんをきく。","Tanyakan harga mobil mainan."],["ここです。","Koko desu.","Tell a lost visitor the booth is right here.","おみせはこのばしょだとつたえる。","Katakan bahwa stan ada di sini."],["いっしょにいきませんか。","Issho ni ikimasen ka.","Invite a friend to the lantern walk.","ともだちをさんぽにさそう。","Ajak teman berjalan melihat lampion."],["もういちどおねがいします。","Mou ichido onegai shimasu.","Ask the announcer to repeat that.","もういっかい、いってほしい。","Minta penyiar mengulanginya."],["たいこをたたいてもいいですか。","Taiko o tataite mo ii desu ka.","Ask permission to try the drum.","たいこをつかうきょかをもらう。","Minta izin mencoba drum."],["車を見たことがあります。","Kuruma o mita koto ga arimasu.","Say you have seen the car before.","前にもその車を見たと話す。","Katakan kamu pernah melihat mobil itu."],["雨がふったら、中に入りましょう。","Ame ga futtara, naka ni hairimashou.","Suggest going inside if it rains.","雨の時は中に入ろうとさそう。","Usulkan masuk jika hujan."],["写真をとってくれませんか。","Shashin o totte kuremasen ka.","Ask a friend to take a photo for you.","友だちに写真をたのむ。","Minta teman memotretmu."],["始まる前に知らせてください。","Hajimaru mae ni shirasete kudasai.","Request a reminder before the show starts.","始まるより先に教えてほしい。","Minta diberi tahu sebelum acara dimulai."],["練習することにしました。","Renshuu suru koto ni shimashita.","Tell the band you decided to practice.","自分で練習を決めたと伝える。","Katakan kamu memutuskan untuk berlatih."],["故障のため、動きません。","Koshou no tame, ugokimasen.","Explain that the car will not run because of a breakdown.","車が動かない原因を説明する。","Jelaskan mobil tidak jalan karena rusak."],["道に迷わないように、地図を配ります。","Michi ni mayowanai you ni, chizu o kubarimasu.","Offer maps to prevent visitors getting lost.","迷う人を減らすために地図を渡す。","Bagikan peta agar pengunjung tidak tersesat."],["日が暮れるところです。","Hi ga kureru tokoro desu.","Tell the photographer the sun is about to set.","もうすぐ夜になると伝える。","Katakan matahari akan segera terbenam."],["時間を変えるしかありません。","Jikan o kaeru shika arimasen.","Say rescheduling is the only option.","時間の変更以外に方法がない。","Katakan satu-satunya pilihan adalah mengubah jadwal."],["演奏に先立ち、ご紹介します。","Ensou ni sakidachi, go-shoukai shimasu.","Introduce the musicians before the performance.","開演に先駆けて出演者を紹介する。","Perkenalkan musisi sebelum pertunjukan."],["予算に応じて選びます。","Yosan ni oujite erabimasu.","Choose parts according to the budget.","使える金額に合わせて選ぶ。","Pilih suku cadang sesuai anggaran."],["混雑に伴い、入口を増やします。","Konzatsu ni tomonai, iriguchi o fuyashimasu.","Open more entrances as crowds grow.","人が増えたので入場口を追加する。","Tambah pintu masuk seiring bertambahnya pengunjung."],["雨にもかかわらず、満員です。","Ame ni mo kakawarazu, man'in desu.","Report a full house despite the rain.","雨なのに空席がない。","Laporkan tempat penuh meski hujan."],["確認した上で、放送します。","Kakunin shita ue de, housou shimasu.","Promise to verify the news before broadcasting.","内容を確かめてから放送する。","Pastikan berita benar sebelum disiarkan."],["演奏を中断せざるを得ません。","Ensou o chuudan sezaru o emasen.","Explain that the performance must be interrupted.","やむを得ず演奏を一時止める。","Jelaskan bahwa pertunjukan terpaksa dihentikan sementara."],["安全をおろそかにはできません。","Anzen o orosoka ni wa dekimasen.","Insist that safety cannot be neglected.","安全への配慮が不可欠だと主張する。","Tegaskan keselamatan tidak boleh diabaikan."],["実情に即して対応します。","Jitsujou ni sokushite taiou shimasu.","Adapt the response to actual conditions.","現場の事情に沿った措置を取る。","Sesuaikan tindakan dengan keadaan nyata."],["この光景は忘れがたいです。","Kono koukei wa wasuregatai desu.","Describe the sight as unforgettable.","心に深く残る景色だと表現する。","Gambarkan pemandangan yang sulit dilupakan."],["誤解を招きかねません。","Gokai o manekikanemasen.","Warn that the wording risks misunderstanding.","表現が誤解につながる恐れを指摘する。","Peringatkan bahwa kalimat itu bisa memicu salah paham."]];
+const ageLabels110=[['Baby','あかちゃん','Bayi'],['Child','こども','Anak'],['Adolescent','少年期','Remaja'],['Young adult','青年期','Dewasa muda'],['Fully evolved','最終進化','Evolusi penuh']];
+growthSteps812.forEach((s,i)=>s.label=ageLabels110[i]);
+const coach110=growthPanel812;
+growthPanel812=function(d){
+ const h=coach110(d),i=realGrowth812(d),f=getStory()?.chosen;
+ if(growthUI812.preview)return h;
+ const msg=[['Let’s sound it out.','こえに だして みよう。','Ayo baca keras-keras.'],['Try without romaji.','ローマじ なしで よんでみよう。','Coba tanpa romaji.'],['Try answering from memory.','見ないでこたえてみよう。','Coba jawab dari ingatan.'],['Listen before reading.','読む前に聞いてみよう。','Dengarkan sebelum membaca.'],['Teach me your favorite phrase.','好きな表現を教えて。','Ajari aku ungkapan favoritmu.']][i];
+ return h.replace(/<p class="growth-note812">[^<]*<\/p>/,'<p class="growth-note812">'+T880('Pass the Friday exam and reach the bond target.','金曜のテストときずなの目標を達成しよう。','Lulus ujian Jumat dan capai target ikatan.')+'</p>').replace('</header>','</header><div class="coach110">'+esc(petName(f))+' · '+T880(...msg)+' '+(!d.active?'<button class="paper-small841" onclick="start110()">✎ '+T880('Practice','れんしゅう','Latihan')+'</button>':'')+'</div>')
+};
+let practice110=null;
+function start110(){
+ const d=schedule84();if(!d||d.active||d.advancement820?.active||assemblyDue851(d))return;
+ const b=band1000(),bank=d.phrases110||{},ids=[0,1,2,3,4].map(i=>i+5*(b-1));
+ ids.sort((i,j)=>Number(!!bank[j]?.miss)-Number(!!bank[i]?.miss)||(bank[i]?.day??-1)-(bank[j]?.day??-1)||(bank[i]?.wins||0)-(bank[j]?.wins||0));
+ practice110={ids,at:0,back:ui841.open,mode:0,romaji:false,score:0};ui841.open='practice110';ui841.hide=false;render()
+}
+function end110(){ui841.open=practice110?.back||'bond';practice110=null;render()}
+const norm110=x=>String(x).normalize('NFKC').replace(/[。、？！!?\s.,]/g,'').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+function answer110(skip=false){
+ const p=practice110,d=schedule84();if(!p||p.mode!==1||ui841.open!=='practice110'||!d)return;
+ const i=p.ids[p.at],line=scenes110[i],answer=document.getElementById('reply110')?.value||'';
+ if(!skip&&!norm110(answer))return;
+ p.correct=!skip&&norm110(answer)===norm110(line[0]);p.mode=2;
+ const r=(d.phrases110??={})[i]??={wins:0,day:-1};r.miss=!p.correct;
+ if(p.correct){p.score++;if(r.day!==d.day)r.wins++}
+ r.day=d.day;saveDay84();render()
+}
+function step110(){const p=practice110;if(!p)return;if(p.mode===0)p.mode=1;else if(p.mode===2){p.at++;p.mode=0}else return;render()}
+function practicePanel110(){
+ const p=practice110,i=p.ids[p.at],line=scenes110[i],L=T880;
+ let h='<div class="practice110"><button class="paper-small841" onclick="end110()">‹ '+L('Back','もどる','Kembali')+'</button><h2>'+bandName1000()+' · '+L('In your own words','かいてみよう','Latihan menulis')+'　'+Math.min(p.at+1,5)+'/5</h2>';
+ if(!line)return h+'<h2>'+p.score+'/5</h2><p>'+L('Missed phrases come first next time.','つぎは まちがえた ことばから。','Ungkapan yang terlewat muncul lebih dulu nanti.')+'</p></div>';
+ h+='<p>'+L(...line.slice(2))+'</p>';
+ if(p.mode===1)return h+'<form onsubmit="event.preventDefault();answer110()"><label>'+L('Write the phrase you studied.','ならった ぶんを かいてね。','Tulis kalimat yang dipelajari.')+'<input lang="ja" id="reply110" maxlength="120" autocomplete="off" autocapitalize="off"></label><button class="paper-small841">'+L('Check','かくにん','Periksa')+'</button> <button class="paper-small841" type="button" onclick="answer110(true)">'+L('Show answer','こたえ','Lihat jawaban')+'</button></form></div>';
+ if(p.mode===2)h+='<b>'+(p.correct?'✓ '+L('You got it!','できた！','Benar!'):L('Model answer','れい','Contoh jawaban'))+'</b>';
+ return h+'<h3 lang="ja">'+esc(line[0])+'</h3><details><summary>Romaji</summary>'+esc(line[1])+'</details><button class="paper-small841" onclick="step110()">'+(p.mode===0?L('Try from memory','みないで かく','Coba dari ingatan'):L('Next','つぎ','Lanjut'))+'</button></div>'
+}
+const originalPanel110=menuContent841,oldClose110=close841;
+menuContent841=function(d,a,p){
+ if(ui841.open==='practice110'&&practice110)return {kind:'review1000',html:practicePanel110()};
+ const m=originalPanel110(d,a,p);
+ if(m&&['settings','bond'].includes(m.kind)&&!a&&!d.advancement820?.active&&!assemblyDue851(d))m.html='<div class="toolbar1000"><button class="paper-small841" onclick="start110()">✎ '+T880('Write Japanese','にほんごを かく','Menulis bahasa Jepang')+'</button><button class="paper-small841" onclick="openRelationships880()">♡ '+T880('After class','ほうかご','Sepulang sekolah')+'</button></div>'+m.html;
+ return m
+};
+close841=function(){if(ui841.open==='practice110')return end110();return oldClose110()};
+
+const recordings110={"Jorja": "academy11/jorja.json", "Amara": "academy11/amara.json", "Nito": "academy11/nito.json", "Elio": "academy11/elio.json", "Inès": "academy11/ines.json", "Miles": "academy11/miles.json", "Nils": "academy11/nils.json", "Bima": "academy11/bima.json", "Iara": "academy11/iara.json", "Maria": "academy11/maria.json", "Peter": "academy11/peter.json", "Jun": "academy11/jun.json", "Febri": "academy11/febri.json", "Tobi": "academy11/tobi.json", "Seo-yun": "academy11/seo-yun.json", "Caio": "academy11/caio.json", "Hazel": "academy11/hazel.json", "Luc": "academy11/luc.json", "Giulia": "academy11/giulia.json", "Linnea": "academy11/linnea.json"};
+const priorMatch110=voice910Match,originalSpeak110=voice910Play,variants110=new Map(),packs110=new Map();
+function register110(name,rows){
+ const v=VOICEPACK910[name]??={clips:[]};
+ for(const [text,early,late] of rows){
+ const slots=[early,late].map(file=>file?v.clips.push({text,file:'data:audio/mpeg;base64,'+file})-1:-1);
+ variants110.set(name+'|'+voice910Norm(text),slots)
+ }
+}
+function fetch110(n){
+ if(!Object.hasOwn(recordings110,n))return Promise.resolve();
+ if(!packs110.has(n))packs110.set(n,fetch(recordings110[n],{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{register110(n,rows);v101Decorate()}).catch(()=>packs110.delete(n)));
+ return packs110.get(n)
+}
+const loadOld110=v101Load;
+v101Load=function(n){return loadOld110(n).then(()=>fetch110(n))};
+function senior110(level,idx){return level>=5||idx%4<level-1}
+voice910Match=function(n,s){
+ const pair=variants110.get(n+'|'+voice910Norm(s));
+ if(!pair)return priorMatch110(n,s);
+ const level=view==='schoolDay'?band1000():1;
+ const k=trails11.findIndex(x=>voice910Norm(x[0])===voice910Norm(s));
+ const i=pair[senior110(level,k)?1:0];
+ if(i<0)return priorMatch110(n,s);
+ return {name:n,index:i,clip:VOICEPACK910[n].clips[i]}
+};
+voice910Play=function(n,i,b,opts){
+ const ok=originalSpeak110(n,i,b,opts);
+ const el=document.querySelector('.walkCast110 .right844'),a=voice910.audio;
+ if(ok&&el&&a&&current11()?.n===n){
+ a.addEventListener('playing',()=>el.classList.add('talking110'),{once:true});
+ for(const e of ['pause','ended','error'])a.addEventListener(e,()=>el.classList.remove('talking110'),{once:true})
+ }
+ return ok
+};
+const expected110=v101Expected;
+v101Expected=function(n){const rows=expected110(n);for(const line of trails11)if(!rows.some(x=>v101norm(x)===v101norm(line[0])))rows.push(line[0]);return rows};
+const priorWalk110=walk11;
+walk11=function(){const n=relUI880.name;if(n)fetch110(n);priorWalk110()};
+const profileSound110=relProfile880;
+relProfile880=function(d){
+ const n=relUI880.name,h=profileSound110(d);
+ if(!n||!contact880(d,n)||!recordings110[n])return h;
+ const i=(d.day+cast.findIndex(c=>c.name===n))%6;
+ return h.replace('</header>','</header><button class="paper-small841" style="min-height:44px" onclick="sample110(this,'+i+')">♪ '+esc(trails11[i][0])+' · '+bandName1000()+'</button>')
+};
+async function sample110(b,i){
+ const n=relUI880.name;if(!n||!b.isConnected)return;
+ if(!voice910CanHear()){b.textContent=T880('Enable voices in Settings','せっていで ボイスを オンにしてね','Aktifkan suara di pengaturan');return}
+ await v101Load(n);
+ if(!b.isConnected||n!==relUI880.name)return;
+ if(!v101Play(n,trails11[i][0],b))b.textContent=gloss880(trails11[i])||trails11[i][0]
+}
+
+/* Academy 12 — campus visits are part of the current student's school day. */
+const txt12=(...a)=>T880(...a);
+const places12=[['School gate','こうもん','Gerbang'],['Classroom','きょうしつ','Kelas'],['Café','カフェ','Kafe'],['Shop','おみせ','Toko'],['Arcade','ゲームセンター','Arkade']];
+const season12=[['Spring picnic','おはなみ','Piknik musim semi','🌸'],['Summer fireworks','はなび','Kembang api','🎆'],['Autumn excursion','えんそく','Wisata musim gugur','🍁'],['New Year visit','はつもうで','Kunjungan tahun baru','🎍']];
+let visit12=null;
+function state12(d){return d.life12??={sessions:{},stamps:{},rivals:{},album:[],trip:{},best:{}}}
+function available12(d){return d&&view==='schoolDay'&&!d.active&&!d.advancement820?.active&&!assemblyDue851(d)&&d.slot<6}
+function seasonIndex12(d){return Math.floor(((date814(d).getUTCMonth()+9)%12)/3)}
+function schedule12(d){
+ const people=friendState851(d).contacts.filter(n=>n!==chosen);
+ const order=people.map((n,i)=>({n,i,spot:(i+d.day+2*d.slot)%5}));return order.sort((a,b)=>((a.i+d.day+d.slot)%people.length)-((b.i+d.day+d.slot)%people.length))
+}
+function invite12(d){const a=schedule12(d);return a.length?a[(d.day*7+d.slot)%a.length]:null}
+function act12(fn,title,style=''){return '<button type="button" class="paper-small841 '+style+'" onclick="'+fn+'">'+title+'</button>'}
+function open12(dest=-1){
+ const d=schedule84();if(!available12(d))return;
+ visit12={back:ui841.open,spot:0,x:44,y:83,last:0,phase:'walk',i:0,detail:false};ui841.open='campus12';ui841.hide=false;
+ if(dest>=0)arrive12(dest);else render()
+}
+function exit12(){if(!visit12)return;ui841.open=visit12.back;ui841.hide=false;visit12=null;render()}
+function arrive12(dest){
+ const g=visit12;if(!g||!Number.isInteger(dest)||dest<0||dest>4)return;
+ g.spot=dest;g.phase='visit';g.detail=false;g.wrong=false;g.index=0;g.score=0;g.peer=schedule12(schedule84()).find(x=>x.spot===dest)?.n;render()
+}
+function gate12(){if(!visit12)return;visit12.phase='walk';visit12.last=0;visit12.x=44;visit12.y=83;render()}
+function move12(e,dest=-1){
+ const g=visit12,field=document.getElementById('path12');if(!field||g?.phase!=='walk')return;
+ const r=field.getBoundingClientRect(),now=performance.now(),run=g.last>0&&now-g.last<420;
+ g.last=now;
+ const x=dest<0?Math.min(94,Math.max(6,100*(e.clientX-r.left)/r.width)):10+20*dest;
+ const y=dest<0?Math.min(92,Math.max(58,100*(e.clientY-r.top)/r.height)):67;
+ const actor=document.getElementById('actor12'),pet=document.getElementById('pet12');if(!actor||!pet)return;
+ const origin=actor.getBoundingClientRect(),sx=100*(origin.left+origin.width/2-r.left)/r.width,sy=100*(origin.bottom-r.top)/r.height;
+ const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.max(240,Math.hypot(x-sx,y-sy)*(run?10:23));
+ const seq=g.seq=(g.seq||0)+1;
+ const draw=t=>{
+ if(visit12!==g||g.seq!==seq||!field.isConnected||g.phase!=='walk')return;
+ const u=duration?Math.min(1,(t-now)/duration):1;
+ const ax=sx+(x-sx)*u,ay=sy+(y-sy)*u;
+ for(const [el,offset] of [[actor,0],[pet,-6]]){
+ el.style.left=Math.max(3,ax+offset)+'%';el.style.top=ay+'%';el.classList.toggle('stride12',u<1);el.style.setProperty('--pace',run?'.19s':'.34s');el.style.setProperty('--dir',x>=sx?1:-1)}
+ if(motionFrames844[chosen])actor.firstElementChild.src=sprite844(chosen,motionFrame844({moving:u<1,phase:(t-now)/52,run}));
+ if(u<1)requestAnimationFrame(draw);else{g.x=x;g.y=y;if(dest>=0)arrive12(dest)}
+ };requestAnimationFrame(draw)
+}
+const nativeMenu12=menuContent841,nativeStage12=stage841,nativeClose12=close841;
+close841=function(){if(ui841.open==='campus12')return exit12();return nativeClose12()};
+menuContent841=function(d,a,p){
+ if(ui841.open==='campus12'&&visit12)return null;
+ const m=nativeMenu12(d,a,p);
+ if(m&&available12(d)&&['choose','phone','bond','settings','calendar'].includes(m.kind)){
+ const peer=invite12(d),lead=act12('open12()',txt12('Explore campus','がっこうを あるく','Jelajahi sekolah'));
+ const prompt=peer&&['choose','phone'].includes(m.kind)?act12('open12('+peer.spot+')','✉ '+esc(friendName84(peer.n))+' · '+txt12(...places12[peer.spot])):'';
+ m.html='<div class="toolbar1000">'+lead+prompt+'</div>'+m.html}
+ return m
+};
+stage841=function(d,a){
+ if(ui841.open!=='campus12'||!visit12)return nativeStage12(d,a);
+ const g=visit12,walking=g.phase==='walk',bg=walking?sceneArt842.campus:[sceneArt842.campus,sceneArt842.classroom,restaurantArt890,shopArt811,arcadeArt810][g.spot];
+ const who=invite12(d),pet=getStory().chosen,roster=schedule12(d);
+ const header=act12('exit12()','‹ '+txt12('School day','もどる','Hari sekolah'))+'<strong>'+dayDate841(d)+' · '+bandName1000()+'</strong>'+act12('album12()',txt12('Yearbook','アルバム','Album'));
+ let content='';
+ if(walking){
+ content='<div id="path12" onclick="move12(event)"><div class="stops12">'+places12.map((l,i)=>{const n=roster.find(x=>x.spot===i)?.n;return act12('event.stopPropagation();move12(event,'+i+')',txt12(...l)+'<small>'+(n?esc(friendName84(n)):'◇')+'</small>',who?.spot===i?'invited12':'')}).join('')+'</div><div id="actor12" class="walker12" style="left:'+g.x+'%;top:'+g.y+'%"><img src="'+sprite844(chosen,0)+'" alt=""></div><div id="pet12" class="walker12" style="left:'+(g.x-6)+'%;top:'+g.y+'%">'+petImg(pet,'baby',petName(pet))+'</div></div><footer>'+txt12('Tap to walk · tap again to run · tap a destination to enter','タップで あるく・もういちどで はしる','Ketuk untuk berjalan · ketuk lagi untuk berlari')+'</footer>'
+ }else{
+ const n=g.peer,face=g.wrong?'listen':g.phase==='result'?'happy':'talk';
+ content=(n?'<img class="friend12" src="'+vnPortrait845(n,face)+'" alt="'+esc(friendName84(n))+'">':'')+'<article class="sheet12 '+(!n?'wide12':'')+'">'+panel12(d,g)+'</article>'
+ }
+ return '<section class="scene841 campus12" style="--scene-bg841:url('+bg+')"><header>'+header+'</header>'+content+'</section>'
+};
+function album12(){if(!visit12)return;visit12.phase='album';render()}
+function peer12(){
+ const d=schedule84(),n=visit12?.peer;if(!n||!available12(d)||!contact880(d,n))return;
+ visit12=null;openRelationships880(n)
+}
+function tripKey12(d){return schoolYear851(d)+'/'+seasonIndex12(d)}
+function tasks12(d,g){
+ const base=(band1000()-1)*5,spot=g.spot;
+ const rec=mastery860(d).records;
+ const seen=objectives860.filter(o=>ids1000().includes(o.unit)&&rec[o.mid]?.seen&&o.cat!=='listening'&&o.options?.length>=2).sort((a,b)=>Number(!!rec[b.mid].lastWrong)-Number(!!rec[a.mid].lastWrong));
+ const make=i=>({prompt:txt12(...scenes110[i].slice(2)),options:[0,1,2].map(n=>scenes110[base+(i-base+n)%5][0]),correct:0,hint:scenes110[i][1]});
+ const rows=[make(base+[2,4,0,1,3][spot]),make(base+(spot+d.day)%5)];
+ for(const o of seen.slice(0,3))rows.push({prompt:esc(local84(o.p)),options:o.options.slice(),correct:o.correct,hint:teaching861[o.mid]?.example||o.p.ja,mid:o.mid});
+ for(let i=0;rows.length<5;i++)if(!rows.some(r=>r.options[0]===scenes110[base+i][0]))rows.push(make(base+i));
+ return rows.map(q=>({...q,order:shuffle820(q.options.map((_,i)=>i))}))
+}
+function begin12(kind){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='visit'||!['trip','duel','practice'].includes(kind)||kind==='duel'&&!g.peer)return;
+ g.kind=kind;g.qs=tasks12(d,g).slice(0,kind==='practice'?2:kind==='trip'?3:5);g.index=0;g.score=0;g.phase='quiz';g.help=false;g.wrong=false;g.target=2+(d.day+g.spot)%3;render()
+}
+function choose12(i,idx){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='quiz'||idx!==g.index)return;
+ const q=g.qs[idx];if(!q.order.includes(i))return;
+ g.wrong=q.correct!==i;if(!g.wrong&&!g.help)g.score++;g.phase='feedback';
+ if(q.mid&&!g.help)evidence860(d,q.mid,!g.wrong,'conversation');
+ render()
+}
+function hint12(){if(visit12?.phase==='quiz'){visit12.help=true;render()}}
+function next12(){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='feedback')return;
+ if(++g.index<g.qs.length){g.phase='quiz';g.help=false;g.wrong=false;render();return}
+ g.phase='result';const s=state12(d),key=d.day+'/'+g.kind,trip=tripKey12(d),n=g.peer;
+ g.reward='';const passed=g.kind==='duel'?g.score>g.target:g.score===g.qs.length;
+ if(passed&&!s.sessions[key]&&(g.kind!=='trip'||!s.stamps[trip])){
+  s.sessions[key]=true;d.bond=(d.bond||0)+1;g.reward='♡ +1';
+  if(n){d.links[n]=(d.links[n]||0)+1;rel880(d,n).count++}
+  if(g.kind==='duel'){s.rivals[n]=(s.rivals[n]||0)+1;d.tickets=(d.tickets||0)+1;g.reward+=' · 🎟 +1'}
+  if(g.kind==='trip'){s.stamps[trip]={day:d.day,n,season:seasonIndex12(d)};d.tickets=(d.tickets||0)+2;g.reward+=' · 🎟 +2 '+season12[seasonIndex12(d)][3]}
+  s.album.unshift({day:d.day,n,kind:g.kind,spot:g.spot,level:band1000(),year:schoolYear851(d)});s.album.length=Math.min(48,s.album.length);saveDay84()
+ }
+ render()
+}
+function panel12(d,g){
+ const L=txt12,s=state12(d),n=g.peer,peer=n?esc(friendName84(n)):'',season=season12[seasonIndex12(d)],back=act12('gate12()','‹ '+L('Campus','がっこう','Sekolah'));
+ if(g.phase==='album'){
+  const grad=d.graduated1000;
+  return back+'<h2>'+L('School year','がくねん','Tahun sekolah')+' '+(schoolYear851(d)+1)+' · '+bandName1000()+'</h2>'+
+  (grad?'<h3>✿ '+L('Graduated','そつぎょう','Lulus')+' · '+grad.score+'%</h3>':'<p>'+L('Pass the N1 final to graduate.','N1に ごうかくして そつぎょう。','Lulus ujian N1 untuk wisuda.')+'</p>')+
+  '<p>'+Object.values(s.stamps).map(v=>season12[v.season][3]).join(' ')+'</p>'+
+  s.album.map(e=>'<p>'+e.day+' · N'+(6-e.level)+' · '+L(...places12[e.spot])+' '+(e.n?esc(friendName84(e.n)):'')+'</p>').join('')+
+  '<h3>'+L('Where to meet','まちあわせ','Tempat bertemu')+'</h3>'+schedule12(d).map(x=>act12('arrive12('+x.spot+')',esc(friendName84(x.n))+' · '+L(...places12[x.spot])).replace('arrive12('+x.spot+')','meet12('+cast.findIndex(c=>c.name===x.n)+')')).join('')
+ }
+ let h=back+'<h2>'+L(...places12[g.spot])+'　'+peer+'</h2>';
+ if(g.phase==='visit'){
+  if(n)h+='<p>'+L(...stories110[n])+'</p>'+act12('peer12()',L('Spend time together','いっしょに あそぶ','Bersama teman'))+act12("begin12('duel')",L('Study challenge','べんきょう しょうぶ','Tantangan belajar')+' · '+(s.rivals[n]||0)+' ★');
+  return h+act12("begin12('practice')",L('Try a conversation','かいわ','Percakapan'))+act12("begin12('trip')",season[3]+' '+L(...season.slice(0,3))+(s.stamps[tripKey12(d)]?' ✓':' · 🎟 2'))
+ }
+ if(g.phase==='result')return h+'<p>'+g.score+'/'+g.qs.length+(g.kind==='duel'?' · '+peer+' '+g.target+'/5':'')+' '+g.reward+'</p>'+act12('arrive12('+g.spot+')',L('Continue','つづける','Lanjut'));
+ const q=g.qs[g.index];
+ h+='<small>'+(g.kind==='trip'?season[3]+' '+L(...season.slice(0,3)):g.kind==='duel'?peer+' '+g.target+'/5':'')+'　'+(g.index+1)+'/'+g.qs.length+'</small><p>'+q.prompt+'</p>';
+ if(g.phase==='feedback')return h+'<h3>'+(g.wrong?'↺ ':'✓ ')+esc(q.options[q.correct])+'</h3>'+act12('next12()',L('Next','つぎ','Lanjut'));
+ return h+q.order.map(i=>act12('choose12('+i+','+g.index+')',esc(q.options[i]))).join('')+(g.help?'<p>'+esc(q.hint)+'</p>':act12('hint12()',L('Mojimo hint · practice only','ヒント・れんしゅう','Petunjuk · latihan saja')))
+}
+function meet12(i){const n=cast[i]?.name,d=schedule84(),x=schedule12(d).find(p=>p.n===n);if(!x||!visit12)return;arrive12(x.spot);visit12.peer=n;render()}
+
+const situ12=[
+ [['Ask where the station is.','えきの ばしょを きく。','Tanyakan letak stasiun.'],'えきはどこですか。','えきはいつですか。','えきはだれですか。','Eki wa doko desu ka.'],
+ [['Ask to borrow a pencil.','えんぴつを かりたい。','Pinjam pensil.'],'えんぴつをかしてください。','えんぴつをかします。','えんぴつをうります。','Enpitsu o kashite kudasai.'],
+ [['Order two cups of tea.','おちゃを ふたつ たのむ。','Pesan dua cangkir teh.'],'おちゃをふたつください。','おちゃをひとつください。','おみずをふたつください。','Ocha o futatsu kudasai.'],
+ [['Ask to try it on.','きてみたいと いう。','Minta izin mencoba pakaian.'],'きてみてもいいですか。','きてください。','きなくてもいいです。','Kite mite mo ii desu ka.'],
+ [['Ask to play one more time.','もういっかい あそびたい。','Ajak bermain sekali lagi.'],'もういちどあそびませんか。','もうかえりませんか。','きのうあそびました。','Mou ichido asobimasen ka.'],
+ [['Invite a friend to sit under the cherry tree.','さくらの したに さそう。','Ajak duduk di bawah pohon sakura.'],'さくらのしたにすわりませんか。','さくらをみませんでした。','さくらのしたでねました。','Sakura no shita ni suwarimasen ka.'],
+ [['Ask when the fireworks start.','はなびが はじまる じかんを きく。','Tanyakan jam mulai kembang api.'],'はなびはなんじからですか。','はなびはいくらですか。','はなびはどこですか。','Hanabi wa nanji kara desu ka.'],
+ [['Tell the group the bus leaves at nine.','バスは くじに しゅっぱつ。','Beri tahu bus berangkat pukul sembilan.'],'バスはくじにでます。','バスはしちじにでます。','バスはくじにつきます。','Basu wa kuji ni demasu.'],
+ [['Greet a friend on New Year’s Day.','おしょうがつの あいさつ。','Sapa teman pada Tahun Baru.'],'あけましておめでとう。','おやすみなさい。','ごちそうさまでした。','Akemashite omedetou.']
+];
+function sceneTask12(i){const row=situ12[i];return {prompt:txt12(...row[0]),options:row.slice(1,4),correct:0,hint:row[4],order:shuffle820([0,1,2])}}
+const tasksBefore12=tasks12;
+tasks12=function(d,g){
+ const qs=tasksBefore12(d,g);
+ if(g.kind==='trip')return [sceneTask12(5+seasonIndex12(d)),sceneTask12(g.spot),qs[2]];
+ if(g.kind==='practice')return [sceneTask12(g.spot),qs[2]];
+ return [sceneTask12(g.spot),...qs.slice(1)]
+};
+const beforeGrade12=panel12;
+panel12=function(d,g){
+ let h=beforeGrade12(d,g);
+ if(g.phase==='album'){
+ const level=band1000(),age=Math.max(level-1,schoolYear851(d)),L=txt12;
+ const history=(d.advancement820?.attempts||[]).filter(x=>x.passed);
+ h+='<h3>'+L('Growing together','いっしょに せいちょう','Tumbuh bersama')+' · +'+age+' '+L('years','ねん','tahun')+'</h3>'+history.map(x=>'<p>✿ N'+(6-(x.band||1))+' · '+x.score+'%</p>').join('');
+ if(d.graduated1000)h+=act12('ceremony12()',L('Graduation ceremony','そつぎょうしき','Wisuda'));
+ }
+ if(g.phase==='ceremony')return act12('album12()','‹ '+txt12('Yearbook','アルバム','Album'))+'<h2>✿ '+txt12('Graduation','そつぎょう','Wisuda')+'</h2><h3>卒業おめでとうございます。</h3><p>'+txt12('You arrived with an egg. Today, you and your Mojimo leave as graduates.','たまごといっしょに 来た日から、きょうまで。ふたりで そつぎょうです。','Dulu kamu datang membawa telur. Hari ini kalian lulus bersama.')+'</p><p>'+esc(friendName84(chosen))+' · '+esc(petName(getStory().chosen))+' · N1 · '+d.graduated1000.score+'%</p>';
+ return h
+};
+function ceremony12(){const d=schedule84();if(!visit12||!d.graduated1000)return;visit12.phase='ceremony';visit12.peer=null;render()}
+
+for(const id of allPets810){
+ if(!growthPets812.includes(id))growthPets812.push(id);
+ growthArtAssets812[id]=Array.from({length:4},(_,i)=>'academy12/'+id+'-'+i+'.webp')
+}
+growthSteps812.forEach((g,i)=>g.form=i);
+const beforeGrowth12=growthArt812;
+growthArt812=function(id,i){return id==='Kitsune'&&!i?collectionPetArt810(id,'baby'):beforeGrowth12(id,i)};
+const beforeAlbum12=collectionPetArt810;
+collectionPetArt810=function(id,form){
+ const d=view==='schoolDay'?schedule84():null,stage=d&&form==='baby'&&collection810(d).pets[id]?realGrowth812(d):0;
+ return stage>0&&growthArtAssets812[id]?'<img src="'+growthArtAssets812[id][stage-1]+'" alt="'+esc(petName(id))+'">':beforeAlbum12(id,form)
+};
+const beforeSound12=fetch110;
+fetch110=function(n){return beforeSound12(n).then(()=>{if(!['Febri','Miles','Nils'].includes(n))return;if(!extra12[n])extra12[n]=fetch('academy12/'+n+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{const v=VOICEPACK910[n]??={clips:[]};for(const x of rows)if(!voice910Match(n,x.text))v.clips.push(x);v101Decorate()}).catch(()=>delete extra12[n]);return extra12[n]})};
+const extra12={};
+const prevRender12=render;
+let expression12=0;
+render=function(){
+ const out=prevRender12();clearTimeout(expression12);
+ const g=current11(),img=g&&app.querySelector('.walkCast110 .right844');
+ if(img&&vnArt845[g.n]?.talk&&vnArt845[g.n]?.listen&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const tick=()=>{
+ if(!img.isConnected)return;
+ if(voice910.active?.name===g.n&&voice910.audio&&!voice910.audio.paused){
+ const emotion=Math.floor(voice910.audio.currentTime*7)%2?'talk':'listen';if(img.dataset.emotion!==emotion){img.dataset.emotion=emotion;img.src=vnPortrait845(g.n,emotion)}
+ }else if(img.dataset.emotion){delete img.dataset.emotion;img.src=vnPortrait845(g.n,g.step===2?'happy':'listen')}
+ expression12=setTimeout(tick,110)
+ };tick()}
+ return out
+};
+
+</script>
+<script>
+async function launch(){
+ const status=document.getElementById('status'),retry=document.getElementById('retry');retry.hidden=true;status.textContent='Preparing the Academy…';
+ try {
+ const response=await fetch('mojimo-v9.1.i.html',{cache:'default'});if(!response.ok)throw Error('Base game unavailable');
+ let html=await response.text();const tail='<script>render();opening821.setReady();<'+'/script>';
+ if(!html.includes(tail)||!html.includes('mojimo-voice910.i.js'))throw Error('Unexpected base version');
+ html=html.replace(/9\.1\.i/g,'12.0.i').replace('src="mojimo-voice910.i.js"','src="mojimo-voice910.i.js?v=1001"').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"><link rel="stylesheet" href="mojimo-voice101.i.css"><style>.walk11{height:auto!important;max-height:54dvh!important;overflow:auto!important}.walk11 button{min-height:44px;white-space:normal}.walk11>div{display:flex;flex-wrap:wrap;gap:4px}.walk11>div button{flex:1 1 25%}@media(prefers-reduced-motion:no-preference){.walk11{animation:show11 .25s ease-out}@keyframes show11{from{opacity:.4;transform:translateY(6px)}}}.practice110{max-height:68dvh;overflow:auto;overscroll-behavior:contain;padding:8px 14px 24px;line-height:1.45} .practice110 input{display:block;margin:10px 0;width:97%;font-size:18px;border:1px solid #aa8757;border-radius:8px;padding:10px;background:#fffdf4;color:#283e40} .practice110 details,.practice110 button,.walk11 button,.coach110 button{min-height:44px;touch-action:manipulation} .walk11{max-height:55dvh!important;overflow:auto!important;overscroll-behavior:contain;padding-bottom:max(10px,env(safe-area-inset-bottom))!important} .walk11>div button{font-size:clamp(13px,1.85vw,18px);line-height:1.3} .coach110{margin:4px 0;padding:6px;border-inline-start:3px solid #c6955f} @media(prefers-reduced-motion:no-preference){ .walkCast110 .left844{animation:entry110 .32s ease-out} .walkCast110 .right844{animation:entry110 .35s ease-out,breath110 4.2s ease-in-out .38s infinite} .walkCast110 .right844.talking110{animation:say110 .65s ease-in-out infinite} .growth-art812 .growth-pet812,.growth-art812 .growth-baby812{animation:breath110 3.5s ease-in-out infinite} @keyframes entry110{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}} @keyframes say110{50%{translate:0 -3px;rotate:.35deg}} @keyframes breath110{50%{translate:0 -3px;scale:1.005 1.01}} } .world841:has(.campus12)>.top841,.world841:has(.campus12)>.timeline841,.world841:has(.campus12)>.walk-label841{display:none!important} .world841 .campus12{position:absolute!important;inset:0!important;z-index:380!important;overflow:hidden;pointer-events:auto!important;background:linear-gradient(#15343170,transparent 45%,#132c3880),var(--scene-bg841) center/cover no-repeat;color:#173b39;isolation:isolate} .campus12 header,.campus12 footer{position:absolute;z-index:5;display:flex;align-items:center;justify-content:space-between;left:max(2%,env(safe-area-inset-left));right:max(2%,env(safe-area-inset-right));top:2%;color:#fff8e4;text-shadow:0 2px 6px #102d31;font-size:clamp(14px,2.1vw,22px)} .campus12 footer{top:auto;bottom:1.5%;justify-content:center;pointer-events:none;background:#123b3aba;border-radius:20px;font:500 clamp(12px,1.6vw,18px) system-ui;padding:3px 8px} .campus12 button,.campus12 .paper-small841{position:static;display:inline-block;pointer-events:auto;min-height:44px;max-width:100%;border:1px solid #b39760;border-radius:11px;background:#fff8e7;color:#21514b;box-shadow:0 3px 10px #192f3826;padding:6px 11px;font:600 clamp(13px,1.6vw,18px) system-ui;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation;cursor:pointer;line-height:1.25} .campus12 button:is(:hover,:focus-visible),.campus12 button.invited12{background:#21514b;color:#fff5da} #path12{position:absolute;inset:0;touch-action:manipulation;cursor:pointer;user-select:none;pointer-events:auto;z-index:2} .stops12{position:absolute;top:23%;left:2%;right:2%;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw} .stops12 small{display:block;margin:4px 0 0;font-weight:400} .walker12{position:absolute;transform:translate(-50%,-100%);height:35%;pointer-events:none;filter:drop-shadow(1px 5px 3px #18312a55)} .walker12 img{height:100%;width:auto;object-fit:contain;transform-origin:center bottom;scale:var(--dir,1) 1} #pet12{height:14%}.walker12.stride12 img{animation:stride12 var(--pace) infinite alternate ease-in-out} @keyframes stride12{to{translate:0 -5%;rotate:2deg}} .campus12 .friend12{position:absolute;bottom:0;left:0;width:44%;height:83%;object-fit:contain;object-position:center bottom;z-index:2;pointer-events:none} .campus12 .sheet12{position:absolute;right:max(3%,env(safe-area-inset-right));width:55%;top:max(16%,55px);bottom:4%;border:1px solid #c7ad73;border-radius:18px;background:#fff7e9f7;box-shadow:0 15px 50px #15322b44;padding:clamp(12px,2vw,32px);overflow:auto;overscroll-behavior:contain;pointer-events:auto;z-index:4;line-height:1.45;font:clamp(15px,1.85vw,21px)/1.45 system-ui} .sheet12.wide12{width:70%;right:15%}.sheet12 button{margin:3px}.sheet12 h2{font:600 1.2em Georgia,serif;margin:7px 0}.sheet12 p{margin:8px 0}.sheet12 small{font-size:.87em} @media(prefers-reduced-motion:no-preference){.friend12{animation:entry110 .38s ease-out,breath110 4s infinite ease-in-out}.sheet12{animation:entry110 .22s ease-out}.pet841 img{animation:breath110 3.4s infinite ease-in-out}} </style></head>').replace(tail,'<script>'+document.getElementById('study11').textContent+'<'+'/script><script src="hanae-read-10.i.js?v=1012"><'+'/script><script src="mojimo-voice101.i.js"><'+'/script>'+'<script>'+document.getElementById('stories11').textContent+'<'+'/script>'+tail);
+ document.open();document.write(html);document.close();
+ }catch(e){status.textContent='The game could not finish loading. Check your connection and retry.';retry.hidden=false;console.error(e)}
+}
+launch();
+</script></body></html>
+
