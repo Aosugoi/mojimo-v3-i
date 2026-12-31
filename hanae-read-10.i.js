@@ -76,7 +76,7 @@ function hanaeReadScene1010(){
  const q=questions84(a.id,d)[a.q];if(!q)return null;
  const feedback=a.answered||a.selected>=0,skipped=a.skipped860?.includes(a.q),kind=skipped?'skipped':a.answered?'correct':'wrong';
  if(feedback)return {scene:'feedback:'+d.day+':'+a.q+':'+a.selected+':'+kind,key:hanaeReadKey1010('feedback:'+kind),after:!skipped&&q.mid?hanaeReadKey1010('teach:'+q.mid):null,target:'.practice-feedback861'};
- return {scene:'practice:'+d.day+':'+a.q+':'+q.mid,key:q.mid?hanaeReadKey1010('question:'+q.mid):null,prompt:local84(q.p),target:'.class-question842'}
+ return {scene:'practice:'+d.day+':'+a.q+':'+q.mid,key:q.mid?hanaeReadKey1010((typeof alternate860!=='undefined'&&alternate860[q.mid]&&hanaeReadNorm1010(local84(alternate860[q.mid]))===hanaeReadNorm1010(local84(q.p))?'alternate:':'question:')+q.mid):null,prompt:local84(q.p),prefix:q.category==='reading'?hanaeReadExample1010(teaching861[q.mid]):null,prefixText:q.category==='reading'?teaching861[q.mid]?.example:null,target:'.class-question842'}
 }
 async function hanaeReadPlay1010(s,manual=false){
  if(!s||!voice820||voice910Vol('Hanae Sensei')<=0||(!manual&&!hanaeRead1010.enabled))return false;
@@ -88,7 +88,12 @@ async function hanaeReadPlay1010(s,manual=false){
  if(!cur())return false;
  let c=clip||s.fallback;
  // Review questions may use alternate wording; never read a different prompt.
- if(s.prompt&&c&&hanaeReadNorm1010(s.prompt)!==hanaeReadNorm1010(c.text))c=null;
+ let readingPrefix=null;
+ if(s.prompt&&c&&hanaeReadNorm1010(s.prompt)!==hanaeReadNorm1010(c.text)){
+  const parts=String(s.prompt).split(/\s+—\s+/);
+  if(parts.length===2&&s.prefix&&hanaeReadNorm1010(parts[0])===hanaeReadNorm1010(s.prefixText)&&hanaeReadNorm1010(parts[1])===hanaeReadNorm1010(c.text))readingPrefix=s.prefix;else c=null;
+ }
+ if(readingPrefix&&cur()){const ok=await hanaeReadSound1010(readingPrefix,serial);if(!ok||!cur())return false}
  // Japanese lesson recording already reads the Japanese phrase and example.
  if(s.example&&(language!=='ja'||!c)){await hanaeReadSound1010(s.example,serial);if(!cur()){hanaeRead1010.playing=false;return false}}
  if(c&&cur()){const ok=await hanaeReadSound1010(c,serial);if(!ok){if(cur())hanaeRead1010.playing=false;return false}}
@@ -96,6 +101,10 @@ async function hanaeReadPlay1010(s,manual=false){
  if(cur())hanaeRead1010.playing=false;
  return !!(c||s.example)
 }
+/* A tap on explicit sample/listening controls cancels any pending narration. */
+const hanaeOldListenTeaching1010=listenTeaching861,hanaeOldListenPractice1010=playListening860;
+listenTeaching861=function(){hanaeReadCancel1010();return hanaeOldListenTeaching1010()};
+playListening860=function(){hanaeReadCancel1010();return hanaeOldListenPractice1010()};
 function hanaeReadToggle1010(v){hanaeRead1010.enabled=!!v;try{localStorage.setItem('mojimo1010.hanae',String(!!v))}catch{}hanaeReadCancel1010();hanaeRead1010.scene='';render()}
 function hanaeReplay1010(){const s=hanaeReadScene1010();if(!s)return;hanaeRead1010.scene=s.scene+'|'+language;hanaeReadPlay1010(s,true)}
 function hanaeReadButton1010(s){
