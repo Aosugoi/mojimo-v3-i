@@ -492,7 +492,7 @@ tasks12=function(d,g){
 };
 const beforeGrade12=panel12;
 panel12=function(d,g){
- let h=beforeGrade12(d,g);
+ let h=g.phase==="ceremony"?"":beforeGrade12(d,g);
  if(g.phase==='album'){
  const level=band1000(),age=Math.max(level-1,schoolYear851(d)),L=txt12;
  const history=(d.advancement820?.attempts||[]).filter(x=>x.passed);
