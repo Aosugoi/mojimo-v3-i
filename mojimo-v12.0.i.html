@@ -535,6 +535,115 @@ render=function(){
  return out
 };
 
+
+/* Developer tools: in-memory student sandbox. No time travel in the regular slot. */
+const lab12={player:null,copy:null,checkpoint:null,undo:null,tab:0};
+const liveKey12=storyKey,liveGet12=getStory,liveStore12=storeStory,liveReset12=resetStory;
+function testing12(){return !!lab12.copy&&lab12.player===chosen}
+storyKey=function(){return testing12()?'mojimo12.sandbox.'+chosen:liveKey12()};
+getStory=function(){return testing12()?lab12.copy:liveGet12()};
+storeStory=function(s){if(testing12()){lab12.copy=s;return}return liveStore12(s)};
+resetStory=function(){if(testing12()){tools12();return}return liveReset12()};
+const clone12=s=>JSON.parse(JSON.stringify(s));
+const normalMenuDev12=menuContent841;
+menuContent841=function(d,a,p){
+ const m=normalMenuDev12(d,a,p);
+ if(m?.kind==='settings')m.html='<div class="toolbar1000"><button class="paper-small841" onclick="tools12()">⚙ '+T880('Developer tools','開発ツール','Alat pengembang')+'</button></div>'+m.html;
+ return m
+};
+const importDev12=restoreSave1000;
+restoreSave1000=function(input){if(testing12()){tools12();return}return importDev12(input)};
+function jumpDev12(d,day,slot){
+ if(!Number.isInteger(day)||day<1||day>36525||!Number.isInteger(slot)||slot<0||slot>6)throw Error('Choose a valid date and time.');
+ if(day!==d.day){if(d.log.length)d.past=[...d.past,{day:d.day,log:d.log}].slice(-14);d.log=[];d.texts=0}
+ d.day=day;d.slot=slot;d.outfit=null;d.active=null;
+ if(d.advancement820)d.advancement820.active=null
+}
+function dayFor12(d,weekday){return d.day+(weekday-weekday84(d)+7)%7}
+function levelDev12(s,b){
+ if(![1,2,3,4,5].includes(b))throw Error('Invalid level');
+ const d=s.schedule;s.placement={...s.placement,stage:b};d.promotion820=b;delete d.graduated1000;
+ d.earnedAdvancements812={};for(let i=1;i<b;i++)d.earnedAdvancements812['N'+(5-i)]={exam:100,mastery:100,curriculumComplete:true,day:d.day};
+ d.bond=Math.max(d.bond,growthSteps812[b-1].bond);academicProgress820(d).evolved=b-1;
+}
+function examDev12(d){
+ let day=dayFor12(d,4);const g=academicProgress820(d);while(g.attempts.some(t=>t.day===day))day+=7;
+ jumpDev12(d,day,5);delete d.graduated1000;
+ const m=mastery860(d);m.completed=[...new Set([...m.completed,...ids1000()])];
+ for(const [cat] of n5Cats820)for(const key of keysN5820(cat)){
+ const r=record860(d,key);Object.assign(r,{seen:true,days:[day-3,day-2,day-1,day],sources:['class','review'],lastWrong:false,lastDay:day})
+ }
+ const keys=keysN5820('vocab');if(!keys.length)throw Error('No vocabulary in this band.');
+ const a=acad813(d);for(let i=0;i<20;i++)a.attempts.push({day,key:keys[i%keys.length],correct:true,source:'conversation'});
+ if(!gateN5820(d).ready)throw Error('Exam prerequisites could not be prepared.')
+}
+function sandboxDev12(){
+ const s=getStory();if(!s?.schedule||testing12())return;
+ lab12.player=chosen;lab12.copy=clone12(s);lab12.checkpoint=clone12(s);lab12.undo=null;
+ document.getElementById('devBadge12').hidden=false;render()
+}
+function applyDev12(cmd,arg){
+ if(!testing12())return;
+ if(['skip','time','target','exam','level','grad'].includes(cmd)&&(schedule84().active||schedule84().advancement820?.active)){
+ if(!confirm('End the activity in the test copy?'))return
+ }
+ if(cmd==='exit'){location.reload();return}
+ const s=lab12.copy,d=s.schedule,prior=clone12(s);
+ try{
+ if(cmd==='save'){lab12.checkpoint=prior;tools12('Checkpoint saved in this tab.');return}
+ if(cmd==='undo'||cmd==='restore'||cmd==='fresh'){
+ const snap=cmd==='undo'?lab12.undo:cmd==='fresh'?liveGetForDev12():lab12.checkpoint;
+ if(!snap)throw Error('No checkpoint available.');lab12.copy=clone12(snap)
+ }else{
+ if(cmd==='skip')jumpDev12(d,d.day+arg,d.slot);
+ if(cmd==='time')jumpDev12(d,1+Math.round((Date.parse(document.getElementById('devDate12').value+'T00:00:00Z')-Date.UTC(2025,3,7))/86400000),Number(document.getElementById('devSlot12').value));
+ if(cmd==='target')jumpDev12(d,dayFor12(d,arg[0]),arg[1]);
+ if(cmd==='level'||cmd==='grad'){d.active=null;academicProgress820(d).active=null}if(cmd==='level')levelDev12(s,arg);
+ if(cmd==='exam')examDev12(d);
+ if(cmd==='grad'){levelDev12(s,5);d.graduated1000={day:d.day,score:100,mastery:100}}
+ if(cmd==='fund'){d.tickets+=50;d.bond+=25}
+ if(cmd==='friends'){const f=friendState851(d);f.contacts=friendNames851();f.quota=f.contacts.length;f.firstComplete=true;f.draft=[]}
+ if(cmd==='friend'){const n=cast[Number(document.getElementById('devFriend12').value)]?.name;if(!n||n===chosen)throw Error('Choose a classmate.');const f=friendState851(d);if(!f.contacts.includes(n))f.contacts.push(n);f.quota=Math.max(f.quota,f.contacts.length);const r=rel880(d,n);r.count=Number(document.getElementById('devPoints12').value);d.links[n]=r.count;r.walks11=[];r.read=[];r.route=null}
+ if(cmd==='clear'){d.life12=undefined;d.phrases110=undefined}
+ if(cmd==='pet'){const id=normalMojimo[Number(document.getElementById('devPet12').value)];if(!id)throw Error('Choose a pet.');s.chosen=id;if(!s.offers.includes(id))s.offers=[id,s.offers[0]]}
+ if(cmd==='stop'){d.active=null;academicProgress820(d).active=null}
+ }
+ lab12.undo=prior;devResume12(cmd)
+ }catch(e){lab12.copy=prior;tools12(e.message)}
+}
+function liveGetForDev12(){const copy=lab12.copy;try{lab12.copy=null;return liveGet12()}finally{lab12.copy=copy}}
+function devResume12(cmd){
+ document.getElementById('devTools12')?.close();voice910Stop();visit12=null;practice110=null;game1000.drill=null;closeThen841();ui841.walk=null;ui841.transition=false;view='schoolDay';
+ if(cmd==='exam'){openAdvancement820();return}
+ if(cmd==='growth'){openGrowth812(true);return}
+ if(cmd==='voices'){v101Open();return}
+ if(cmd==='campus'&&available12(schedule84())){open12();return}
+ render()
+}
+function tools12(msg=''){
+ const s=getStory(),d=s?.schedule;if(!d)return;
+ const on=testing12(),el=document.getElementById('devTools12'),date=date814(d).toISOString().slice(0,10);
+ const b=(label,key,value)=>'<button type="button" onclick="applyDev12(\''+key+'\','+(value===undefined?'null':JSON.stringify(value))+')">'+label+'</button>';
+ const opts=(list,sel)=>list.map(([v,label])=>'<option value="'+v+'" '+(v===sel?'selected':'')+'>'+esc(label)+'</option>').join('');
+ const head='<header><b>Developer tools · '+(on?'TEST':'LIVE')+'</b><button onclick="this.closest(\'dialog\').close()">×</button></header><p>'+esc(chosen)+' · '+date+' · '+((weekend84(d)?weekendTimes84:times84)[d.slot]||'21:30')+' · Day '+d.day+' · '+bandName1000()+' · ♡ '+d.bond+' · 🎟 '+d.tickets+'</p>';
+ let h=head+(msg?'<p role="status">'+esc(msg)+'</p>':'');
+ if(!on)h+='<p>Test a copy of this student. Progress in the copy disappears on reload. Your normal story stays saved. Audio and language preferences are shared.</p><button onclick="sandboxDev12();tools12()">Start test session</button>';
+ else{
+ h+='<p>Changes affect this copy only. Tap TEST to return here. Reload to exit.</p><nav>'+['Time','Progress','Friends & pets','Saves'].map((t,i)=>'<button class="'+(lab12.tab===i?'sel':'')+'" onclick="lab12.tab='+i+';tools12()">'+t+'</button>').join('')+'</nav>';
+ if(lab12.tab===0)h+='<p>Skips keep your time slot, end current activities and award no missed rewards.</p>'+[1,7,14,28,91,365].map((v,i)=>b(['+1 day','+1 week','+2 weeks','+4 weeks','+13 weeks','+365 days'][i],'skip',v)).join('')+'<p><input aria-label="Date" id="devDate12" type="date" min="2025-04-07" value="'+date+'" onchange="slotsDev12()"><select aria-label="Time" id="devSlot12"></select>'+b('Go','time')+'</p>'+b('Monday lesson','target',[0,2])+b('Friday evening','target',[4,5])+b('Saturday arcade','target',[5,3])+b('Sunday','target',[6,1]);
+ if(lab12.tab===1)h+='<p>Set placement and earned evolution prerequisites</p>'+[1,2,3,4,5].map(i=>b('N'+(6-i),'level',i)).join('')+'<p>Prepare a Friday exam with full mastery, or simulate graduation.</p>'+b('Exam ready','exam')+b('Graduate','grad')+b('+50 tickets · +25 bond','fund')+b('Voice coverage','voices')+b('End active task','stop')+b('Reset campus rewards & writing','clear');
+ if(lab12.tab===2)h+=b('Meet all students','friends')+b('Explore campus','campus')+'<p>Set friendship and reset this classmate’s story</p><select id="devFriend12">'+opts(cast.map((c,i)=>[i,c.name]).filter(x=>x[1]!==chosen))+'</select><select id="devPoints12">'+opts([0,10,25,50,75,100].map(x=>[x,x+' ♥']))+'</select>'+b('Apply','friend')+'<p>Companion</p><select id="devPet12">'+opts(normalMojimo.map((n,i)=>[i,n]),normalMojimo.indexOf(s.chosen))+'</select>'+b('Switch pet','pet')+b('Preview all seven','growth');
+ if(lab12.tab===3)h+='<p>One temporary checkpoint. Saving another replaces it.</p>'+b('Save checkpoint','save')+b('Restore checkpoint','restore')+b('Copy live story again','fresh')+b('Exit test session','exit');
+ h+='<footer>'+(lab12.undo?b('Undo last change','undo'):'')+'<button onclick="devResume12()">Resume test</button></footer>'
+ }
+ el.innerHTML=h;if(!el.open)el.showModal();if(on&&lab12.tab===0)slotsDev12(d.slot)
+}
+function slotsDev12(slot=0){
+ const date=new Date(document.getElementById('devDate12').value+'T00:00:00Z'),list=[0,6].includes(date.getUTCDay())?weekendTimes84:times84;
+ document.getElementById('devSlot12').innerHTML=[...list,'21:30 · End'].map((t,i)=>'<option value="'+i+'" '+(i===slot?'selected':'')+'>'+t+'</option>').join('')
+}
+document.body.insertAdjacentHTML('beforeend','<dialog id="devTools12"></dialog><button id="devBadge12" hidden onclick="tools12()">TEST ⚙</button>');
+
 </script>
 <script>
 async function launch(){
@@ -543,7 +652,7 @@ async function launch(){
  const response=await fetch('mojimo-v9.1.i.html',{cache:'default'});if(!response.ok)throw Error('Base game unavailable');
  let html=await response.text();const tail='<script>render();opening821.setReady();<'+'/script>';
  if(!html.includes(tail)||!html.includes('mojimo-voice910.i.js'))throw Error('Unexpected base version');
- html=html.replace(/9\.1\.i/g,'12.0.i').replace('src="mojimo-voice910.i.js"','src="mojimo-voice910.i.js?v=1001"').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"><link rel="stylesheet" href="mojimo-voice101.i.css"><style>.walk11{height:auto!important;max-height:54dvh!important;overflow:auto!important}.walk11 button{min-height:44px;white-space:normal}.walk11>div{display:flex;flex-wrap:wrap;gap:4px}.walk11>div button{flex:1 1 25%}@media(prefers-reduced-motion:no-preference){.walk11{animation:show11 .25s ease-out}@keyframes show11{from{opacity:.4;transform:translateY(6px)}}}.practice110{max-height:68dvh;overflow:auto;overscroll-behavior:contain;padding:8px 14px 24px;line-height:1.45} .practice110 input{display:block;margin:10px 0;width:97%;font-size:18px;border:1px solid #aa8757;border-radius:8px;padding:10px;background:#fffdf4;color:#283e40} .practice110 details,.practice110 button,.walk11 button,.coach110 button{min-height:44px;touch-action:manipulation} .walk11{max-height:55dvh!important;overflow:auto!important;overscroll-behavior:contain;padding-bottom:max(10px,env(safe-area-inset-bottom))!important} .walk11>div button{font-size:clamp(13px,1.85vw,18px);line-height:1.3} .coach110{margin:4px 0;padding:6px;border-inline-start:3px solid #c6955f} @media(prefers-reduced-motion:no-preference){ .walkCast110 .left844{animation:entry110 .32s ease-out} .walkCast110 .right844{animation:entry110 .35s ease-out,breath110 4.2s ease-in-out .38s infinite} .walkCast110 .right844.talking110{animation:say110 .65s ease-in-out infinite} .growth-art812 .growth-pet812,.growth-art812 .growth-baby812{animation:breath110 3.5s ease-in-out infinite} @keyframes entry110{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}} @keyframes say110{50%{translate:0 -3px;rotate:.35deg}} @keyframes breath110{50%{translate:0 -3px;scale:1.005 1.01}} } .world841:has(.campus12)>.top841,.world841:has(.campus12)>.timeline841,.world841:has(.campus12)>.walk-label841{display:none!important} .world841 .campus12{position:absolute!important;inset:0!important;z-index:380!important;overflow:hidden;pointer-events:auto!important;background:linear-gradient(#15343170,transparent 45%,#132c3880),var(--scene-bg841) center/cover no-repeat;color:#173b39;isolation:isolate} .campus12 header,.campus12 footer{position:absolute;z-index:5;display:flex;align-items:center;justify-content:space-between;left:max(2%,env(safe-area-inset-left));right:max(2%,env(safe-area-inset-right));top:2%;color:#fff8e4;text-shadow:0 2px 6px #102d31;font-size:clamp(14px,2.1vw,22px)} .campus12 footer{top:auto;bottom:1.5%;justify-content:center;pointer-events:none;background:#123b3aba;border-radius:20px;font:500 clamp(12px,1.6vw,18px) system-ui;padding:3px 8px} .campus12 button,.campus12 .paper-small841{position:static;display:inline-block;pointer-events:auto;min-height:44px;max-width:100%;border:1px solid #b39760;border-radius:11px;background:#fff8e7;color:#21514b;box-shadow:0 3px 10px #192f3826;padding:6px 11px;font:600 clamp(13px,1.6vw,18px) system-ui;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation;cursor:pointer;line-height:1.25} .campus12 button:is(:hover,:focus-visible),.campus12 button.invited12{background:#21514b;color:#fff5da} #path12{position:absolute;inset:0;touch-action:manipulation;cursor:pointer;user-select:none;pointer-events:auto;z-index:2} .stops12{position:absolute;top:23%;left:2%;right:2%;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw} .stops12 small{display:block;margin:4px 0 0;font-weight:400} .walker12{position:absolute;transform:translate(-50%,-100%);height:35%;pointer-events:none;filter:drop-shadow(1px 5px 3px #18312a55)} .walker12 img{height:100%;width:auto;object-fit:contain;transform-origin:center bottom;scale:var(--dir,1) 1} #pet12{height:14%}.walker12.stride12 img{animation:stride12 var(--pace) infinite alternate ease-in-out} @keyframes stride12{to{translate:0 -5%;rotate:2deg}} .campus12 .friend12{position:absolute;bottom:0;left:0;width:44%;height:83%;object-fit:contain;object-position:center bottom;z-index:2;pointer-events:none} .campus12 .sheet12{position:absolute;right:max(3%,env(safe-area-inset-right));width:55%;top:max(16%,55px);bottom:4%;border:1px solid #c7ad73;border-radius:18px;background:#fff7e9f7;box-shadow:0 15px 50px #15322b44;padding:clamp(12px,2vw,32px);overflow:auto;overscroll-behavior:contain;pointer-events:auto;z-index:4;line-height:1.45;font:clamp(15px,1.85vw,21px)/1.45 system-ui} .sheet12.wide12{width:70%;right:15%}.sheet12 button{margin:3px}.sheet12 h2{font:600 1.2em Georgia,serif;margin:7px 0}.sheet12 p{margin:8px 0}.sheet12 small{font-size:.87em} @media(prefers-reduced-motion:no-preference){.friend12{animation:entry110 .38s ease-out,breath110 4s infinite ease-in-out}.sheet12{animation:entry110 .22s ease-out}.pet841 img{animation:breath110 3.4s infinite ease-in-out}} </style></head>').replace(tail,'<script>'+document.getElementById('study11').textContent+'<'+'/script><script src="hanae-read-10.i.js?v=1012"><'+'/script><script src="mojimo-voice101.i.js"><'+'/script>'+'<script>'+document.getElementById('stories11').textContent+'<'+'/script>'+tail);
+ html=html.replace(/9\.1\.i/g,'12.0.i').replace('src="mojimo-voice910.i.js"','src="mojimo-voice910.i.js?v=1001"').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"><link rel="stylesheet" href="mojimo-voice101.i.css"><style>.walk11{height:auto!important;max-height:54dvh!important;overflow:auto!important}.walk11 button{min-height:44px;white-space:normal}.walk11>div{display:flex;flex-wrap:wrap;gap:4px}.walk11>div button{flex:1 1 25%}@media(prefers-reduced-motion:no-preference){.walk11{animation:show11 .25s ease-out}@keyframes show11{from{opacity:.4;transform:translateY(6px)}}}.practice110{max-height:68dvh;overflow:auto;overscroll-behavior:contain;padding:8px 14px 24px;line-height:1.45} .practice110 input{display:block;margin:10px 0;width:97%;font-size:18px;border:1px solid #aa8757;border-radius:8px;padding:10px;background:#fffdf4;color:#283e40} .practice110 details,.practice110 button,.walk11 button,.coach110 button{min-height:44px;touch-action:manipulation} .walk11{max-height:55dvh!important;overflow:auto!important;overscroll-behavior:contain;padding-bottom:max(10px,env(safe-area-inset-bottom))!important} .walk11>div button{font-size:clamp(13px,1.85vw,18px);line-height:1.3} .coach110{margin:4px 0;padding:6px;border-inline-start:3px solid #c6955f} @media(prefers-reduced-motion:no-preference){ .walkCast110 .left844{animation:entry110 .32s ease-out} .walkCast110 .right844{animation:entry110 .35s ease-out,breath110 4.2s ease-in-out .38s infinite} .walkCast110 .right844.talking110{animation:say110 .65s ease-in-out infinite} .growth-art812 .growth-pet812,.growth-art812 .growth-baby812{animation:breath110 3.5s ease-in-out infinite} @keyframes entry110{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}} @keyframes say110{50%{translate:0 -3px;rotate:.35deg}} @keyframes breath110{50%{translate:0 -3px;scale:1.005 1.01}} } .world841:has(.campus12)>.top841,.world841:has(.campus12)>.timeline841,.world841:has(.campus12)>.walk-label841{display:none!important} .world841 .campus12{position:absolute!important;inset:0!important;z-index:380!important;overflow:hidden;pointer-events:auto!important;background:linear-gradient(#15343170,transparent 45%,#132c3880),var(--scene-bg841) center/cover no-repeat;color:#173b39;isolation:isolate} .campus12 header,.campus12 footer{position:absolute;z-index:5;display:flex;align-items:center;justify-content:space-between;left:max(2%,env(safe-area-inset-left));right:max(2%,env(safe-area-inset-right));top:2%;color:#fff8e4;text-shadow:0 2px 6px #102d31;font-size:clamp(14px,2.1vw,22px)} .campus12 footer{top:auto;bottom:1.5%;justify-content:center;pointer-events:none;background:#123b3aba;border-radius:20px;font:500 clamp(12px,1.6vw,18px) system-ui;padding:3px 8px} .campus12 button,.campus12 .paper-small841{position:static;display:inline-block;pointer-events:auto;min-height:44px;max-width:100%;border:1px solid #b39760;border-radius:11px;background:#fff8e7;color:#21514b;box-shadow:0 3px 10px #192f3826;padding:6px 11px;font:600 clamp(13px,1.6vw,18px) system-ui;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation;cursor:pointer;line-height:1.25} .campus12 button:is(:hover,:focus-visible),.campus12 button.invited12{background:#21514b;color:#fff5da} #path12{position:absolute;inset:0;touch-action:manipulation;cursor:pointer;user-select:none;pointer-events:auto;z-index:2} .stops12{position:absolute;top:23%;left:2%;right:2%;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw} .stops12 small{display:block;margin:4px 0 0;font-weight:400} .walker12{position:absolute;transform:translate(-50%,-100%);height:35%;pointer-events:none;filter:drop-shadow(1px 5px 3px #18312a55)} .walker12 img{height:100%;width:auto;object-fit:contain;transform-origin:center bottom;scale:var(--dir,1) 1} #pet12{height:14%}.walker12.stride12 img{animation:stride12 var(--pace) infinite alternate ease-in-out} @keyframes stride12{to{translate:0 -5%;rotate:2deg}} .campus12 .friend12{position:absolute;bottom:0;left:0;width:44%;height:83%;object-fit:contain;object-position:center bottom;z-index:2;pointer-events:none} .campus12 .sheet12{position:absolute;right:max(3%,env(safe-area-inset-right));width:55%;top:max(16%,55px);bottom:4%;border:1px solid #c7ad73;border-radius:18px;background:#fff7e9f7;box-shadow:0 15px 50px #15322b44;padding:clamp(12px,2vw,32px);overflow:auto;overscroll-behavior:contain;pointer-events:auto;z-index:4;line-height:1.45;font:clamp(15px,1.85vw,21px)/1.45 system-ui} .sheet12.wide12{width:70%;right:15%}.sheet12 button{margin:3px}.sheet12 h2{font:600 1.2em Georgia,serif;margin:7px 0}.sheet12 p{margin:8px 0}.sheet12 small{font-size:.87em} @media(prefers-reduced-motion:no-preference){.friend12{animation:entry110 .38s ease-out,breath110 4s infinite ease-in-out}.sheet12{animation:entry110 .22s ease-out}.pet841 img{animation:breath110 3.4s infinite ease-in-out}} #devTools12{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(760px,94vw);max-height:92dvh;overflow:auto;border:1px solid #b99558;background:#fff6e5;color:#193f3d;border-radius:16px;padding:0 16px 14px;box-shadow:0 18px 70px #102a29aa;font:15px/1.4 system-ui;text-align:left;overscroll-behavior:contain;touch-action:pan-y} #devTools12::backdrop{background:#0e2228b8}#devTools12 header,#devTools12 footer{display:flex;justify-content:space-between;align-items:center;background:#fff6e5;position:sticky;z-index:1;top:0;padding:5px 0;border-bottom:1px solid #c4ad89}#devTools12 header b{font:700 20px Georgia}#devTools12 footer{top:auto;bottom:-14px;border-top:1px solid #c4ad89;border-bottom:none;margin-top:10px}#devTools12 p{margin:9px 0}#devTools12 button,#devTools12 input,#devTools12 select,#devBadge12{font:600 15px/1.25 system-ui;border:1px solid #bbab88;background:#fffdf7;color:#1e4c49;border-radius:10px;min-height:44px;min-width:44px;padding:8px 11px;margin:3px;touch-action:manipulation;cursor:pointer}#devTools12 input,#devTools12 select{font-size:16px}#devTools12 button:hover,#devTools12 button.sel,#devTools12 footer button:last-child{background:#20534e;color:#fff}#devBadge12{position:fixed;top:max(2px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:2147483646;background:#9e3c27;color:white;box-shadow:0 2px 7px #0004;min-height:32px;padding:4px 9px}#devBadge12[hidden],#devTools12:not([open]){display:none!important} </style></head>').replace(tail,'<script>'+document.getElementById('study11').textContent+'<'+'/script><script src="hanae-read-10.i.js?v=1012"><'+'/script><script src="mojimo-voice101.i.js"><'+'/script>'+'<script>'+document.getElementById('stories11').textContent+'<'+'/script>'+tail);
  document.open();document.write(html);document.close();
  }catch(e){status.textContent='The game could not finish loading. Check your connection and retry.';retry.hidden=false;console.error(e)}
 }
