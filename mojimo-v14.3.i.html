@@ -1333,6 +1333,29 @@ v101Panel=function(){
  voice101.filter=picked.n;
  return '<div class="voices143">'+B13('v101Close()','‹ '+L13('Settings','せってい','Pengaturan'))+'<h2>'+L13('Student voices','みんなの ボイス','Suara siswa')+'</h2><p>'+L13('Playable tracked lines on this device','この ききで きける せりふ','Dialog terlacak yang dapat diputar')+' · '+all.reduce((a,x)=>a+x.count,0)+' / '+all.reduce((a,x)=>a+x.rows.length,0)+'</p>'+B13('scanClips143()',scan143?'…':L13('Load & check','よみこむ','Muat dan cek'))+B13('miss143=!miss143;render()',miss143?L13('Show all','すべて','Semua'):L13('Missing only','みろくおん','Belum tersedia'))+'<nav>'+all.map(x=>B13('v101Pick(cast['+idx13(x.n)+'].name)',name13(x.n)+' '+x.count+'/'+x.rows.length,x===picked?'current143':'')).join('')+'</nav><h3>'+name13(picked.n)+'</h3>'+picked.rows.map((s,i)=>voice910Match(picked.n,s)?.clip?.file?(miss143?'':B13('sceneVoice143(this,'+i+')','▶ '+esc(s))):'<p>○ '+esc(s)+'</p>').join('')+'</div>'
 };
+
+// Route story autoplay and replay through the same localized narrator.
+// Suppress the legacy Japanese-only button. Japanese uses its existing clip as fallback.
+const originalStory143=storyVoice1001,originalScene143=hanaeReadScene1010;
+storyVoice1001=function(){return ''};
+hanaeReadScene1010=function(){
+ const k=hanaeReadStoryKey1010();
+ if(!k)return originalScene143();
+ const speech=app.querySelector('.story-dialogue843 .story-line');
+ const explicit=speech?.getAttribute('lang')?.split('-')[0];
+ const lang=['en','ja','id'].includes(explicit)?explicit:language;
+ const key=hanaeReadKey1010('story:'+k,lang);
+ const fallback=lang==='ja'?voice910Match('Hanae Sensei',originalStory143())?.clip:null;
+ return {scene:'story:'+k+':'+lang,key,fallback,target:'.story-dialogue843 .story-speaker843'}
+};
+const localizedRender143=render;
+let lastLanguage143=language;
+render=function(){
+ if(language!==lastLanguage143){
+  hanaeReadCancel1010();hanaeRead1010.scene='';lastLanguage143=language
+ }
+ return localizedRender143()
+};
 </script>
 <script>
 async function launch(){
