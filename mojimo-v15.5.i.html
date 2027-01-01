@@ -1,0 +1,1570 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mojimo Academy · 15.5.i Beta</title>
+<style>html,body{height:100%;margin:0;background:#193b38;color:#f6e7cc;font-family:Georgia,serif}body{display:grid;place-items:center}.loading{max-width:28rem;margin:1rem;padding:2rem;text-align:center;border:1px solid #b89a65;background:#24423d}h1{font-weight:normal;font-size:clamp(25px,5vw,44px);margin:0 0 1rem}p{font:16px/1.5 system-ui}a{color:#f3d4a2}button{background:#e9d8b7;color:#243d37;border:1px solid #bd9f64;padding:.65rem 1rem;border-radius:.3rem;font:16px system-ui;cursor:pointer}:root{--folio:#132322;--gilt:#d4b278;--ivory:#fff1d1;--leaf:linear-gradient(115deg,#fff6dfFA,#ead7b4FA);--glass:linear-gradient(110deg,#102222f5,#1c2b29e8);--type:Georgia,"Yu Mincho","Noto Serif JP",serif} body{background:#0d1819;color-scheme:dark} body :is(h1,h2,h3,.brand,.paper-head,.overlay-title841,.student strong,.story-speaker843,.day-kicker,.paper-tab841,.time841,.story-line,.motion-button844,.paper-small841,.activity-ribbon841 strong,.campus12 button,.story-primary,.motion-primary844){font-family:var(--type)!important;letter-spacing:.022em} body :is(.mast,.details,.story-panel,.daily-vn-dialogue844,.motion-dialogue844,.chalk15,.story-speaker843,.vn-name842,.paper-tab841,.paper-icon841,.motion-button844,.story-chapter843,.time841.active841,.primary,.story-primary,.paper-confirm,.motion-primary844,.day-primary,.loading){background:var(--glass)!important;color:var(--ivory)!important;border:1px solid var(--gilt)!important;border-radius:2px!important;box-shadow:0 4px 14px #07171352,inset 0 0 0 3px #172522,inset 0 0 0 4px #ceab6755!important} body :is(.student,.motion-choice844,.paper-option,.card13,.journal15,.shelf15,.note125,.contact841,.activity-ribbon841,.paper-small841,.lang-pick,.secondary,.grid14>div){border-radius:2px!important;border-color:#b69761!important} body :is(.student.selected,.motion-choice844.active844){outline:2px solid #edc17a;outline-offset:-3px;filter:brightness(1.08)} body :is(.exam-sheet,.story-dialogue843,.motion-select-panel844,.vn-dialogue842,.campus12 .sheet12,.overlay841:not(.vn841,.choose841,.handset841,.memory880841,.activity841),.activity-ribbon841){background:var(--leaf)!important;border:1px solid #b79760!important;border-radius:2px!important;box-shadow:0 9px 28px #07191b59,inset 0 0 0 4px #f8ecd0,inset 0 0 0 5px #ae894f80!important;color:#34291e!important} body .story-dialogue843 .story-line{font-family:var(--type);color:#30271d} body .story-speaker843:before{content:"✧ ";color:var(--gilt)} body .campus12 header{background:var(--glass);border-block:1px solid #cbab72a8;padding:3px 6px} body .campus12 header button:not(.current143){background:transparent;color:var(--ivory);border:0;border-bottom:1px solid #c4a36b} body .campus12 .tabs13{background:#eedfc2;border-bottom:1px solid #af8956} body .campus12 .tabs13 .sel,body .campus12 header button.current143{background:#ebd2a2;color:#1d302d} body .nav143{border-radius:1px;background:var(--glass);border:1px solid #c3a168;color:var(--ivory);padding:clamp(7px,1cqw,17px);box-shadow:0 8px 22px #08171b55,inset 0 0 0 4px #132120,inset 0 0 0 5px #d8b57944;flex:none} body .nav143>div{font-family:var(--type);color:#efd3a1;letter-spacing:.04em} body .nav143 nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px} body .nav143 nav button{background:transparent;color:#fff1d0;text-align:left;border:0;border-bottom:1px solid #c7a56f70;border-radius:0;box-shadow:none;font-weight:400;font-size:clamp(14px,1.42cqw,23px);overflow-wrap:anywhere;line-height:1.2;padding:6px;min-height:42px} body .nav143 nav button:not(.lesson15):before{content:"◇";color:#dfbd83;margin-right:.55em} body .nav143 nav button.lesson15{grid-column:1/-1;background:linear-gradient(107deg,#e2c699,#fff1d2 55%,#e6cca0);color:#392d20;border:3px double #967348!important;text-align:center;min-height:clamp(54px,6cqw,105px);font-size:clamp(18px,2cqw,32px);font-style:italic;letter-spacing:.055em;text-transform:uppercase;margin:5px 0;transform:rotate(-1deg)} body .nav143 .lesson15:before{content:"✉";display:inline-block;margin-right:.65em;transform:rotate(-10deg);color:#8a4934} body .nav143 nav button:hover{background-color:#9c875744;color:white} body .nav143 nav button.lesson15:hover{color:#702e16;filter:brightness(1.06)} body :is(button,select,summary):focus-visible{outline:3px solid #f6a647!important;outline-offset:-3px} @media(orientation:landscape){ body .world841 .overlay841.choose841:has(.nav143){left:auto!important;right:1.8%!important;width:39%!important;top:13%;bottom:14%} body .choose841:has(.nav143) .overlay-body841{display:block;overflow-y:auto;padding:5px;scrollbar-color:#c7a569 #16262699} body .choose841 .nav143>div:first-child{padding-right:max(32px,3cqw)} body .world841:has(.choose841 .nav143) .player841:not(.walk841){left:35%!important} body .world841:has(.choose841 .nav143) .pet841:not(.walk841){left:52%!important} body .world841:has(.choose841 .nav143):before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#30180922,transparent 42%,#1122238c)} } @media(max-height:520px) and (orientation:landscape){body .world841 .overlay841.choose841:has(.nav143){width:44%!important}body .nav143 nav button{min-height:37px;padding:4px;font-size:14px}body .nav143 nav button.lesson15{min-height:43px;margin:2px 0}} @media(prefers-reduced-motion:no-preference){body .nav143,body .campus12 .sheet12{animation:folioIn .32s ease-out} @keyframes folioIn{from{opacity:.3;translate:0 5px}to{opacity:1;translate:0 0}}} body :is(.paper-tab841,.paper-icon841,.time841.active841,.story-chapter843) :is(b,small,i,strong,span:not(.phone-badge841)){color:var(--ivory)!important} body .mast{padding:.6cqw 1cqw} body .nav143 nav button:focus-visible{outline-offset:-3px} body .nav143 nav button.lesson15{background-color:#f1dfba} body .nav143 nav button.lesson15:active{transform:rotate(0deg)} body .nav143 nav button:active{filter:brightness(1.12)} body .campus12 .sheet12 :is(h2,h3),body .overlay-title841{font-variant:small-caps} </style></head>
+<body><main class="loading"><h1>✿ Mojimo Academy</h1><p id="status" role="status">Preparing the Academy…</p><button id="retry" hidden onclick="launch()">Retry</button><p><a href="mojimo-v11.0.i-academy.html">Return to 11.0.i</a></p></main>
+<script type="text/plain" id="study11">const aids1000=[["Ame nara, eigakan ni ikimasu. Hare nara, kouen ni ikimasu.","Where do they go if it rains?","Ke mana mereka pergi jika hujan?"],["Au jikan o sanji kara yoji ni kaemashita.","What time will they meet?","Pukul berapa mereka bertemu?"],["Kinou wa yoru osoku made benkyou shita node, kyou wa nemui desu.","Why is the speaker sleepy?","Mengapa pembicara mengantuk?"],["Kyou wa muri o shinaide, ie de yasunde kudasai.","What does the speaker recommend?","Apa saran pembicara?"],["Basu ga konai node, eki made arukimasu.","How will they get to the station?","Bagaimana cara mereka ke stasiun?"],["Kaisoku wa tomarimasen. Futsuu densha ni notte kudasai.","Which train should you take?","Kereta mana yang harus Anda naiki?"],["Kyonen wa ryouri ga nigate deshita ga, ima wa maishuu tsukutte imasu.","How often do they cook now?","Seberapa sering mereka memasak sekarang?"],["Hajime wa muzukashikatta desu ga, ima wa tanoshiku hikemasu.","How is playing the instrument going now?","Bagaimana pengalaman bermain alat musik sekarang?"],["Toshokan wa kouji no tame, getsuyou kara suiyou made yasumimasu.","What is expected on Thursday?","Bagaimana jadwal hari Kamis?"],["Moushikomisho wa gogo goji made ni jimushitsu e onegai shimasu.","Where should you submit the form?","Di mana formulir harus diserahkan?"],["Onrain jugyou wa benri da ga, chokusetsu hanasu kikai ga sukunai.","What problem does the writer identify?","Masalah apa yang disebutkan penulis?"],["Kakaku wa miryokuteki desu ga, hinshitsu mo kouryo subeki desu.","What else should be considered?","Apa lagi yang perlu dipertimbangkan?"],["Uriage wa heru to yosoku sareta ga, shinshouhin ga ninki o atsumeta.","What actually happened?","Apa yang sebenarnya terjadi?"],["Junbi busoku datta ni mo kakawarazu, happyou wa kouhyou deshita.","How was the presentation received?","Bagaimana tanggapan terhadap presentasi itu?"],["Kaijou no tsugou de kaishi jikoku o sanjuppun okurasemasu.","What will change?","Apa yang akan berubah?"],["Tantousha ni kakunin shita ue de, orikaeshi go-renraku shimasu.","What will the speaker do before calling back?","Apa yang akan dilakukan sebelum menelepon kembali?"],["Chiiki de wa youki o sairiyou suru mise ga fuete iru.","What are the shops doing?","Apa yang dilakukan toko-toko itu?"],["Setsuden no tame, tsukatte inai heya no shoumei o keshite kudasai.","Which rooms should have their lights switched off?","Lampu di ruangan mana yang harus dimatikan?"],["Houkoku ni wa suuchi ga aru ga, chousa houhou no setsumei ga nai.","What information is missing?","Informasi apa yang kurang?"],["Mada shouko ga fujuubun na node, ketsuron o dasu no wa hayai desu.","What should be done?","Apa yang sebaiknya dilakukan?"],["Tantousha ni sairyou o ataetsutsu, kekka ni taisuru sekinin no shozai o meikaku ni shita.","What was clarified?","Apa yang diperjelas?"],["Shojijou ni yori, keikaku no minaoshi o yoginaku saremashita.","What became necessary?","Apa yang akhirnya diperlukan?"],["Soukan ga aru koto wa, kanarazushimo inga kankei o shimesu wake de wa nai.","What does the writer argue?","Apa pendapat penulis?"],["Suuchi no shussho o seisa sezu ni hyouka suru no wa datou to wa iemasen.","What needs to be checked?","Apa yang perlu diperiksa?"],["Seido no kouheisei o takameru ippou, genba no futan o fuyasanai kufuu mo motomerareru.","Which two aims must be balanced?","Dua tujuan apa yang perlu diseimbangkan?"],["Ichiritsu no taiou de wa naku, koko no jijou ni sokushita shien o kentou shimasu.","What kind of support is proposed?","Dukungan seperti apa yang diusulkan?"],["Chosha wa gijutsu sono mono o hitei shite iru no de wa naku, riyou houhou ni gimon o teishite iru.","What does the author question?","Apa yang dipersoalkan penulis?"],["Konkai no kekka wa kasetsu o shiji suru mono no, dantei ni wa itarimasen.","How should the results be interpreted?","Bagaimana hasil ini perlu ditafsirkan?"],["Shiryou dake de wa gokai ga shouji kanenai tame, koutou de mo hosoku suru.","Why add an oral explanation?","Mengapa perlu penjelasan lisan tambahan?"],["Kankeisha no ninshiki ni sogo ga nai ka, jizen ni suriawasemashou.","What should happen in advance?","Apa yang perlu dilakukan sebelumnya?"]];
+const roman1000=new Map();
+/* 9.2–9.4: original advanced Academy practice units. Each row is independently taught. */
+const advanced1000=[
+[3,'Making plans','予定を立てる','Membuat rencana',
+['予定','plan','rencana','yotei','予定を変えます。','I will change my plans.','これから何をするか決めたものは？',['予定','理由','結果']],
+['～ことにする','decide to do','memutuskan','koto ni suru','明日から走ることにしました。','I decided to run starting tomorrow.','自分で決めました。明日から走る（　）。',['ことにしました','そうです','はずです']],
+['約束','promise; appointment','janji','yakusoku','友達と約束しました。','I made a promise with a friend.','約束の読み方は？',['やくそく','ようそく','やくぞく']],
+['雨なら、映画館に行きます。晴れなら、公園に行きます。','If it rains we will go to the cinema; if sunny, the park.','雨の日はどこに行きますか。',['映画館','公園','学校']],
+['会う時間を三時から四時に変えました。','We changed the meeting time from three to four.','何時に会いますか。',['四時','三時','五時']]],
+[3,'Advice and health','助言と健康','Saran dan kesehatan',
+['休憩','break','istirahat','kyuukei','少し休憩しましょう。','Let’s take a short break.','少し仕事や勉強をやめて休むことは？',['休憩','出発','準備']],
+['～たほうがいい','had better do','sebaiknya','ta hou ga ii','疲れたら早く寝たほうがいいです。','If tired, it is better to sleep early.','疲れています。早く寝（　）。',['たほうがいい','るはずがない','るところだ']],
+['原因','cause','penyebab',"gen'in",'原因を調べます。','I will investigate the cause.','原因の読み方は？',['げんいん','げんきん','げいいん']],
+['昨日は夜遅くまで勉強したので、今日は眠いです。','I studied late yesterday, so I am sleepy today.','なぜ眠いのですか。',['夜遅くまで勉強したから','早く寝たから','朝ご飯を食べたから']],
+['今日は無理をしないで、家で休んでください。','Please don’t push yourself today; rest at home.','何を勧めていますか。',['家で休む','運動する','学校に行く']]],
+[3,'Transport changes','交通と変更','Transportasi dan perubahan',
+['遅れる','be late','terlambat','okureru','電車が遅れています。','The train is delayed.','決まった時間より後になることは？',['遅れる','間に合う','急ぐ']],
+['～ために','for the purpose of','agar','tame ni','間に合うために早く出ます。','I leave early in order to arrive on time.','時間に間に合う（　）、早く出ます。',['ために','のに','ばかり']],
+['乗換','transfer','pindah kendaraan','norikae','次の駅で乗換です。','Transfer at the next station.','乗換の読み方は？',['のりかえ','のりかけ','のりもの']],
+['バスが来ないので、駅まで歩きます。','The bus is not coming, so I will walk to the station.','駅までどうやって行きますか。',['歩いて','バスで','車で']],
+['快速は止まりません。普通電車に乗ってください。','The rapid train does not stop there. Take the local train.','どの電車に乗りますか。',['普通電車','快速','特急']]],
+[3,'Sharing experiences','経験を話す','Berbagi pengalaman',
+['経験','experience','pengalaman','keiken','面白い経験をしました。','I had an interesting experience.','実際に何かをしたことは？',['経験','意見','予定']],
+['～ようになる','come to be able to','menjadi bisa','you ni naru','日本語で話せるようになりました。','I became able to speak Japanese.','練習して泳げる（　）。',['ようになりました','ことがあります','ところです']],
+['続','continue','lanjut','tsuzu','練習を続けます。','I will continue practicing.','続けるの読み方は？',['つづける','つずける','さける']],
+['去年は料理が苦手でしたが、今は毎週作っています。','I was bad at cooking last year, but now I cook every week.','今はどのくらい料理しますか。',['毎週','毎日','毎月']],
+['初めは難しかったですが、今は楽しく弾けます。','It was hard initially, but now I enjoy playing.','今はどうですか。',['楽しく弾ける','まだ弾けない','やめた']]],
+[3,'School notices','学校のお知らせ','Pengumuman sekolah',
+['締切','deadline','batas waktu','shimekiri','締切は金曜日です。','The deadline is Friday.','提出できる最後の日は？',['締切','休日','開始']],
+['～なければならない','must do','harus','nakereba naranai','書類を出さなければなりません。','I must submit the documents.','必ず出す必要があります。書類を出さ（　）。',['なければなりません','なくてもいいです','ないようです']],
+['提出','submission','penyerahan','teishutsu','宿題を提出します。','I submit the homework.','提出の読み方は？',['ていしゅつ','ていしつ','たいしゅつ']],
+['図書館は工事のため、月曜から水曜まで休みます。','The library is closed Monday through Wednesday due to construction.','木曜日はどうですか。',['開いている予定','休み','工事を始める']],
+['申込書は午後五時までに事務室へお願いします。','Please submit applications to the office by five.','申込書はどこへ出しますか。',['事務室','教室','食堂']]],
+[4,'Comparing viewpoints','意見を比べる','Membandingkan pendapat',
+['見解','viewpoint','pandangan','kenkai','異なる見解を聞きます。','I listen to different viewpoints.','物事についての考え方は？',['見解','景色','見本']],
+['～一方で','whereas; on the other hand','di sisi lain','ippou de','便利な一方で、費用が高いです。','It is convenient, but expensive.','便利な（　）、費用が高い。',['一方で','ために','とたん']],
+['賛成','agreement','persetujuan','sansei','提案に賛成します。','I agree with the proposal.','賛成の読み方は？',['さんせい','さんしょう','ざんせい']],
+['オンライン授業は便利だが、直接話す機会が少ない。','Online classes are convenient, but offer fewer chances to speak face to face.','筆者が挙げる問題は？',['直接話す機会が少ない','授業料が高い','時間が短い']],
+['価格は魅力的ですが、品質も考慮すべきです。','The price is attractive, but quality should also be considered.','何を考慮する必要がありますか。',['品質','天気','人数']]],
+[4,'Unexpected outcomes','予想外の結果','Hasil tak terduga',
+['傾向','tendency','kecenderungan','keikou','利用者が増える傾向があります。','Users tend to increase.','一定の方向へ変化する様子は？',['傾向','程度','姿勢']],
+['～にもかかわらず','despite','meskipun','nimo kakawarazu','雨にもかかわらず、大勢が来ました。','Despite the rain, many came.','雨（　）、大勢が来た。',['にもかかわらず','に伴って','を通じて']],
+['予測','prediction','prediksi','yosoku','結果を予測します。','I predict the result.','予測の読み方は？',['よそく','よしょく','よせき']],
+['売上は減ると予想されたが、新商品が人気を集めた。','Sales were expected to fall, but the new product became popular.','実際には何が起きましたか。',['新商品が人気になった','新商品が中止された','店が閉店した']],
+['準備不足だったにもかかわらず、発表は好評でした。','Despite insufficient preparation, the presentation was well received.','発表の評価は？',['好評だった','不評だった','評価されなかった']]],
+[4,'Requests and arrangements','依頼と調整','Permintaan dan pengaturan',
+['都合','convenience; availability','kesesuaian waktu','tsugou','ご都合をお聞かせください。','Please let me know your availability.','日時を選ぶ際の事情は？',['都合','規則','条件']],
+['～に応じて','according to','sesuai dengan','ni oujite','状況に応じて変更します。','We change it according to circumstances.','人数（　）、部屋を変えます。',['に応じて','に反して','を除いて']],
+['承認','approval','persetujuan','shounin','申請の承認を待ちます。','We await the approval of the application.','承認の読み方は？',['しょうにん','しょうじん','じょうにん']],
+['会場の都合で開始時刻を三十分遅らせます。','For venue reasons we will delay the start by thirty minutes.','何が変更されますか。',['開始時刻','会場','参加費']],
+['担当者に確認した上で、折り返しご連絡します。','I will contact you again after checking with the person in charge.','何をしてから連絡しますか。',['担当者に確認する','料金を支払う','会場へ行く']]],
+[4,'Community and environment','地域と環境','Komunitas dan lingkungan',
+['資源','resources','sumber daya','shigen','資源を大切に使います。','We use resources carefully.','生活や生産に役立つ材料などは？',['資源','資料','資金']],
+['～につれて','as; in proportion to','seiring dengan','ni tsurete','人口が増えるにつれて、交通量も増えました。','As the population grew, traffic grew too.','気温が上がる（　）、冷房の利用が増える。',['につれて','に限って','に代わって']],
+['削減','reduction','pengurangan','sakugen','ごみを削減します。','We reduce waste.','削減の読み方は？',['さくげん','さっげん','さくけん']],
+['地域では容器を再利用する店が増えている。','More stores in the area are reusing containers.','店が行っていることは？',['容器の再利用','容器の廃止','店の閉鎖']],
+['節電のため、使っていない部屋の照明を消してください。','To save electricity, turn off lights in unused rooms.','どの部屋の照明を消しますか。',['使っていない部屋','すべての部屋','使用中の部屋']]],
+[4,'Information and evidence','情報と根拠','Informasi dan bukti',
+['根拠','basis; grounds','dasar','konkyo','根拠を示してください。','Please show the grounds.','判断や主張を支えるものは？',['根拠','感想','結論']],
+['～に基づいて','based on','berdasarkan','ni motozuite','調査結果に基づいて判断します。','We decide based on survey results.','資料（　）、計画を作る。',['に基づいて','に加えて','に反して']],
+['検討','consideration','pertimbangan','kentou','提案を検討します。','We will consider the proposal.','検討の読み方は？',['けんとう','けんどう','げんとう']],
+['報告には数値があるが、調査方法の説明がない。','The report includes numbers but no explanation of the survey method.','不足している情報は？',['調査方法','数値','報告の題名']],
+['まだ証拠が不十分なので、結論を出すのは早いです。','The evidence is insufficient, so it is too early to conclude.','どうするべきですか。',['結論を急がない','すぐ結論を出す','証拠を無視する']]],
+[5,'Nuance and responsibility','表現のニュアンスと責任','Nuansa dan tanggung jawab',
+['裁量','discretion','keleluasaan','sairyou','担当者の裁量に任せます。','We leave it to the person in charge’s discretion.','自ら判断して処理できる権限は？',['裁量','容量','力量']],
+['～を余儀なくされる','be compelled to','terpaksa','o yoginaku sareru','悪天候で中止を余儀なくされた。','Bad weather forced the cancellation.','事故のため計画の変更（　）。',['を余儀なくされた','を皮切りにした','に即した']],
+['遂行','execution; carrying out','pelaksanaan','suikou','任務を遂行する。','Carry out the duty.','遂行の読み方は？',['すいこう','ついこう','すいぎょう']],
+['担当者に裁量を与えつつ、結果に対する責任の所在を明確にした。','While granting discretion, they clarified who was responsible for the outcome.','何を明確にしたか。',['責任の所在','任務の期間','予算の金額']],
+['諸事情により、計画の見直しを余儀なくされました。','Circumstances compelled us to reexamine the plan.','何が必要になったか。',['計画の見直し','計画の即時実施','責任者の交代']]],
+[5,'Evaluating claims','主張を吟味する','Mengevaluasi klaim',
+['妥当','reasonable','wajar','datou','妥当な判断です。','It is a reasonable judgment.','理にかなっていて適切なことは？',['妥当','過剰','曖昧']],
+['～にほかならない','nothing other than','tidak lain adalah','ni hoka naranai','成功は努力の結果にほかならない。','Success is nothing other than the result of effort.','これは偶然ではなく、努力の結果（　）。',['にほかならない','にひきかえ','にともなう']],
+['精査','close examination','pemeriksaan teliti','seisa','資料を精査する。','Examine the materials closely.','精査の読み方は？',['せいさ','しょうさ','せいしゃ']],
+['相関があることは、必ずしも因果関係を示すわけではない。','Correlation does not necessarily indicate causation.','筆者の主張は？',['相関だけで因果を断定できない','相関は常に因果を示す','相関の調査は不要だ']],
+['数値の出所を精査せずに評価するのは妥当とは言えません。','It is not reasonable to evaluate figures without examining their source.','何を確認するべきか。',['数値の出所','評価者の年齢','資料の色']]],
+[5,'Public policy tradeoffs','制度と利害','Kebijakan dan kompromi',
+['是正','correction; rectification','perbaikan','zesei','格差を是正する。','Rectify disparities.','不適切な状態を正すことは？',['是正','維持','放置']],
+['～に即して','in accordance with','sesuai dengan','ni sokushite','実情に即して判断する。','Judge in accordance with actual circumstances.','現場の実情（　）、制度を見直す。',['に即して','に先立たず','をよそに']],
+['施策','policy measure','langkah kebijakan','shisaku','施策を実施する。','Implement a policy measure.','施策の読み方は？',['しさく','せさく','しざく']],
+['制度の公平性を高める一方、現場の負担を増やさない工夫も求められる。','While improving fairness, measures to avoid greater burden on the front line are also needed.','両立すべき点は？',['公平性と負担の抑制','公平性と予算の増加','制度の廃止と負担の増加']],
+['一律の対応ではなく、個々の事情に即した支援を検討します。','We will consider support tailored to individual circumstances rather than a uniform response.','どのような支援か。',['個別事情に合わせた支援','一律の支援','支援の打ち切り']]],
+[5,'Critical interpretation','批判的な読解','Interpretasi kritis',
+['示唆','suggestion; implication','implikasi','shisa','結果は新たな可能性を示唆する。','The results suggest a new possibility.','間接的に何かを示すことは？',['示唆','断定','否定']],
+['～とあって','given the special circumstance','karena keadaan khusus','to atte','連休とあって、駅は混雑していた。','Given the long holiday, the station was crowded.','人気作家の講演（　）、席はすぐ埋まった。',['とあって','といえども','にすぎず']],
+['趣旨','purpose; intent','maksud','shushi','発言の趣旨を確認する。','Confirm the intent of the remark.','趣旨の読み方は？',['しゅし','しゅじ','しゅうし']],
+['著者は技術そのものを否定しているのではなく、利用方法に疑問を呈している。','The author is not rejecting technology itself, but questions its use.','著者が問題視するのは？',['技術の利用方法','技術そのもの','技術の存在']],
+['今回の結果は仮説を支持するものの、断定には至りません。','The results support the hypothesis but do not permit a definitive conclusion.','結果の位置づけは？',['仮説を支持するが断定できない','仮説を完全に否定する','すでに断定できる']]],
+[5,'Professional communication','職場の意思疎通','Komunikasi profesional',
+['齟齬','discrepancy','ketidaksesuaian','sogo','認識の齟齬を解消する。','Resolve discrepancies in understanding.','意見や理解が食い違うことは？',['齟齬','合意','確認']],
+['～にあたって','on the occasion of','dalam rangka','ni atatte','変更にあたって説明会を開く。','Hold a briefing when making the change.','導入（　）、十分な説明を行う。',['にあたって','にひきかえ','をものともせず']],
+['懸念','concern','kekhawatiran','kenen','懸念を共有する。','Share concerns.','懸念の読み方は？',['けねん','けんねん','かねん']],
+['資料だけでは誤解が生じかねないため、口頭でも補足する。','The documents alone could cause misunderstandings, so add oral explanations.','口頭で補足する理由は？',['誤解を防ぐため','資料を廃止するため','発表時間を延ばすため']],
+['関係者の認識に齟齬がないか、事前にすり合わせましょう。','Let’s align our understanding beforehand to ensure no discrepancies.','事前に何を行うか。',['認識のすり合わせ','契約の解除','費用の計算']]]
+];
+const advancedIds1000={3:[],4:[],5:[]};
+const advancedID1000=[["Saya akan mengubah rencana saya.","Saya memutuskan untuk mulai berlari besok.","Saya membuat janji dengan seorang teman.","Jika hujan, kita akan pergi ke bioskop; jika cerah, ke taman.","Kami mengubah waktu pertemuan dari pukul tiga menjadi pukul empat."],["Mari kita beristirahat sebentar.","Jika lelah, sebaiknya tidur lebih awal.","Saya akan menyelidiki penyebabnya.","Kemarin saya belajar sampai larut malam, jadi hari ini saya mengantuk.","Jangan memaksakan diri hari ini; beristirahatlah di rumah."],["Kereta terlambat.","Saya berangkat lebih awal agar tiba tepat waktu.","Pindah kereta di stasiun berikutnya.","Bus tidak datang, jadi saya akan berjalan kaki ke stasiun.","Kereta cepat tidak berhenti di sana. Naiklah kereta lokal."],["Saya mendapat pengalaman yang menarik.","Saya menjadi mampu berbicara bahasa Jepang.","Saya akan terus berlatih.","Tahun lalu saya tidak pandai memasak, tetapi sekarang saya memasak setiap minggu.","Awalnya sulit, tetapi sekarang saya menikmati bermain musik."],["Batas waktunya hari Jumat.","Saya harus menyerahkan dokumen.","Saya menyerahkan pekerjaan rumah.","Perpustakaan tutup dari Senin sampai Rabu karena renovasi.","Harap serahkan formulir permohonan ke kantor sebelum pukul lima."],["Saya mendengarkan berbagai sudut pandang.","Ini praktis, tetapi mahal.","Saya setuju dengan usulan itu.","Kelas daring praktis, tetapi memberikan lebih sedikit kesempatan untuk berbicara tatap muka.","Harganya menarik, tetapi kualitasnya juga perlu dipertimbangkan."],["Jumlah pengguna cenderung meningkat.","Meskipun hujan, banyak orang datang.","Saya memperkirakan hasilnya.","Penjualan diperkirakan turun, tetapi produk baru itu menjadi populer.","Meskipun persiapannya kurang, presentasi itu diterima dengan baik."],["Tolong beri tahu saya kapan Anda tersedia.","Kami mengubahnya sesuai keadaan.","Kami menunggu persetujuan permohonan itu.","Karena kendala tempat, kami akan menunda waktu mulai selama tiga puluh menit.","Saya akan menghubungi Anda kembali setelah memeriksa dengan penanggung jawab."],["Kami menggunakan sumber daya dengan hati-hati.","Seiring bertambahnya populasi, lalu lintas juga meningkat.","Kami mengurangi limbah.","Semakin banyak toko di daerah ini menggunakan kembali wadah.","Untuk menghemat listrik, matikan lampu di ruangan yang tidak digunakan."],["Tolong tunjukkan dasar alasannya.","Kami mengambil keputusan berdasarkan hasil survei.","Kami akan mempertimbangkan usulan itu.","Laporan itu memuat angka, tetapi tidak menjelaskan metode survei.","Buktinya belum cukup, sehingga terlalu dini untuk menarik kesimpulan."],["Kami menyerahkannya pada kebijaksanaan penanggung jawab.","Cuaca buruk memaksa pembatalan.","Laksanakan kewajiban itu.","Sambil memberikan keleluasaan, mereka memperjelas siapa yang bertanggung jawab atas hasilnya.","Keadaan memaksa kami untuk meninjau kembali rencana itu."],["Itu penilaian yang masuk akal.","Keberhasilan tidak lain adalah hasil usaha.","Periksa bahan-bahan itu dengan teliti.","Korelasi belum tentu menunjukkan hubungan sebab akibat.","Tidak masuk akal menilai angka tanpa meneliti sumbernya."],["Perbaiki kesenjangan.","Buat penilaian sesuai keadaan yang sebenarnya.","Terapkan kebijakan itu.","Sambil meningkatkan keadilan, perlu juga ada langkah guna mencegah beban tambahan bagi petugas di lapangan.","Kami akan mempertimbangkan bantuan sesuai keadaan masing-masing, bukan penanganan yang seragam."],["Hasilnya menunjukkan suatu kemungkinan baru.","Karena libur panjang, stasiun itu ramai.","Pastikan maksud dari pernyataan itu.","Penulis tidak menolak teknologi itu sendiri, tetapi mempertanyakan penggunaannya.","Hasilnya mendukung hipotesis tersebut, tetapi belum memungkinkan kesimpulan yang pasti."],["Atasi perbedaan pemahaman.","Adakan pengarahan saat melakukan perubahan.","Sampaikan kekhawatiran bersama.","Dokumen saja dapat menimbulkan kesalahpahaman, jadi tambahkan penjelasan lisan.","Mari menyelaraskan pemahaman terlebih dahulu agar tidak ada perbedaan."]];
+function advancedRows1000(u){
+ const [band,title,jp,id,v,g,k,r,l]=u;
+ const trans=advancedID1000[advanced1000.indexOf(u)];
+ const n=advanced1000.indexOf(u)*2,A=aids1000[n],B=aids1000[n+1];
+ for(const [phrase,roma] of [[v[0],v[3]],[g[0],g[3]],[k[0],k[3]],[r[0],A[0]],[l[0],B[0]]])roman1000.set(phrase,roma);
+ const item=(cat,x,question,options,i)=>row900(cat,x[0],x[1],x[2],x[3],x[4],x[5],trans[i],question,question,question,options);
+ return [item('vocab',v,v[6],v[7],0),item('grammar',g,g[6],g[7],1),item('kanji',k,k[6],k[7],2),row900('reading',r[0],r[1],trans[3],A[0],r[0],r[1],trans[3],r[0]+' '+A[1],r[0]+' '+r[2],r[0]+' '+A[2],r[3]),row900('listening',l[0],l[1],trans[4],B[0],l[0],l[1],trans[4],B[1],l[2],B[2],l[3])];
+}
+for(const [i,u] of advanced1000.entries()){const index=27+i;advancedIds1000[u[0]].push(index);const unit=registerUnit820([u[1],u[2],u[3],advancedRows1000(u)],index,false);alphaUnitMap.set(index,unit);curriculum860[index]=unit}
+
+/* Academy 10.0 test: integrated progression, review, notes and portable saves. */
+const game1000={revision:'10.0.i',drill:null,reviewBack:null,backupStatus:''};
+const t1000=(en,ja,id)=>esc(local84(l84(en,ja,id)));
+const band1000=()=>Math.max(1,Math.min(5,level84()||1));
+const ids1000=(b=band1000())=>b===1?alphaN5Ids:b===2?alphaN4Ids:advancedIds1000[b]||[];
+const allIds1000=()=>Array.from({length:band1000()},(_,i)=>ids1000(i+1)).flat();
+const allowed1000=o=>allIds1000().includes(o.unit);
+const bandName1000=(b=band1000())=>'N'+(6-b);
+const reviewable1000=(d,cat=null,allowKana=true,allowListening=true)=>{const rec=mastery860(d).records,ids=ids1000();let rows=objectives860.filter(o=>allowed1000(o)&&rec[o.mid]?.seen&&(!cat||o.cat===cat)&&(allowListening||o.cat!=='listening')).map(o=>({key:o.mid,cat:o.cat,current:ids.includes(o.unit),get:()=>question860(o,d,'review')}));if(allowKana&&(!cat||['hiragana','katakana'].includes(cat)))for(const k of kanaCatalog850)if(rec['kana:'+k.key]?.seen&&(!cat||k.script===cat))rows.push({key:'kana:'+k.key,cat:k.script,current:true,get:()=>kanaQuestion860(k,d)});const priority=x=>{let r=rec[x.key];return (r.lastDay===d.day?-200:0)+(r.lastWrong?70:0)+(x.current?35:0)+(5-rank860(r))*9+Math.min(30,d.day-(r.lastDay||0))};return rows.sort((a,b)=>priority(b)-priority(a)||a.key.localeCompare(b.key))};
+unit860=d=>ids1000().find(i=>!mastery860(d).completed.includes(i))??-1;
+currentObjectives860=d=>objectives860.filter(o=>o.unit===unit860(d));
+due860=(d,count,allowKana=true,allowListening=true)=>reviewable1000(d,null,allowKana,allowListening).slice(0,count).map(x=>x.get());
+lesson84=function(){let d=schedule84(),u=d&&alphaUnitMap.get(unit860(d));return {level:bandName1000(),example:u?.example||'復習しましょう。',explain:u?.explain||alphaL('Review with Hanae Sensei.','ふくしゅうしましょう。','Ulangi bersama Hanae Sensei.'),qs:d?(u?currentObjectives860(d).map(q=>question860(q,d,'class')):due860(d,5)):[]}};
+const beforeQuestions1000=questions84;
+function conversation1000(d){const seen=mastery860(d).records,units=ids1000(),qs=objectives860.filter(o=>units.includes(o.unit)&&seen[o.mid]?.seen&&['vocab','grammar','reading'].includes(o.cat)).sort((a,b)=>(seen[a.mid]?.lastDay||0)-(seen[b.mid]?.lastDay||0));return qs.length?question860(qs[(d.day+d.slot)%Math.min(5,qs.length)],d,'conversation'):null}
+questions84=function(id,d){if(!d)return beforeQuestions1000(id,d);if(d.active?.id===id&&Array.isArray(d.active.questions))return d.active.questions;if(id==='lesson')return lesson84().qs;if(['review','rev','evenStudy','studyNight','weekendStudy'].includes(id)){let q=due860(d,5);if(q.length)return q}if(['chat','lunch'].includes(id)){let q=conversation1000(d);if(q)return [q]}return beforeQuestions1000(id,d)};
+const oldText1000=reviewQuestion847;reviewQuestion847=d=>{let q=conversation1000(d);return q?{...q,reviewDay:d.day}:oldText1000(d)};
+keysN5820=cat=>['hiragana','katakana'].includes(cat)?kanaCatalog850.filter(k=>k.script===cat).map(k=>'kana:'+k.key):objectives860.filter(o=>ids1000().includes(o.unit)&&o.cat===cat).map(o=>o.mid);
+masteryN5820=function(d){let rec=mastery860(d).records;return n5Cats820.map(([cat,en,ja,id])=>{if(cat==='conversation'){let list=(d.academic813?.attempts||[]).filter(a=>a.source==='conversation'&&ids1000().includes(objectiveBy860[a.key]?.unit)).slice(-20);return {cat,label:t1000(en,ja,id),pct:list.length>=10?Math.round(100*list.filter(a=>a.correct).length/list.length):0,count:list.length}}let keys=keysN5820(cat);return {cat,label:t1000(en,ja,id),pct:keys.length?Math.round(100*keys.reduce((sum,k)=>sum+rank860(rec[k]),0)/(5*keys.length)):0,count:keys.length}})};
+gateN5820=function(d){let rows=masteryN5820(d),ids=ids1000(),completed=ids.filter(x=>mastery860(d).completed.includes(x)).length;return {rows,completed,total:ids.length,ready:ids.length>0&&completed===ids.length&&rows.every(r=>r.pct>=85)}};
+masteryGate860=d=>{const g=gateN5820(d);return {moduleReady:g.ready,eligible:g.ready,reason:t1000('Complete every unit and reach 85% in every skill.','すべての じゅぎょうと 85%以上。','Selesaikan semua unit dan capai 85% setiap keterampilan.')}};
+const oldExamMake1000=makeExam820;
+makeExam820=function(d){if(band1000()<=2)return oldExamMake1000(d);const out=[];for(const k of shuffle820(kanaCatalog850.filter(k=>k.category===0)).slice(0,5)){const other=kanaCatalog850.filter(x=>x.category===0&&x.script!==k.script),same=other.find(x=>x.sound===k.sound);if(!same)continue;let options=shuffle820([same.glyph,...shuffle820(other.filter(x=>x.sound!==k.sound)).slice(0,3).map(x=>x.glyph)]);out.push({cat:'kana',prompt:k.glyph+' → '+(k.script==='hiragana'?'カタカナ':'ひらがな'),options,correct:options.indexOf(same.glyph)})}for(const cat of ['vocab','grammar','kanji','reading','listening'])for(const o of shuffle820(objectives860.filter(o=>ids1000().includes(o.unit)&&o.cat===cat)).slice(0,5)){let options=shuffle820(o.options);out.push({cat,prompt:o.p.ja,options,correct:options.indexOf(o.options[o.correct]),audio:o.spoken||''})}return out};
+examEligible820=d=>!d.graduated1000&&gateN5820(d).ready&&weekday84(d)===4&&d.slot===5&&!d.active&&!academicProgress820(d).active&&!academicProgress820(d).attempts.some(x=>x.day===d.day);
+startAdvancement820=function(){const d=schedule84();if(!d||ui841.open!=='advancement820'||!examEligible820(d))return;const g=gateN5820(d),questions=makeExam820(d);if(questions.length!==30)return;academicProgress820(d).active={band:band1000(),day:d.day,questions,answers:[],chosen:null,mastery:Math.min(...g.rows.map(x=>x.pct))};examUI820.heard=-1;saveDay84();render()};
+finishAdvance820=function(d,a){const g=academicProgress820(d);if(g.active!==a||a.questions.length!==30||a.answers.length!==30)return;const b=a.band||band1000(),correct=a.questions.filter((q,i)=>q.correct===a.answers[i]).length,score=Math.round(correct/30*100),passed=correct>=24&&a.mastery>=85,categories={};a.questions.forEach((q,i)=>{let c=categories[q.cat]??={correct:0,total:0};c.total++;if(q.correct===a.answers[i])c.correct++});g.attempts.push({day:d.day,score,correct,total:30,passed,categories,band:b});g.active=null;if(passed){if(b<5){d.earnedAdvancements812??={};d.earnedAdvancements812[bandName1000(b+1)]={exam:score,mastery:a.mastery,curriculumComplete:true,day:d.day};d.promotion820=b+1;friendState851(d)}else d.graduated1000={day:d.day,score,mastery:a.mastery}}saveDay84();render()};
+function meters1000(d){const g=gateN5820(d);return '<section class="gate860"><h3>'+bandName1000()+' · '+g.completed+'/'+g.total+' '+t1000('units','じゅぎょう','unit')+'</h3>'+g.rows.map(r=>'<div class="master-meter860"><span>'+r.label+'</span><b>'+r.pct+'%</b><progress max="100" value="'+r.pct+'"></progress></div>').join('')+'<p>'+masteryGate860(d).reason+'</p></section>'}
+masteryNotebook860=d=>meters1000(d)+'<button class="paper-small841" onclick="openAdvancement820()">'+t1000('Advancement exam','しんきゅう テスト','Ujian kenaikan')+'</button>';
+const beforeExamPanel1000=advancementPanel820;
+advancementPanel820=function(d){const a=academicProgress820(d).active,last=academicProgress820(d).attempts.at(-1);if(a)return beforeExamPanel1000(d).replace(/· N[1-5]/,'· '+bandName1000(a.band||band1000()));return '<header class="chapter820"><h2>'+t1000('Academy advancement exam','しんきゅう テスト','Ujian kenaikan')+'</h2><button class="paper-small841" onclick="closeAdvancement820()">‹ '+t1000('Back','もどる','Kembali')+'</button></header>'+(d.graduated1000?'<div class="gate860"><h2>✿ '+t1000('Academy graduation','そつぎょう','Kelulusan Akademi')+'</h2><p>N1 · '+d.graduated1000.score+'%</p><p>'+t1000('Keep studying and spending time with your friends and Mojimo.','これからも いっしょに べんきょうしましょう。','Terus belajar bersama teman dan Mojimo.')+'</p></div>':'')+(last&&!last.paused?'<section class="gate860"><h3>'+bandName1000(last.band||1)+' · '+last.score+'% · '+(last.passed?t1000('Passed','ごうかく','Lulus'):t1000('Practice and try next Friday','また れんしゅうしよう','Latihan dan coba Jumat depan'))+'</h3>'+Object.entries(last.categories||{}).map(([k,v])=>'<p>'+esc(k)+' · '+v.correct+'/'+v.total+'</p>').join('')+'</section>':'')+'<p>'+t1000('Friday 18:00 · 30 questions · 80% pass · Japanese audio required · no romaji or translations. Academy exam, not an official JLPT certificate.','きんようび 18:00・30もん・80%以上・ローマ字と ほんやく なし。','Jumat 18:00 · 30 soal · lulus 80% · audio Jepang · tanpa romaji atau terjemahan.')+'</p>'+meters1000(d)+'<button class="paper-small841" onclick="startAdvancement820()" '+(examEligible820(d)?'':'disabled')+'>'+t1000('Start exam','テストを はじめる','Mulai ujian')+'</button>'};
+const oldGrowth1000=growthPanel812;growthPanel812=function(d){return oldGrowth1000(d).replace(/<p class="growth-note812">[^<]*<\/p>/,'<p class="growth-note812">'+t1000('Evolution needs an earned Academy promotion and the required bond. Placement alone does not evolve your Mojimo.','しんきゅう テストと きずなで しんかします。','Evolusi membutuhkan kenaikan akademi dan ikatan.')+'</p>')};
+/* 9.6–9.7: review only taught material, first attempt evidence, no repeat rewards. */
+function openReview1000(){const d=schedule84();if(view!=='schoolDay'||!d||d.active||d.advancement820?.active||assemblyDue851(d))return;game1000.reviewBack=ui841.open;game1000.drill=null;ui841.open='review1000';ui841.hide=false;render()}
+function selectReview1000(cat){const d=schedule84();if(!d||ui841.open!=='review1000'||game1000.drill||!['all',...n5Cats820.map(x=>x[0])].includes(cat)||cat==='conversation')return;let rec=mastery860(d).records,rows=reviewable1000(d,cat==='all'?null:cat).filter(x=>!rec[x.key]?.events?.includes(d.day+':review')).slice(0,5);game1000.drill={cat,qs:rows.map(x=>x.get()),index:0,answers:[],heard:false,feedback:null,token:0};render()}
+function hearReview1000(){const g=game1000.drill,q=g?.qs[g.index];if(!q?.say860||g.feedback!==null||g.heard)return;const token=++g.token;const fail=()=>{if(game1000.drill===g&&g.token===token){g.error=true;render()}};if(!recordedStudy1001(q.say860,()=>{if(game1000.drill===g&&g.token===token){g.heard=true;g.error=false;render()}},fail))fail()}
+function skipReviewAudio1001(){const g=game1000.drill,q=g?.qs[g.index];if(!q?.say860||g.feedback!==null)return;voice910Stop();g.index++;g.heard=false;g.error=false;g.token++;render()}
+function answerReview1000(i){const d=schedule84(),g=game1000.drill,q=g?.qs[g.index];if(!d||ui841.open!=='review1000'||!q||g.feedback!==null||!Number.isInteger(i)||i<0||i>=q.a.length||q.say860&&!g.heard)return;const yes=i===q.c;g.answers.push(yes);g.feedback=i;evidence860(d,q.mid,yes,'review');saveDay84();render()}
+function nextReview1000(){const g=game1000.drill;if(!g||g.feedback===null)return;g.index++;g.feedback=null;g.heard=false;g.error=false;g.token++;render()}
+function closeReview1000(){voice910Stop();game1000.drill=null;ui841.open=game1000.reviewBack||'bond';ui841.hide=false;render()}
+function drillPanel1000(d){const g=game1000.drill;if(!g)return '<h2>'+t1000('Mojimo study desk','モジモの ふくしゅう','Meja belajar Mojimo')+'</h2><p>'+t1000('Choose a skill. Five previously taught items, no reward farming; one mastery attempt per item each day.','まえに ならった ことを ふくしゅう。','Pilih keterampilan. Lima materi yang telah dipelajari; satu percobaan per hari.')+'</p><div class="grid1000">'+[['all','Mixed review','まぜて ふくしゅう','Ulasan campuran'],...n5Cats820.filter(x=>x[0]!=='conversation')].map(([k,en,ja,id])=>'<button class="paper-small841" onclick="selectReview1000(\''+k+'\')">'+t1000(en,ja,id)+'</button>').join('')+'</div>';
+ if(g.index>=g.qs.length)return '<h2>'+t1000(g.qs.length?'Review complete':'Nothing due today',g.qs.length?'ふくしゅう おわり':'きょうは おわり',g.qs.length?'Ulasan selesai':'Tidak ada ulasan hari ini')+'</h2><p>'+(g.qs.length?g.answers.filter(Boolean).length+'/'+g.qs.length:'')+'</p><p>'+t1000('Your Mojimo is proud of your effort. Come back tomorrow for more practice.','よく がんばったね。また あした！','Mojimo bangga dengan usahamu. Sampai besok!')+'</p><button class="paper-small841" onclick="closeReview1000()">'+t1000('Finish','おわり','Selesai')+'</button>';
+ const q=g.qs[g.index],p=teaching861[q.mid];return '<h2>'+t1000('Review','ふくしゅう','Ulasan')+' '+(g.index+1)+'/'+g.qs.length+'</h2><h3>'+esc(q.say860&&!advanced1000.some(u=>u[8][2]===q.p?.ja)?local84(l84('Listen, then choose.','きいて えらんでね。','Dengarkan lalu pilih.')):local84(q.p))+'</h3>'+(q.say860?'<button class="paper-small841" onclick="hearReview1000()">♪ '+t1000('Listen','きく','Dengarkan')+'</button><button class="paper-small841" onclick="skipReviewAudio1001()">'+t1000('Skip without credit','スキップ','Lewati tanpa kredit')+'</button>':'')+(g.error?'<p>'+t1000('Recording unavailable. Skip without mastery credit.','日本語の おとが ありません。','Audio Jepang tidak tersedia.')+'</p>':'')+'<div class="grid1000">'+q.a.map((s,i)=>'<button class="paper-small841 '+(g.feedback!==null?(i===q.c?'correct1000':i===g.feedback?'wrong1000':''):'')+'" onclick="answerReview1000('+i+')" '+(g.feedback!==null||q.say860&&!g.heard?'disabled':'')+'>'+esc(s)+'</button>').join('')+'</div>'+(g.feedback!==null?'<p>'+t1000(g.feedback===q.c?'Correct!':'Let’s remember this one.',g.feedback===q.c?'せいかい！':'おぼえよう。',g.feedback===q.c?'Benar!':'Mari ingat.')+' · '+esc(q.a[q.c])+'</p>'+(p?'<p>'+esc(local84(p.meaning))+' — '+esc(local84(p.exampleMeaning))+'</p>':'')+'<button class="paper-small841" onclick="nextReview1000()">'+t1000('Continue','つぎへ','Lanjut')+' →</button>':'')
+}
+function notes1000(d){const rec=mastery860(d).records;return '<h2>'+t1000('Lesson journal','じゅぎょう ノート','Catatan pelajaran')+'</h2>'+Array.from({length:band1000()},(_,i)=>i+1).reverse().map(b=>'<h3>'+bandName1000(b)+'</h3>'+ids1000(b).map(i=>{const unit=alphaUnitMap.get(i),list=objectives860.filter(o=>o.unit===i),seen=list.filter(o=>rec[o.mid]?.seen);return '<details class="gate860"><summary>'+esc(local84(unit.title))+' · '+seen.length+'/'+list.length+'</summary>'+list.map(o=>{let p=teaching861[o.mid];return rec[o.mid]?.seen&&p?'<article class="note1000"><b lang="ja">'+esc(p.phrase)+'</b>'+(roman1000.has(p.phrase)?'<details><summary>Romaji</summary>'+esc(roman1000.get(p.phrase))+'</details>':'')+'<p>'+esc(local84(p.meaning))+'</p><p lang="ja">'+esc(p.example)+'</p><small>'+esc(local84(p.exampleMeaning))+'</small></article>':'<p>????</p>'}).join('')+'</details>'}).join('')).join('')}
+function openNotes1000(){if(view!=='schoolDay'||!schedule84()||schedule84().advancement820?.active)return;ui841.open='notes1000';ui841.hide=false;render()}
+/* 9.8: explicit player-scoped portable backup; no network or account required. */
+function exportSave1000(){try{const s=getStory();if(!s)throw Error();const body=JSON.stringify({format:'mojimo-academy-save-1',edition:'i',player:chosen,story:s},null,2),a=document.createElement('a'),url=URL.createObjectURL(new Blob([body],{type:'application/json'}));a.href=url;a.download='mojimo-'+chosen.replace(/[^a-z0-9-]/gi,'')+'-save.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);game1000.backupStatus='exported'}catch{game1000.backupStatus='error'}render()}
+function validSave1000(x){const s=x?.story;return x?.format==='mojimo-academy-save-1'&&x.edition==='i'&&x.player===chosen&&s&&Array.isArray(s.offers)&&s.offers.length===2&&new Set(s.offers).size===2&&s.offers.every(y=>normalMojimo.includes(y))&&(!s.chosen||s.offers.includes(s.chosen))&&storyViews.includes(s.screen)&&s.schedule&&Number.isInteger(s.schedule.day)&&s.schedule.day>=1&&Number.isInteger(s.schedule.slot)&&s.schedule.slot>=0&&s.schedule.slot<=6}
+async function restoreSave1000(input){const f=input.files?.[0];if(!f||f.size>8000000)return;try{const x=JSON.parse(await f.text());if(!validSave1000(x))throw Error();if(!confirm(local84(l84('Replace the selected student’s current save with this backup? Export your current save first.','いまの セーブを かえますか。','Ganti simpanan siswa saat ini? Ekspor dulu.'))))return;localStorage.setItem(storyKey(),JSON.stringify(x.story));storyCache[storyKey()]=x.story;location.reload()}catch{game1000.backupStatus='error';render()}}
+const previousMenu1000=menuContent841;
+menuContent841=function(d,a,p){if(ui841.open==='review1000')return {kind:'review1000',html:drillPanel1000(d)};if(ui841.open==='notes1000')return {kind:'notes1000',html:notes1000(d)};const m=previousMenu1000(d,a,p);if(m?.kind==='bond'||m?.kind==='settings')m.html='<div class="toolbar1000"><button class="paper-small841" onclick="openReview1000()" '+(a||d.advancement820?.active?'disabled':'')+'>'+t1000('Study desk','ふくしゅう','Meja belajar')+'</button><button class="paper-small841" onclick="openNotes1000()">'+t1000('Lesson journal','じゅぎょう ノート','Catatan pelajaran')+'</button></div>'+m.html;if(m?.kind==='settings')m.html+='<section class="gate860"><h3>'+t1000('Save backup','セーブの バックアップ','Cadangan simpanan')+'</h3><p>'+t1000('Export or restore the selected student’s local progress.','いまの セーブを ほぞん・よみこみ。','Ekspor atau pulihkan progres siswa ini.')+'</p><button class="paper-small841" onclick="exportSave1000()">'+t1000('Export save','セーブを ほぞん','Ekspor simpanan')+'</button><label class="restore1000">'+t1000('Restore backup','セーブを よみこむ','Pulihkan cadangan')+'<input type="file" accept=".json,application/json" onchange="restoreSave1000(this)"></label>'+(game1000.backupStatus?'<p role="status">'+t1000(game1000.backupStatus==='error'?'Could not read or write the backup.':'Backup download requested.',game1000.backupStatus==='error'?'セーブの エラー':'ほぞんしました。',game1000.backupStatus==='error'?'Cadangan gagal.':'Unduhan diminta.')+'</p>':'')+'</section>';return m};
+const prevClose1000=close841;close841=function(){if(ui841.open==='review1000')return closeReview1000();if(ui841.open==='notes1000'){ui841.open='bond';render();return}return prevClose1000()};
+for(const [code,dict] of Object.entries(words841))Object.assign(dict,{review1000:code==='ja'?'ふくしゅう':code==='id'?'Ulasan':'Study desk',notes1000:code==='ja'?'じゅぎょう ノート':code==='id'?'Catatan pelajaran':'Lesson journal'});
+const milestone1000=[
+['9.2.i','N3 Academy lessons','N3 の じゅぎょう','Pelajaran N3','Five original units, 25 practice questions.'],
+['9.3.i','N2 Academy lessons','N2 の じゅぎょう','Pelajaran N2','Five original units, 25 practice questions.'],
+['9.4.i','N1 Academy lessons','N1 の じゅぎょう','Pelajaran N1','Five original units, 25 practice questions.'],
+['9.5.i','All-level advancement','しんきゅう テスト','Ujian kenaikan','85% mastery of every skill, 30-question Friday exam, 80% pass, earned evolution and N1 graduation record.'],
+['9.6.i','Mojimo study desk','ふくしゅう','Meja belajar','Choose a review category, focus on seen material, no repeated evidence or ticket rewards.'],
+['9.7.i','Lesson journal','じゅぎょう ノート','Catatan pelajaran','Level-filtered taught examples and locked unknown items; existing conversation notebook stays.'],
+['9.8.i','Portable saves','セーブ','Cadangan simpanan','Player-scoped JSON export and confirmed restore.'],
+['9.9.i','Integrated review and exam UI','テストと ノート','Ulasan dan ujian','Unified lesson selection and level-aware practice; readable feedback and mobile scrolling.'],
+['10.0.i','Academy test consolidation','がくえん テスト','Uji Akademi','All milestones in one test build, 9.1 voices and existing art retained. Advanced curriculum is a starter sample, not full JLPT coverage. Advanced reading and listening include English and Indonesian prompts and optional journal romaji.']];
+for(const [v,en,ja,id,desc] of milestone1000)history8111.unshift([v,CH8111(en,ja,id),[CH8111(desc,desc,desc)]]);
+
+
+</script><script type="text/plain" id="stories11">const stories110={"Haru":["A wave washed away the sandcastle before Haru could finish the sketch.","はるさんが かいているとき、なみが すなの おしろを けした。","Ombak menghapus istana pasir sebelum sketsa Haru selesai."],"Miles":["Miles taps out a rhythm on the table. His trumpet solo starts on the offbeat.","マイルズさんは テーブルで リズムを とる。","Miles mengetuk meja mengikuti irama solo trompetnya."],"Bima":["Bima needs someone to hold the camera for the final shot.","ビマさんは カメラを もつ ひとを さがしている。","Bima butuh bantuan memegang kamera untuk adegan terakhir."],"Caio":["Caio recorded the school bell, but a sparrow sang over it.","チャイムと いっしょに すずめの こえが はいった。","Caio merekam bel sekolah sekaligus kicau burung."],"Tobi":["Tobi has one move left to save the queen.","トビさんは あと いってで クイーンを まもる。","Tobi punya satu langkah untuk menyelamatkan ratu."],"Yui":["Yui unfolds a fabric flower. One petal is missing.","ゆいさんの ぬのの はなは はなびらが ひとつ たりない。","Bunga kain Yui kurang satu kelopak."],"Hazel":["Hazel found an unfamiliar leaf on the way to school.","ヘイゼルさんは しらない はっぱを みつけた。","Hazel menemukan daun asing di jalan ke sekolah."],"Febri":["Febri is mixing the exact pink of the first blossom she saw in Bali.","フェブリさんは バリで みた はなの いろを つくる。","Febri mencampur warna merah muda bunga yang dia lihat di Bali."],"Iara":["Iara has two different endings for the same comic.","イアラさんの まんがには おわりが ふたつ ある。","Iara punya dua akhir untuk komik yang sama."],"Amara":["Amara wants an honest opinion on the first line of her story.","アマラさんは おはなしの はじめを よんだ。","Amara ingin pendapat jujur tentang kalimat pembuka ceritanya."],"Jun":["Jun thinks he heard a kingfisher behind the gym.","ジュンさんは たいいくかんの うらで とりの こえを きいた。","Jun mendengar burung di belakang gedung olahraga."],"Elio":["Elio forgot a line and improvised a better one.","エリオさんは せりふを わすれて、あたらしい せりふを つくった。","Elio lupa dialog lalu membuat kalimat yang lebih baik."],"Nils":["Nils has carved a tiny boat. It keeps tipping to the left.","ニルスさんの きの ふねは ひだりに かたむく。","Perahu kayu kecil Nils selalu miring ke kiri."],"Nito":["Nito has a game that takes two people to finish.","ニトさんの ゲームは ふたりで あそぶ。","Gim Nito perlu dua pemain untuk tamat."],"Luc":["Luc drew a fishing boat. A cat has claimed the best seat.","リュックさんの えでは ねこが ふねに のっている。","Di gambar Luc, seekor kucing duduk di perahu."],"Seo-yun":["Seo-yun wants to tie a lucky knot for a nervous friend.","ソユンさんは ともだちに おまもりを つくる。","Seo-yun ingin membuat simpul keberuntungan untuk temannya."],"Giulia":["Giulia can remember the recipe by smell, but never wrote it down.","ジュリアさんは りょうりの においを おぼえている。","Giulia ingat resep dari aromanya tetapi belum pernah menuliskannya."],"Linnea":["Linnea pressed a leaf from home between two blank pages.","リンネアさんの ノートに ふるさとの はっぱが ある。","Linnea menyimpan daun dari kampung halaman di buku catatannya."],"Maria":["Maria flips through a notebook and a butterfly seems to fly out.","マリアさんの ノートの ちょうが うごく。","Kupu-kupu di buku Maria seakan terbang saat halamannya dibalik."],"Inès":["Inès wants to find the same stars she saw in Marseille.","イネスさんは マルセイユで みた ほしを さがす。","Inès ingin menemukan bintang yang dilihatnya di Marseille."],"Peter":["Peter knows the beat on a drum kit. Today he tries it on a taiko for the first time.","ピーターさんは はじめて たいこを たたく。","Peter mencoba irama drumnya pada taiko untuk pertama kali."],"Jorja":["Jorja has a recording of a V8 engine. Can you tell which car it is?","ジョージャさんが くるまの おとを きかせてくれた。","Jorja memutar rekaman mesin V8. Mobil apa itu?"]};
+const trails11=[
+['いっしょに しましょう。','Let’s do it together.','Ayo lakukan bersama.','Issho ni shimashou.'],
+['もっと みたいです。','I want to see more.','Saya ingin melihat lebih banyak.','Motto mitai desu.'],
+['もう一度、お願いします。','One more time, please.','Sekali lagi, ya.','Mou ichido, onegai shimasu.'],
+['だいじょうぶ。がんばって！','It’s okay. You can do it!','Tidak apa-apa. Semangat!','Daijoubu. Ganbatte!'],
+['今日、話せてよかった！','I’m glad we talked today!','Senang bisa bicara hari ini!','Kyou, hanasete yokatta!'],
+['これからも よろしくね。','Let’s stay close.','Mari terus berteman.','Kore kara mo yoroshiku ne.']];
+const hobbies11={...interests820,Peter:['taiko practice','たいこの れんしゅう','latihan taiko'],Jorja:['model cars','くるまの もけい','miniatur mobil'],Nito:['a new project','あたらしい けいかく','proyek baru']};
+const profile11=relProfile880,stage11=stage841,view11=memoryView880;
+function ready11(d,n){return !!d&&!d.active&&!d.advancement820?.active&&contact880(d,n)&&!assemblyDue851(d)}
+function path11(d,n){return rel880(d,n).walks11||[]}
+relProfile880=function(d){
+ const h=profile11(d),n=relUI880.name;if(!n||!ready11(d,n))return h;
+ const p=path11(d,n),label=p.length>=3?T880('Replay your outing','もういちど','Ulangi cerita'):p.at(-1)?.day===d.day?T880('Next chapter tomorrow','つづきは あした','Lanjut besok'):T880('After class','ほうかご','Sepulang sekolah')+' '+(p.length+1)+'/3';
+ return h.replace('</header>','</header><button class="paper-small841" style="margin:4px;min-height:44px" '+(p.length<3&&p.at(-1)?.day===d.day?'disabled':'onclick="walk11()"')+'>✿ '+label+'</button>')
+};
+function walk11(){
+ const d=schedule84(),n=relUI880.name;if(ui841.open!=='relationships880'||!ready11(d,n))return;
+ const p=path11(d,n);if(p.length<3&&p.at(-1)?.day===d.day)return;
+ const rec=mastery860(d).records,seen=objectives860.filter(o=>allowed1000(o)&&rec[o.mid]?.seen&&teaching861[o.mid]?.example);
+ relUI880.walk={n,step:0,chapter:p.length%3,branch:p[0]?.branch,review:seen.sort((x,y)=>Number(!!rec[y.mid].lastWrong)-Number(!!rec[x.mid].lastWrong)||(rec[x.mid].lastDay||0)-(rec[y.mid].lastDay||0))[0]?.mid,roma:false,replay:p.length>=3};
+ relUI880.memory='walk11';ui841.open='memory880';ui841.hide=false;render()
+}
+function current11(){return ui841.open==='memory880'&&relUI880.memory==='walk11'?relUI880.walk:null}
+function leave11(){const g=current11();if(g){relUI880.memory=null;openRelationships880(g.n)}}
+function choose11(step,i){
+ const g=current11(),d=schedule84();if(!g||step!==g.step||!ready11(d,g.n))return;
+ if(i===9){g.roma=!g.roma;render();return}
+ if(step===1){if(!g.chapter)g.branch=i;g.reply=i}
+ if(step===3){
+ const r=rel880(d,g.n),p=r.walks11??=[];
+ if(!g.replay&&p.length===g.chapter&&p.at(-1)?.day!==d.day){
+ p.push({day:d.day,branch:g.branch,reply:g.reply,level:band1000()});r.count++;d.links[g.n]=(d.links[g.n]||0)+1;d.bond++;saveDay84()}
+ if(g.replay&&g.chapter<2){g.chapter++;g.step=0;render();return}leave11();return}
+ g.step++;render()
+}
+stage841=function(d,a){const g=current11();if(!g)return stage11(d,a);
+ const bg=g.chapter===0?restaurantArt890:g.chapter===1?(g.branch?shopArt811:arcadeArt810):sceneArt842.campus;
+ return '<section class="scene841" style="--scene-bg841:url('+bg+')"></section>'};
+memoryView880=function(d){
+ const g=current11();if(!g)return view11(d);
+ const n=g.n,name=esc(friendName84(n)),h=T880(...(hobbies11[n]||hobbies11.Nito)),c=g.chapter,k=g.step,review=teaching861[g.review],L=T880;
+ const intro=[L('At the café, '+name+' opens a notebook. The first page is about '+h+'.','カフェで '+name+'さんが ノートを ひらく。'+h+'。',name+' membuka catatan tentang '+h+' di kafe.'),
+ g.branch?L('You asked to see more. At the shop, '+name+' shows you the first design for the school display.','おみせで '+name+'さんが えを みせてくれた。',name+' menunjukkan rancangan pertama di toko.'):L('You agreed to help. At the arcade, you rehearse together over the noise.','ゲームセンターで いっしょに れんしゅうする。','Kalian berlatih bersama di tengah keramaian arkade.'),
+ g.branch?L('Your class gathers around the display. '+name+' saves the first page for you.','みんなが あつまった。さいしょの ページは あなたの ため。','Teman sekelas berkumpul. Halaman pertama untukmu.'):L('Back at school, '+name+' asks you to give the opening cue.','がっこうで '+name+'さんが あいずを まっている。',name+' menunggu aba-abamu di sekolah.')][c];
+ const opts=[[0,1],[2,3],[4,5]][c],idx=k===1?(c===0?0:c===1?1:4):k===2?[[3,0],[0,4],[5,4]][c][g.reply]:null,line=trails11[idx];
+ const button=(i,t)=>'<button class="paper-small841" onclick="choose11('+k+','+i+')">'+t+'</button>';
+ const art=(x,side,m)=>'<img class="daily-vn-student844 vn-bust845 '+side+'844" src="'+vnPortrait845(x,m)+'" alt="'+esc(friendName84(x))+'">';
+ let body=k===0?'<p>'+(!c&&stories110[n]?L(...stories110[n]):intro)+'</p>':k===3?(review?'<p class="practice11">'+esc(review.example)+'</p><small>'+esc(local84(review.exampleMeaning))+'</small>':'<p>'+intro+'</p>'):'<p lang="ja">'+esc(line[0])+'</p><small>'+gloss880(line)+(g.roma?' · '+line[3]:'')+'</small>';
+ if(k===3&&review)body+='<button class="paper-small841" onclick="listenExample110(this)">♪ '+L('Listen','きく','Dengarkan')+'</button>';
+ let actions=k===1?opts.map((x,i)=>button(i,trails11[x][0]+(g.roma?' · '+trails11[x][3]:'')+' '+gloss880(trails11[x]))).join(''):button(0,k===3&&!g.replay?L('Save memory','おもいでを のこす','Simpan kenangan')+' ♡ +1':L('Next','つぎへ','Lanjut'));
+ return '<div class="daily-vn-cast844 walkCast110">'+art(chosen,'left',k>=2?'happy':'listen')+art(n,'right',k===2?'happy':k===1?'talk':'listen')+'</div><button class="memory-back880" onclick="leave11()">‹ '+L('Friends','ともだち','Teman')+'</button><section class="daily-vn-dialogue844 memory-dialogue880 walk11"><strong>'+name+'</strong> · '+(c+1)+'/3 · '+bandName1000()+' '+body+'<div>'+(line?button(9,'Romaji'):'')+actions+'</div></section>'
+};
+
+function listenExample110(b){
+ const g=current11(),ex=teaching861[g?.review]?.example;
+ const fail=()=>b.textContent=voiceMissing1001();
+ if(!ex||!recordedStudy1001(ex,()=>{},fail))fail()
+}
+const scenes110=[["おちゃをください。","Ocha o kudasai.","Ask for tea at the rehearsal café.","練習のあと、おちゃをたのむ。","Pesan teh di kafe latihan."],["いくらですか。","Ikura desu ka.","Ask the price of a model car.","くるまのおもちゃのねだんをきく。","Tanyakan harga mobil mainan."],["ここです。","Koko desu.","Tell a lost visitor the booth is right here.","おみせはこのばしょだとつたえる。","Katakan bahwa stan ada di sini."],["いっしょにいきませんか。","Issho ni ikimasen ka.","Invite a friend to the lantern walk.","ともだちをさんぽにさそう。","Ajak teman berjalan melihat lampion."],["もういちどおねがいします。","Mou ichido onegai shimasu.","Ask the announcer to repeat that.","もういっかい、いってほしい。","Minta penyiar mengulanginya."],["たいこをたたいてもいいですか。","Taiko o tataite mo ii desu ka.","Ask permission to try the drum.","たいこをつかうきょかをもらう。","Minta izin mencoba drum."],["車を見たことがあります。","Kuruma o mita koto ga arimasu.","Say you have seen the car before.","前にもその車を見たと話す。","Katakan kamu pernah melihat mobil itu."],["雨がふったら、中に入りましょう。","Ame ga futtara, naka ni hairimashou.","Suggest going inside if it rains.","雨の時は中に入ろうとさそう。","Usulkan masuk jika hujan."],["写真をとってくれませんか。","Shashin o totte kuremasen ka.","Ask a friend to take a photo for you.","友だちに写真をたのむ。","Minta teman memotretmu."],["始まる前に知らせてください。","Hajimaru mae ni shirasete kudasai.","Request a reminder before the show starts.","始まるより先に教えてほしい。","Minta diberi tahu sebelum acara dimulai."],["練習することにしました。","Renshuu suru koto ni shimashita.","Tell the band you decided to practice.","自分で練習を決めたと伝える。","Katakan kamu memutuskan untuk berlatih."],["故障のため、動きません。","Koshou no tame, ugokimasen.","Explain that the car will not run because of a breakdown.","車が動かない原因を説明する。","Jelaskan mobil tidak jalan karena rusak."],["道に迷わないように、地図を配ります。","Michi ni mayowanai you ni, chizu o kubarimasu.","Offer maps to prevent visitors getting lost.","迷う人を減らすために地図を渡す。","Bagikan peta agar pengunjung tidak tersesat."],["日が暮れるところです。","Hi ga kureru tokoro desu.","Tell the photographer the sun is about to set.","もうすぐ夜になると伝える。","Katakan matahari akan segera terbenam."],["時間を変えるしかありません。","Jikan o kaeru shika arimasen.","Say rescheduling is the only option.","時間の変更以外に方法がない。","Katakan satu-satunya pilihan adalah mengubah jadwal."],["演奏に先立ち、ご紹介します。","Ensou ni sakidachi, go-shoukai shimasu.","Introduce the musicians before the performance.","開演に先駆けて出演者を紹介する。","Perkenalkan musisi sebelum pertunjukan."],["予算に応じて選びます。","Yosan ni oujite erabimasu.","Choose parts according to the budget.","使える金額に合わせて選ぶ。","Pilih suku cadang sesuai anggaran."],["混雑に伴い、入口を増やします。","Konzatsu ni tomonai, iriguchi o fuyashimasu.","Open more entrances as crowds grow.","人が増えたので入場口を追加する。","Tambah pintu masuk seiring bertambahnya pengunjung."],["雨にもかかわらず、満員です。","Ame ni mo kakawarazu, man'in desu.","Report a full house despite the rain.","雨なのに空席がない。","Laporkan tempat penuh meski hujan."],["確認した上で、放送します。","Kakunin shita ue de, housou shimasu.","Promise to verify the news before broadcasting.","内容を確かめてから放送する。","Pastikan berita benar sebelum disiarkan."],["演奏を中断せざるを得ません。","Ensou o chuudan sezaru o emasen.","Explain that the performance must be interrupted.","やむを得ず演奏を一時止める。","Jelaskan bahwa pertunjukan terpaksa dihentikan sementara."],["安全をおろそかにはできません。","Anzen o orosoka ni wa dekimasen.","Insist that safety cannot be neglected.","安全への配慮が不可欠だと主張する。","Tegaskan keselamatan tidak boleh diabaikan."],["実情に即して対応します。","Jitsujou ni sokushite taiou shimasu.","Adapt the response to actual conditions.","現場の事情に沿った措置を取る。","Sesuaikan tindakan dengan keadaan nyata."],["この光景は忘れがたいです。","Kono koukei wa wasuregatai desu.","Describe the sight as unforgettable.","心に深く残る景色だと表現する。","Gambarkan pemandangan yang sulit dilupakan."],["誤解を招きかねません。","Gokai o manekikanemasen.","Warn that the wording risks misunderstanding.","表現が誤解につながる恐れを指摘する。","Peringatkan bahwa kalimat itu bisa memicu salah paham."]];
+const ageLabels110=[['Baby','あかちゃん','Bayi'],['Child','こども','Anak'],['Adolescent','少年期','Remaja'],['Young adult','青年期','Dewasa muda'],['Fully evolved','最終進化','Evolusi penuh']];
+growthSteps812.forEach((s,i)=>s.label=ageLabels110[i]);
+const coach110=growthPanel812;
+growthPanel812=function(d){
+ const h=coach110(d),i=realGrowth812(d),f=getStory()?.chosen;
+ if(growthUI812.preview)return h;
+ const msg=[['Let’s sound it out.','こえに だして みよう。','Ayo baca keras-keras.'],['Try without romaji.','ローマじ なしで よんでみよう。','Coba tanpa romaji.'],['Try answering from memory.','見ないでこたえてみよう。','Coba jawab dari ingatan.'],['Listen before reading.','読む前に聞いてみよう。','Dengarkan sebelum membaca.'],['Teach me your favorite phrase.','好きな表現を教えて。','Ajari aku ungkapan favoritmu.']][i];
+ return h.replace(/<p class="growth-note812">[^<]*<\/p>/,'<p class="growth-note812">'+T880('Pass the Friday exam and reach the bond target.','金曜のテストときずなの目標を達成しよう。','Lulus ujian Jumat dan capai target ikatan.')+'</p>').replace('</header>','</header><div class="coach110">'+esc(petName(f))+' · '+T880(...msg)+' '+(!d.active?'<button class="paper-small841" onclick="start110()">✎ '+T880('Practice','れんしゅう','Latihan')+'</button>':'')+'</div>')
+};
+let practice110=null;
+function start110(){
+ const d=schedule84();if(!d||d.active||d.advancement820?.active||assemblyDue851(d))return;
+ const b=band1000(),bank=d.phrases110||{},ids=[0,1,2,3,4].map(i=>i+5*(b-1));
+ ids.sort((i,j)=>Number(!!bank[j]?.miss)-Number(!!bank[i]?.miss)||(bank[i]?.day??-1)-(bank[j]?.day??-1)||(bank[i]?.wins||0)-(bank[j]?.wins||0));
+ practice110={ids,at:0,back:ui841.open,mode:0,romaji:false,score:0};ui841.open='practice110';ui841.hide=false;render()
+}
+function end110(){ui841.open=practice110?.back||'bond';practice110=null;render()}
+const norm110=x=>String(x).normalize('NFKC').replace(/[。、？！!?\s.,]/g,'').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+function answer110(skip=false){
+ const p=practice110,d=schedule84();if(!p||p.mode!==1||ui841.open!=='practice110'||!d)return;
+ const i=p.ids[p.at],line=scenes110[i],answer=document.getElementById('reply110')?.value||'';
+ if(!skip&&!norm110(answer))return;
+ p.correct=!skip&&norm110(answer)===norm110(line[0]);p.mode=2;
+ const r=(d.phrases110??={})[i]??={wins:0,day:-1};r.miss=!p.correct;
+ if(p.correct){p.score++;if(r.day!==d.day)r.wins++}
+ r.day=d.day;saveDay84();render()
+}
+function step110(){const p=practice110;if(!p)return;if(p.mode===0)p.mode=1;else if(p.mode===2){p.at++;p.mode=0}else return;render()}
+function practicePanel110(){
+ const p=practice110,i=p.ids[p.at],line=scenes110[i],L=T880;
+ let h='<div class="practice110"><button class="paper-small841" onclick="end110()">‹ '+L('Back','もどる','Kembali')+'</button><h2>'+bandName1000()+' · '+L('In your own words','かいてみよう','Latihan menulis')+'　'+Math.min(p.at+1,5)+'/5</h2>';
+ if(!line)return h+'<h2>'+p.score+'/5</h2><p>'+L('Missed phrases come first next time.','つぎは まちがえた ことばから。','Ungkapan yang terlewat muncul lebih dulu nanti.')+'</p></div>';
+ h+='<p>'+L(...line.slice(2))+'</p>';
+ if(p.mode===1)return h+'<form onsubmit="event.preventDefault();answer110()"><label>'+L('Write the phrase you studied.','ならった ぶんを かいてね。','Tulis kalimat yang dipelajari.')+'<input lang="ja" id="reply110" maxlength="120" autocomplete="off" autocapitalize="off"></label><button class="paper-small841">'+L('Check','かくにん','Periksa')+'</button> <button class="paper-small841" type="button" onclick="answer110(true)">'+L('Show answer','こたえ','Lihat jawaban')+'</button></form></div>';
+ if(p.mode===2)h+='<b>'+(p.correct?'✓ '+L('You got it!','できた！','Benar!'):L('Model answer','れい','Contoh jawaban'))+'</b>';
+ return h+'<h3 lang="ja">'+esc(line[0])+'</h3><details><summary>Romaji</summary>'+esc(line[1])+'</details><button class="paper-small841" onclick="step110()">'+(p.mode===0?L('Try from memory','みないで かく','Coba dari ingatan'):L('Next','つぎ','Lanjut'))+'</button></div>'
+}
+const originalPanel110=menuContent841,oldClose110=close841;
+menuContent841=function(d,a,p){
+ if(ui841.open==='practice110'&&practice110)return {kind:'review1000',html:practicePanel110()};
+ const m=originalPanel110(d,a,p);
+ if(m&&['settings','bond'].includes(m.kind)&&!a&&!d.advancement820?.active&&!assemblyDue851(d))m.html='<div class="toolbar1000"><button class="paper-small841" onclick="start110()">✎ '+T880('Write Japanese','にほんごを かく','Menulis bahasa Jepang')+'</button><button class="paper-small841" onclick="openRelationships880()">♡ '+T880('After class','ほうかご','Sepulang sekolah')+'</button></div>'+m.html;
+ return m
+};
+close841=function(){if(ui841.open==='practice110')return end110();return oldClose110()};
+
+const recordings110={"Jorja": "academy11/jorja.json", "Amara": "academy11/amara.json", "Nito": "academy11/nito.json", "Elio": "academy11/elio.json", "Inès": "academy11/ines.json", "Miles": "academy11/miles.json", "Nils": "academy11/nils.json", "Bima": "academy11/bima.json", "Iara": "academy11/iara.json", "Maria": "academy11/maria.json", "Peter": "academy11/peter.json", "Jun": "academy11/jun.json", "Febri": "academy11/febri.json", "Tobi": "academy11/tobi.json", "Seo-yun": "academy11/seo-yun.json", "Caio": "academy11/caio.json", "Hazel": "academy11/hazel.json", "Luc": "academy11/luc.json", "Giulia": "academy11/giulia.json", "Linnea": "academy11/linnea.json"};
+const priorMatch110=voice910Match,originalSpeak110=voice910Play,variants110=new Map(),packs110=new Map();
+function register110(name,rows){
+ const v=VOICEPACK910[name]??={clips:[]};
+ for(const [text,early,late] of rows){
+ const slots=[early,late].map(file=>file?v.clips.push({text,file:'data:audio/mpeg;base64,'+file})-1:-1);
+ variants110.set(name+'|'+voice910Norm(text),slots)
+ }
+}
+function fetch110(n){
+ if(!Object.hasOwn(recordings110,n))return Promise.resolve();
+ if(!packs110.has(n))packs110.set(n,fetch(recordings110[n],{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{register110(n,rows);v101Decorate()}).catch(()=>packs110.delete(n)));
+ return packs110.get(n)
+}
+const loadOld110=v101Load;
+v101Load=function(n){return loadOld110(n).then(()=>fetch110(n))};
+function senior110(level,idx){return level>=5||Math.max(0,idx)%4<level-1}
+voice910Match=function(n,s){
+ const pair=variants110.get(n+'|'+voice910Norm(s));
+ if(!pair)return priorMatch110(n,s);
+ const current=view==='schoolDay'?schedule84():null;const level=current?Math.max(band1000(),1+schoolYear851(current)):1;
+ const k=trails11.findIndex(x=>voice910Norm(x[0])===voice910Norm(s));
+ const late=k<0?level>=4:senior110(level,k),i=pair[late?1:0]>=0?pair[late?1:0]:pair[late?0:1];
+ if(i<0)return priorMatch110(n,s);
+ return {name:n,index:i,clip:VOICEPACK910[n].clips[i]}
+};
+voice910Play=function(n,i,b,opts){
+ const ok=originalSpeak110(n,i,b,opts);
+ const el=document.querySelector('.walkCast110 .right844'),a=voice910.audio;
+ if(ok&&el&&a&&current11()?.n===n){
+ a.addEventListener('playing',()=>el.classList.add('talking110'),{once:true});
+ for(const e of ['pause','ended','error'])a.addEventListener(e,()=>el.classList.remove('talking110'),{once:true})
+ }
+ return ok
+};
+const expected110=v101Expected;
+v101Expected=function(n){const rows=expected110(n);for(const line of trails11)if(!rows.some(x=>v101norm(x)===v101norm(line[0])))rows.push(line[0]);return rows};
+const priorWalk110=walk11;
+walk11=function(){const n=relUI880.name;if(n)fetch110(n);priorWalk110()};
+const profileSound110=relProfile880;
+relProfile880=function(d){
+ const n=relUI880.name,h=profileSound110(d);
+ if(!n||!contact880(d,n)||!recordings110[n])return h;
+ const i=(d.day+cast.findIndex(c=>c.name===n))%6;
+ return h.replace('</header>','</header><button class="paper-small841" style="min-height:44px" onclick="sample110(this,'+i+')">♪ '+esc(trails11[i][0])+' · '+bandName1000()+'</button>')
+};
+async function sample110(b,i){
+ const n=relUI880.name;if(!n||!b.isConnected)return;
+ if(!voice910CanHear()){b.textContent=T880('Enable voices in Settings','せっていで ボイスを オンにしてね','Aktifkan suara di pengaturan');return}
+ await v101Load(n);
+ if(!b.isConnected||n!==relUI880.name)return;
+ if(!v101Play(n,trails11[i][0],b))b.textContent=gloss880(trails11[i])||trails11[i][0]
+}
+
+/* Academy 12 — campus visits are part of the current student's school day. */
+const txt12=(...a)=>T880(...a);
+const places12=[['School gate','こうもん','Gerbang'],['Classroom','きょうしつ','Kelas'],['Café','カフェ','Kafe'],['Shop','おみせ','Toko'],['Arcade','ゲームセンター','Arkade']];
+const season12=[['Spring picnic','おはなみ','Piknik musim semi','🌸'],['Summer fireworks','はなび','Kembang api','🎆'],['Autumn excursion','えんそく','Wisata musim gugur','🍁'],['New Year visit','はつもうで','Kunjungan tahun baru','🎍']];
+let visit12=null;
+function state12(d){return d.life12??={sessions:{},stamps:{},rivals:{},album:[],trip:{},best:{}}}
+function available12(d){return d&&view==='schoolDay'&&!d.active&&!d.advancement820?.active&&!assemblyDue851(d)&&d.slot<6}
+function seasonIndex12(d){return Math.floor(((date814(d).getUTCMonth()+9)%12)/3)}
+function schedule12(d){
+ const people=friendState851(d).contacts.filter(n=>n!==chosen);
+ const order=people.map((n,i)=>({n,i,spot:(i+d.day+2*d.slot)%5}));return order.sort((a,b)=>((a.i+d.day+d.slot)%people.length)-((b.i+d.day+d.slot)%people.length))
+}
+function invite12(d){const a=schedule12(d);return a.length?a[(d.day*7+d.slot)%a.length]:null}
+function act12(fn,title,style=''){return '<button type="button" class="paper-small841 '+style+'" onclick="'+fn+'">'+title+'</button>'}
+function open12(dest=-1){
+ const d=schedule84();if(!available12(d))return;
+ visit12={back:ui841.open,spot:0,x:44,y:83,last:0,phase:'walk',i:0,detail:false};ui841.open='campus12';ui841.hide=false;
+ if(dest>=0)arrive12(dest,invite12(d)?.n);else render()
+}
+function exit12(){if(!visit12)return;ui841.open=visit12.back;ui841.hide=false;visit12=null;render()}
+function arrive12(dest,requested,invited=false){
+ const g=visit12;if(!g||!Number.isInteger(dest)||dest<0||dest>4)return;
+ g.round=null;g.task14=null;g.spot=dest;g.phase='visit';g.detail=false;g.wrong=false;g.index=0;g.score=0;const peers=schedule12(schedule84()).filter(x=>x.spot===dest);g.peer=invited&&contact880(schedule84(),requested)?requested:peers.find(x=>x.n===requested)?.n||peers[0]?.n;render()
+}
+function gate12(){if(!visit12)return;if(['quiz','feedback','paper13'].includes(visit12.phase)||visit12.phase==='life14'&&visit12.task14)return pause143();visit12.phase='walk';visit12.last=0;visit12.seq=(visit12.seq||0)+1;render()}
+function move12(e,dest=-1){
+ const g=visit12,field=document.getElementById('path12');if(!field||g?.phase!=='walk')return;
+ const r=field.getBoundingClientRect(),now=performance.now(),run=g.last>0&&now-g.last<420;
+ g.last=now;
+ const x=dest<0?Math.min(94,Math.max(6,100*(e.clientX-r.left)/r.width)):10+20*dest;
+ const y=dest<0?Math.min(92,Math.max(58,100*(e.clientY-r.top)/r.height)):67;
+ const actor=document.getElementById('actor12'),pet=document.getElementById('pet12');if(!actor||!pet)return;
+ const origin=actor.getBoundingClientRect(),sx=100*(origin.left+origin.width/2-r.left)/r.width,sy=100*(origin.bottom-r.top)/r.height;
+ const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.max(240,Math.hypot(x-sx,y-sy)*(run?10:23));
+ const seq=g.seq=(g.seq||0)+1;
+ const draw=t=>{
+ if(visit12!==g||g.seq!==seq||!field.isConnected||g.phase!=='walk')return;
+ const u=duration?Math.min(1,(t-now)/duration):1;
+ const eased=u-.65*Math.sin(2*Math.PI*u)/(2*Math.PI),ax=sx+(x-sx)*eased,ay=sy+(y-sy)*eased;g.x=ax;g.y=ay;
+ for(const [el,offset] of [[actor,0],[pet,-6]]){
+ const lag=offset?Math.sin(u*Math.PI)*.08:0;el.style.left=Math.max(3,ax+offset-(x-sx)*lag)+'%';el.style.top=(ay-(y-sy)*lag)+'%';el.classList.toggle('stride12',u<1);el.style.setProperty('--pace',run?'.19s':'.34s');el.style.setProperty('--dir',x>=sx?1:-1)}
+ if(motionFrames844[chosen]){const frame=motionFrame844({moving:u<1,phase:eased*duration/(run?24:45),run});if(g.frame!==frame){actor.firstElementChild.src=sprite844(chosen,frame);g.frame=frame}}
+ if(u<1)requestAnimationFrame(draw);else{g.x=x;g.y=y;if(dest>=0)arrive12(dest,invite12(schedule84())?.n)}
+ };requestAnimationFrame(draw)
+}
+const nativeMenu12=menuContent841,nativeStage12=stage841,nativeClose12=close841;
+close841=function(){if(ui841.open==='campus12')return active143(visit12)?pause143():exit12();return nativeClose12()};
+menuContent841=function(d,a,p){
+ if(ui841.open==='campus12'&&visit12)return null;
+ const m=nativeMenu12(d,a,p);
+ if(m&&available12(d)&&['choose','phone','bond','settings','calendar'].includes(m.kind)){
+ const peer=invite12(d),lead=act12('open12()',txt12('Explore campus','がっこうを あるく','Jelajahi sekolah'));
+ const prompt=peer&&['choose','phone'].includes(m.kind)?act12('open12('+peer.spot+')','✉ '+esc(friendName84(peer.n))+' · '+txt12(...places12[peer.spot])):'';
+ if(prompt)m.html='<div class="toolbar1000">'+prompt+'</div>'+m.html}
+ return m
+};
+stage841=function(d,a){
+ if(ui841.open!=='campus12'||!visit12)return nativeStage12(d,a);
+ const g=visit12,walking=g.phase==='walk',bg=walking?sceneArt842.campus:[sceneArt842.campus,sceneArt842.classroom,restaurantArt890,shopArt811,arcadeArt810][g.spot];
+ const who=invite12(d),pet=getStory().chosen,roster=schedule12(d);
+ const header=header143(d,g);
+ let content='';
+ if(walking){
+ content='<div id="path12" onclick="move12(event)"><div class="stops12">'+places12.map((l,i)=>{const group=roster.filter(x=>x.spot===i),n=who?.spot===i?who.n:group[0]?.n;return act12('event.stopPropagation();move12(event,'+i+')',txt12(...l)+'<small>'+(n?esc(friendName84(n))+(group.length>1?' +'+(group.length-1):''):'◇')+'</small>',who?.spot===i?'invited12':'')}).join('')+'</div>'+crowd13(d)+'<div id="actor12" class="walker12" style="left:'+g.x+'%;top:'+g.y+'%"><img src="'+sprite844(chosen,0)+'" alt=""></div><div id="pet12" class="walker12" style="left:'+(g.x-6)+'%;top:'+g.y+'%">'+petImg(pet,'baby',petName(pet))+'</div></div><footer>'+txt12('Tap to walk · tap again to run · tap a destination to enter','タップで あるく・もういちどで はしる','Ketuk untuk berjalan · ketuk lagi untuk berlari')+'</footer>'
+ }else{
+ const n=g.peer,face=g.phase==='class15'?(g.wrong?'worried':g.answered||g.step===4?'happy':'listen'):g.phase==='studio13'?g.pose:g.phase==='done13'?(g.round.percent>=60?'happy':'worried'):g.phase==='paper13'&&['mid','final'].includes(g.round.kind)?'listen':g.phase==='result'?(g.score>(g.kind==='duel'?g.target:0)?'happy':'worried'):g.wrong?'worried':g.phase==='feedback'?'happy':'listen';
+ content=(n?'<span class="badge13">'+name13(n)+' · '+L13('Year','学年','Tahun')+' '+(1+schoolYear851(d))+'</span><img class="friend12 '+(g.answered?(g.wrong?'no15':'yes15'):'')+'" style="--age13:'+Math.min(5,schoolYear851(d))+'" src="'+vnPortrait845(n,face)+'" alt="'+esc(friendName84(n))+'">':'')+'<article class="sheet12 '+(!n&&!(g.phase==='life14'&&!g.page14)?'wide12':'')+'">'+panel12(d,g)+'</article>'
+ }
+ return '<section class="scene841 campus12" style="--scene-bg841:url('+bg+')"><header>'+header+'</header>'+content+'</section>'
+};
+function album12(){if(!visit12)return;visit12.peer=null;visit12.phase='album';render()}
+function peer12(){
+ const d=schedule84(),n=visit12?.peer;if(!n||!available12(d)||!contact880(d,n))return;
+ visit12=null;openRelationships880(n)
+}
+function tripKey12(d){return schoolYear851(d)+'/'+seasonIndex12(d)}
+function tasks12(d,g){
+ const base=(band1000()-1)*5,spot=g.spot;
+ const rec=mastery860(d).records;
+ const seen=objectives860.filter(o=>ids1000().includes(o.unit)&&rec[o.mid]?.seen&&o.cat!=='listening'&&o.options?.length>=2).sort((a,b)=>Number(!!rec[b.mid].lastWrong)-Number(!!rec[a.mid].lastWrong));
+ const make=i=>({prompt:txt12(...scenes110[i].slice(2)),options:[0,1,2].map(n=>scenes110[base+(i-base+n)%5][0]),correct:0,hint:scenes110[i][1]});
+ const rows=[make(base+[2,4,0,1,3][spot]),make(base+(spot+d.day)%5)];
+ for(const o of seen.slice(0,3))rows.push({prompt:esc(local84(o.p)),options:o.options.slice(),correct:o.correct,hint:teaching861[o.mid]?.example||o.p.ja,mid:o.mid});
+ for(let i=0;rows.length<5;i++)if(!rows.some(r=>r.options[0]===scenes110[base+i][0]))rows.push(make(base+i));
+ return rows.map(q=>({...q,order:shuffle820(q.options.map((_,i)=>i))}))
+}
+function begin12(kind){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='visit'||!['trip','duel','practice'].includes(kind)||kind==='duel'&&!g.peer)return;
+ g.round=null;g.task14=null;g.kind=kind;g.qs=tasks12(d,g).slice(0,kind==='practice'?2:kind==='trip'?3:5);g.index=0;g.score=0;g.phase='quiz';g.help=false;g.wrong=false;g.target=kind==="duel"?Math.min(4,2+(diary125(d,g.peer).reply===2?1:0)+diary125(d,g.peer).w):0;render()
+}
+function choose12(i,idx){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='quiz'||idx!==g.index)return;
+ const q=g.qs[idx];if(!q.order.includes(i))return;
+ g.wrong=q.correct!==i;if(!g.wrong&&!g.help)g.score++;g.phase='feedback';
+ if(q.mid&&!g.help)evidence860(d,q.mid,!g.wrong,'conversation');
+ render()
+}
+function hint12(){if(visit12?.phase==='quiz'){visit12.help=true;render()}}
+function next12(){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='feedback')return;
+ if(++g.index<g.qs.length){g.phase='quiz';g.help=false;g.wrong=false;render();return}
+ g.phase='result';const s=state12(d),key=d.day+'/'+g.kind,trip=tripKey12(d),n=g.peer;
+ g.reward='';const passed=g.kind==='duel'?g.score>g.target:g.score===g.qs.length;
+ if(g.kind==='duel')duel125(d,g);if(passed&&!s.sessions[key]&&(g.kind!=='trip'||!s.stamps[trip])){
+  s.sessions[key]=true;d.bond=(d.bond||0)+1;g.reward='♡ +1';
+  if(n){d.links[n]=(d.links[n]||0)+1;rel880(d,n).count++}
+  if(g.kind==='duel'){s.rivals[n]=(s.rivals[n]||0)+1;d.tickets=(d.tickets||0)+1;g.reward+=' · 🎟 +1'}
+  if(g.kind==='trip'){s.stamps[trip]={day:d.day,n,season:seasonIndex12(d)};d.tickets=(d.tickets||0)+2;g.reward+=' · 🎟 +2 '+season12[seasonIndex12(d)][3]}
+  s.album.unshift({day:d.day,n,kind:g.kind,spot:g.spot,level:band1000(),year:schoolYear851(d)});s.album.length=Math.min(48,s.album.length);saveDay84()
+ }
+ render()
+}
+function panel12(d,g){
+ const L=txt12,s=state12(d),n=g.peer,peer=n?esc(friendName84(n)):'',season=season12[seasonIndex12(d)],back=act12('gate12()','‹ '+L('Campus','がっこう','Sekolah'));
+ if(g.phase==='album'){
+  const grad=d.graduated1000;
+  return back+'<h2>'+L('School year','がくねん','Tahun sekolah')+' '+(schoolYear851(d)+1)+' · '+bandName1000()+'</h2>'+
+  (grad?'<h3>✿ '+L('Graduated','そつぎょう','Lulus')+' · '+grad.score+'%</h3>':'<p>'+L('Pass the N1 final to graduate.','N1に ごうかくして そつぎょう。','Lulus ujian N1 untuk wisuda.')+'</p>')+
+  '<p>'+Object.values(s.stamps).map(v=>season12[v.season][3]).join(' ')+'</p>'+
+  s.album.map(e=>'<p>'+e.day+' · N'+(6-e.level)+' · '+L(...places12[e.spot])+' '+(e.n?esc(friendName84(e.n)):'')+'</p>').join('')+
+  '<h3>'+L('Where to meet','まちあわせ','Tempat bertemu')+'</h3>'+schedule12(d).map(x=>act12('arrive12('+x.spot+')',esc(friendName84(x.n))+' · '+L(...places12[x.spot])).replace('arrive12('+x.spot+')','meet12('+cast.findIndex(c=>c.name===x.n)+')')).join('')
+ }
+ let h=(g.phase==='quiz'||g.phase==='feedback'?'':back)+'<h2>'+L(...places12[g.spot])+'　'+peer+'</h2>';
+ if(g.phase==='visit'){h+=n?'<p>'+L(...stories110[n])+'</p>':'';h+=details125(d,g);
+  if(n)h+=act12('peer12()',L('Spend time together','いっしょに あそぶ','Bersama teman'))+act12("begin12('duel')",L('Study challenge','べんきょう しょうぶ','Tantangan belajar')+' · '+(s.rivals[n]||0)+' ★');
+  return h+act12("begin12('practice')",L('Try a conversation','かいわ','Percakapan'))+act12("begin12('trip')",season[3]+' '+L(...season.slice(0,3))+(s.stamps[tripKey12(d)]?' ✓':' · 🎟 2'))
+ }
+ if(g.phase==='result')return h+'<p>'+g.score+'/'+g.qs.length+(g.kind==='duel'?' · '+peer+' '+g.target+'/5':'')+' '+g.reward+'</p>'+act12('arrive12(visit12.spot,visit12.peer,true)',L('Continue','つづける','Lanjut'));
+ const q=g.qs[g.index];
+ h+='<small>'+(g.kind==='trip'?season[3]+' '+L(...season.slice(0,3)):g.kind==='duel'?peer+' '+g.target+'/5':'')+'　'+(g.index+1)+'/'+g.qs.length+'</small><p>'+q.prompt+'</p>';
+ if(g.phase==='feedback')return h+'<h3>'+(g.wrong?'↺ ':'✓ ')+esc(q.options[q.correct])+'</h3>'+act12('next12()',L('Next','つぎ','Lanjut'));
+ return h+q.order.map(i=>act12('choose12('+i+','+g.index+')',esc(q.options[i]))).join('')+(g.help?'<p>'+esc(q.hint)+'</p>':act12('hint12()',L('Mojimo hint · practice only','ヒント・れんしゅう','Petunjuk · latihan saja')))
+}
+function meet12(i){const n=cast[i]?.name,d=schedule84(),x=schedule12(d).find(p=>p.n===n);if(!x||!visit12)return;arrive12(x.spot,n)}
+
+const situ12=[
+ [['Ask where the station is.','えきの ばしょを きく。','Tanyakan letak stasiun.'],'えきはどこですか。','えきはいつですか。','えきはだれですか。','Eki wa doko desu ka.'],
+ [['Ask to borrow a pencil.','えんぴつを かりたい。','Pinjam pensil.'],'えんぴつをかしてください。','えんぴつをかします。','えんぴつをうります。','Enpitsu o kashite kudasai.'],
+ [['Order two cups of tea.','おちゃを ふたつ たのむ。','Pesan dua cangkir teh.'],'おちゃをふたつください。','おちゃをひとつください。','おみずをふたつください。','Ocha o futatsu kudasai.'],
+ [['Ask to try it on.','きてみたいと いう。','Minta izin mencoba pakaian.'],'きてみてもいいですか。','きてください。','きなくてもいいです。','Kite mite mo ii desu ka.'],
+ [['Ask to play one more time.','もういっかい あそびたい。','Ajak bermain sekali lagi.'],'もういちどあそびませんか。','もうかえりませんか。','きのうあそびました。','Mou ichido asobimasen ka.'],
+ [['Invite a friend to sit under the cherry tree.','さくらの したに さそう。','Ajak duduk di bawah pohon sakura.'],'さくらのしたにすわりませんか。','さくらをみませんでした。','さくらのしたでねました。','Sakura no shita ni suwarimasen ka.'],
+ [['Ask when the fireworks start.','はなびが はじまる じかんを きく。','Tanyakan jam mulai kembang api.'],'はなびはなんじからですか。','はなびはいくらですか。','はなびはどこですか。','Hanabi wa nanji kara desu ka.'],
+ [['Tell the group the bus leaves at nine.','バスは くじに しゅっぱつ。','Beri tahu bus berangkat pukul sembilan.'],'バスはくじにでます。','バスはしちじにでます。','バスはくじにつきます。','Basu wa kuji ni demasu.'],
+ [['Greet a friend on New Year’s Day.','おしょうがつの あいさつ。','Sapa teman pada Tahun Baru.'],'あけましておめでとう。','おやすみなさい。','ごちそうさまでした。','Akemashite omedetou.']
+];
+function sceneTask12(i){const row=situ12[i];return {prompt:txt12(...row[0]),options:row.slice(1,4),correct:0,hint:row[4],order:shuffle820([0,1,2])}}
+const tasksBefore12=tasks12;
+tasks12=function(d,g){
+ const qs=tasksBefore12(d,g);
+ if(g.kind==='trip')return [sceneTask12(5+seasonIndex12(d)),sceneTask12(g.spot),qs[2]];
+ if(g.kind==='practice')return [sceneTask12(g.spot),qs[2]];
+ return [sceneTask12(g.spot),...qs.slice(1)]
+};
+const beforeGrade12=panel12;
+panel12=function(d,g){
+ let h=g.phase==="ceremony"?"":beforeGrade12(d,g);
+ if(g.phase==='album'){
+ const level=band1000(),age=Math.max(level-1,schoolYear851(d)),L=txt12;
+ const history=(d.advancement820?.attempts||[]).filter(x=>x.passed);
+ h+='<h3>'+L('Growing together','いっしょに せいちょう','Tumbuh bersama')+' · +'+age+' '+L('years','ねん','tahun')+'</h3>'+history.map(x=>'<p>✿ N'+(6-(x.band||1))+' · '+x.score+'%</p>').join('');
+ if(d.graduated1000)h+=act12('ceremony12()',L('Graduation ceremony','そつぎょうしき','Wisuda'));
+ }
+ if(g.phase==='ceremony')return act12('album12()','‹ '+txt12('Yearbook','アルバム','Album'))+'<h2>✿ '+txt12('Graduation','そつぎょう','Wisuda')+'</h2><h3>卒業おめでとうございます。</h3><p>'+txt12('You arrived with an egg. Today, you and your Mojimo leave as graduates.','たまごといっしょに 来た日から、きょうまで。ふたりで そつぎょうです。','Dulu kamu datang membawa telur. Hari ini kalian lulus bersama.')+'</p><p>'+esc(friendName84(chosen))+' · '+esc(petName(getStory().chosen))+' · N1 · '+d.graduated1000.score+'%</p>';
+ return h
+};
+function ceremony12(){const d=schedule84();if(!visit12||!d.graduated1000)return;visit12.phase='ceremony';visit12.peer=null;render()}
+
+for(const id of allPets810){
+ if(!growthPets812.includes(id))growthPets812.push(id);
+ growthArtAssets812[id]=Array.from({length:4},(_,i)=>'academy12/'+id+'-'+i+'.webp')
+}
+growthSteps812.forEach((g,i)=>g.form=i);
+const beforeGrowth12=growthArt812;
+growthArt812=function(id,i){return id==='Kitsune'&&!i?collectionPetArt810(id,'baby'):beforeGrowth12(id,i)};
+const beforeAlbum12=collectionPetArt810;
+collectionPetArt810=function(id,form){
+ const d=view==='schoolDay'?schedule84():null,stage=d&&form==='baby'&&collection810(d).pets[id]?realGrowth812(d):0;
+ return stage>0&&growthArtAssets812[id]?'<img src="'+growthArtAssets812[id][stage-1]+'" alt="'+esc(petName(id))+'">':beforeAlbum12(id,form)
+};
+const beforeSound12=fetch110;
+fetch110=function(n){return beforeSound12(n).then(()=>{if(!['Febri','Miles','Nils'].includes(n))return;if(!extra12[n])extra12[n]=fetch('academy12/'+n+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{const v=VOICEPACK910[n]??={clips:[]};for(const x of rows)if(!voice910Match(n,x.text))v.clips.push(x);v101Decorate()}).catch(()=>delete extra12[n]);return extra12[n]})};
+const extra12={};
+const prevRender12=render;
+let expression12=0;
+render=function(){
+ const out=prevRender12();clearTimeout(expression12);
+ const g=current11(),img=g&&app.querySelector('.walkCast110 .right844');
+ if(img&&vnArt845[g.n]?.talk&&vnArt845[g.n]?.listen&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const tick=()=>{
+ if(!img.isConnected)return;
+ if(voice910.active?.name===g.n&&voice910.audio&&!voice910.audio.paused){
+ const emotion=mouth125(voice910.audio);if(img.dataset.emotion!==emotion){img.dataset.emotion=emotion;img.src=vnPortrait845(g.n,emotion)}
+ }else if(img.dataset.emotion){delete img.dataset.emotion;img.src=vnPortrait845(g.n,g.step===2?'happy':'listen')}
+ expression12=setTimeout(tick,70)
+ };tick()}
+ return out
+};
+
+
+/* Developer tools: in-memory student sandbox. No time travel in the regular slot. */
+const lab12={player:null,copy:null,checkpoint:null,undo:null,tab:0};
+const liveKey12=storyKey,liveGet12=getStory,liveStore12=storeStory,liveReset12=resetStory;
+function testing12(){return !!lab12.copy&&lab12.player===chosen}
+storyKey=function(){return testing12()?'mojimo12.sandbox.'+chosen:liveKey12()};
+getStory=function(){return testing12()?lab12.copy:liveGet12()};
+storeStory=function(s){if(testing12()){lab12.copy=s;return}return liveStore12(s)};
+resetStory=function(){if(testing12()){tools12();return}return liveReset12()};
+const clone12=s=>JSON.parse(JSON.stringify(s));
+const normalMenuDev12=menuContent841;
+menuContent841=function(d,a,p){
+ const m=normalMenuDev12(d,a,p);
+ if(m?.kind==='settings')m.html='<div class="toolbar1000"><button class="paper-small841" onclick="tools12()">⚙ '+T880('Developer tools','開発ツール','Alat pengembang')+'</button></div>'+m.html;
+ return m
+};
+const importDev12=restoreSave1000;
+restoreSave1000=function(input){if(testing12()){tools12();return}return importDev12(input)};
+function jumpDev12(d,day,slot){
+ if(!Number.isInteger(day)||day<1||day>36525||!Number.isInteger(slot)||slot<0||slot>6)throw Error('Choose a valid date and time.');
+ if(day!==d.day||slot!==d.slot)delete d.pause143;if(day!==d.day){if(d.log.length)d.past=[...d.past,{day:d.day,log:d.log}].slice(-14);d.log=[];d.texts=0}
+ d.day=day;d.slot=slot;d.outfit=null;d.active=null;
+ if(d.advancement820)d.advancement820.active=null
+}
+function dayFor12(d,weekday){return d.day+(weekday-weekday84(d)+7)%7}
+function levelDev12(s,b){
+ if(![1,2,3,4,5].includes(b))throw Error('Invalid level');
+ const d=s.schedule;s.placement={...s.placement,stage:b};d.promotion820=b;delete d.graduated1000;
+ d.earnedAdvancements812={};for(let i=1;i<b;i++)d.earnedAdvancements812['N'+(5-i)]={exam:100,mastery:100,curriculumComplete:true,day:d.day};
+ d.bond=Math.max(d.bond,growthSteps812[b-1].bond);academicProgress820(d).evolved=b-1;
+}
+function examDev12(d){
+ let day=dayFor12(d,4);const g=academicProgress820(d);while(g.attempts.some(t=>t.day===day))day+=7;
+ jumpDev12(d,day,5);delete d.graduated1000;
+ const m=mastery860(d);m.completed=[...new Set([...m.completed,...ids1000()])];
+ for(const [cat] of n5Cats820)for(const key of keysN5820(cat)){
+ const r=record860(d,key);Object.assign(r,{seen:true,days:[day-3,day-2,day-1,day],sources:['class','review'],lastWrong:false,lastDay:day})
+ }
+ const keys=keysN5820('vocab');if(!keys.length)throw Error('No vocabulary in this band.');
+ const a=acad813(d);for(let i=0;i<20;i++)a.attempts.push({day,key:keys[i%keys.length],correct:true,source:'conversation'});
+ if(!gateN5820(d).ready)throw Error('Exam prerequisites could not be prepared.')
+}
+function sandboxDev12(){
+ const s=getStory();if(!s?.schedule||testing12())return;
+ lab12.player=chosen;lab12.copy=clone12(s);lab12.checkpoint=clone12(s);lab12.undo=null;
+ document.getElementById('devBadge12').hidden=false;render()
+}
+function applyDev12(cmd,arg){
+ if(!testing12())return;
+ if(['skip','time','target','exam','level','grad'].includes(cmd)&&(schedule84().active||schedule84().advancement820?.active)){
+ if(!confirm('End the activity in the test copy?'))return
+ }
+ if(cmd==='exit'){location.reload();return}
+ const s=lab12.copy,d=s.schedule,prior=clone12(s);
+ try{
+ if(cmd==='save'){lab12.checkpoint=prior;tools12('Checkpoint saved in this tab.');return}
+ if(cmd==='undo'||cmd==='restore'||cmd==='fresh'){
+ const snap=cmd==='undo'?lab12.undo:cmd==='fresh'?liveGetForDev12():lab12.checkpoint;
+ if(!snap)throw Error('No checkpoint available.');lab12.copy=clone12(snap)
+ }else{
+ if(cmd==='skip')jumpDev12(d,d.day+arg,d.slot);
+ if(cmd==='time')jumpDev12(d,1+Math.round((Date.parse(document.getElementById('devDate12').value+'T00:00:00Z')-Date.UTC(2025,3,7))/86400000),Number(document.getElementById('devSlot12').value));
+ if(cmd==='target')jumpDev12(d,dayFor12(d,arg[0]),arg[1]);
+ if(cmd==='level'||cmd==='grad'){d.active=null;academicProgress820(d).active=null}if(cmd==='level')levelDev12(s,arg);
+ if(cmd==='exam')examDev12(d);
+ if(cmd==='grad'){levelDev12(s,5);d.graduated1000={day:d.day,score:100,mastery:100}}
+ if(cmd==='fund'){d.tickets+=50;d.bond+=25}
+ if(cmd==='friends'){const f=friendState851(d);f.contacts=friendNames851();f.quota=f.contacts.length;f.firstComplete=true;f.draft=[]}
+ if(cmd==='friend'){const n=cast[Number(document.getElementById('devFriend12').value)]?.name;if(!n||n===chosen)throw Error('Choose a classmate.');const f=friendState851(d);if(!f.contacts.includes(n))f.contacts.push(n);f.quota=Math.max(f.quota,f.contacts.length);const r=rel880(d,n);r.count=Number(document.getElementById('devPoints12').value);d.links[n]=r.count;r.walks11=[];r.read=[];r.route=null}
+ if(cmd==='clear'){d.life12=undefined;d.phrases110=undefined}
+ if(cmd==='pet'){const id=normalMojimo[Number(document.getElementById('devPet12').value)];if(!id)throw Error('Choose a pet.');s.chosen=id;if(!s.offers.includes(id))s.offers=[id,s.offers[0]]}
+ if(cmd==='stop'){d.active=null;academicProgress820(d).active=null}
+ }
+ lab12.undo=prior;devResume12(cmd)
+ }catch(e){lab12.copy=prior;tools12(e.message)}
+}
+function liveGetForDev12(){const copy=lab12.copy;try{lab12.copy=null;return liveGet12()}finally{lab12.copy=copy}}
+function devResume12(cmd){
+ document.getElementById('devTools12')?.close();voice910Stop();visit12=null;practice110=null;game1000.drill=null;closeThen841();ui841.walk=null;ui841.transition=false;view='schoolDay';
+ if(cmd==='exam'){openAdvancement820();return}
+ if(cmd==='growth'){openGrowth812(true);return}
+ if(cmd==='voices'){v101Open();return}
+ if(cmd==='campus'&&available12(schedule84())){open12();return}
+ render()
+}
+function tools12(msg=''){
+ const s=getStory(),d=s?.schedule;if(!d)return;
+ const on=testing12(),el=document.getElementById('devTools12'),date=date814(d).toISOString().slice(0,10);
+ const b=(label,key,value)=>'<button type="button" onclick="applyDev12(\''+key+'\','+(value===undefined?'null':JSON.stringify(value))+')">'+label+'</button>';
+ const opts=(list,sel)=>list.map(([v,label])=>'<option value="'+v+'" '+(v===sel?'selected':'')+'>'+esc(label)+'</option>').join('');
+ const head='<header><b>Developer tools · '+(on?'TEST':'LIVE')+'</b><button onclick="this.closest(\'dialog\').close()">×</button></header><p>'+esc(chosen)+' · '+date+' · '+((weekend84(d)?weekendTimes84:times84)[d.slot]||'21:30')+' · Day '+d.day+' · '+bandName1000()+' · ♡ '+d.bond+' · 🎟 '+d.tickets+'</p>';
+ let h=head+(msg?'<p role="status">'+esc(msg)+'</p>':'');
+ if(!on)h+='<p>Test a copy of this student. Progress in the copy disappears on reload. Your normal story stays saved. Audio and language preferences are shared.</p><button onclick="sandboxDev12();tools12()">Start test session</button>';
+ else{
+ h+='<p>Changes affect this copy only. Tap TEST to return here. Reload to exit.</p><nav>'+['Time','Progress','Friends & pets','Saves'].map((t,i)=>'<button class="'+(lab12.tab===i?'sel':'')+'" onclick="lab12.tab='+i+';tools12()">'+t+'</button>').join('')+'</nav>';
+ if(lab12.tab===0)h+='<p>Skips keep your time slot, end current activities and award no missed rewards.</p>'+[1,7,14,28,91,365].map((v,i)=>b(['+1 day','+1 week','+2 weeks','+4 weeks','+13 weeks','+365 days'][i],'skip',v)).join('')+'<p><input aria-label="Date" id="devDate12" type="date" min="2025-04-07" value="'+date+'" onchange="slotsDev12()"><select aria-label="Time" id="devSlot12"></select>'+b('Go','time')+'</p>'+b('Monday lesson','target',[0,2])+b('Friday evening','target',[4,5])+b('Saturday arcade','target',[5,3])+b('Sunday','target',[6,1]);
+ if(lab12.tab===1)h+='<p>Set placement and earned evolution prerequisites</p>'+[1,2,3,4,5].map(i=>b('N'+(6-i),'level',i)).join('')+'<p>Prepare a Friday exam with full mastery, or simulate graduation.</p>'+b('Exam ready','exam')+b('Graduate','grad')+b('+50 tickets · +25 bond','fund')+b('Voice coverage','voices')+b('End active task','stop')+b('Reset campus rewards & writing','clear');
+ if(lab12.tab===2)h+=b('Meet all students','friends')+b('Explore campus','campus')+'<p>Set friendship and reset this classmate’s story</p><select id="devFriend12">'+opts(cast.map((c,i)=>[i,c.name]).filter(x=>x[1]!==chosen))+'</select><select id="devPoints12">'+opts([0,10,25,50,75,100].map(x=>[x,x+' ♥']))+'</select>'+b('Apply','friend')+'<p>Companion</p><select id="devPet12">'+opts(normalMojimo.map((n,i)=>[i,n]),normalMojimo.indexOf(s.chosen))+'</select>'+b('Switch pet','pet')+b('Preview all seven','growth');
+ if(lab12.tab===3)h+='<p>One temporary checkpoint. Saving another replaces it.</p>'+b('Save checkpoint','save')+b('Restore checkpoint','restore')+b('Copy live story again','fresh')+b('Exit test session','exit');
+ h+='<footer>'+(lab12.undo?b('Undo last change','undo'):'')+'<button onclick="devResume12()">Resume test</button></footer>'
+ }
+ el.innerHTML=h;if(!el.open)el.showModal();if(on&&lab12.tab===0)slotsDev12(d.slot)
+}
+function slotsDev12(slot=0){
+ const date=new Date(document.getElementById('devDate12').value+'T00:00:00Z'),list=[0,6].includes(date.getUTCDay())?weekendTimes84:times84;
+ document.getElementById('devSlot12').innerHTML=[...list,'21:30 · End'].map((t,i)=>'<option value="'+i+'" '+(i===slot?'selected':'')+'>'+t+'</option>').join('')
+}
+document.body.insertAdjacentHTML('beforeend','<dialog id="devTools12"></dialog><button id="devBadge12" hidden onclick="tools12()">TEST ⚙</button>');
+
+const ideas125={
+Haru:'もういちど かこう！|Let’s draw it again!|Ayo gambar lagi!|✎',
+Miles:'いっしょに しましょう。|Let’s do it together.|Ayo lakukan bersama.|♫',
+Bima:'カメラを もって くれる？|Could you hold the camera?|Bisa pegang kameranya?|📷',
+Caio:'とりの こえも いれよう！|Let’s keep the birdsong too!|Suara burungnya juga, ya!|♫',
+Tobi:'つぎは どうする？|What’s your next move?|Langkahmu berikutnya apa?|♛',
+Yui:'はなびらを つくろう！|Let’s make one more petal!|Ayo buat satu kelopak lagi!|✿',
+Hazel:'この はっぱ、しってる？|Do you recognize this leaf?|Kenal daun ini?|🍃',
+Febri:'もうすこし あかく しようか？|A little more red?|Tambah sedikit merah?|🎨',
+Iara:'どっちの おわりが すき？|Which ending do you like?|Suka akhir yang mana?|✎',
+Amara:'ほんとうの きもちを きかせて。|Tell me what you really think.|Katakan pendapatmu dengan jujur.|✎',
+Jun:'しずかに。きこえる？|Quiet. Can you hear it?|Pelan-pelan. Dengar?|🐦',
+Elio:'もう一度、お願いします。|One more time, please.|Sekali lagi, ya.|🎭',
+Nils:'みぎに いしを おいてみよう。|Let’s put a stone on the right.|Coba taruh batu di kanan.|⛵',
+Nito:'ふたりなら できるよ！|We can beat it together!|Berdua pasti bisa!|🎮',
+Luc:'ねこも ふねに のせよう！|Let’s take the cat aboard too!|Ajak kucingnya naik juga!|🐈',
+'Seo-yun':'いっしょに むすぼう。|Let’s tie it together.|Ayo ikat bersama.|🎀',
+Giulia:'ちょっと あじを みて！|Have a taste!|Coba cicipi!|🍳',
+Linnea:'この はっぱ、ふるさとの においがする。|This leaf smells like home.|Daun ini mengingatkanku pada kampung halaman.|🍂',
+Maria:'はやく めくってみて！|Flip the pages quickly!|Balik halamannya dengan cepat!|🦋',
+Inès:'あの ほし、みえる？|Can you see that star?|Kelihatan bintang itu?|☆',
+Peter:'たいこを たたいてみる？|Want to try the taiko?|Mau coba main taiko?|🥁',
+Jorja:'エンジンの おと、もういちど きく？|Want to hear that engine again?|Mau dengar mesinnya lagi?|🏎'
+};
+function diary125(d,n){
+ const book=state12(d).friends125??={};
+ return book[n]??={days:0,w:0,l:0,t:0}
+}
+function chat125(choice){
+ const d=schedule84(),g=visit12,n=g?.peer;
+ if(!available12(d)||g?.phase!=='visit'||!ideas125[n]||![1,2].includes(choice))return;
+ const f=diary125(d,n);if(f.day===d.day)return;
+ f.day=d.day;f.days++;f.reply=choice;
+ if(choice===1){d.links??={};d.links[n]=(d.links[n]||0)+1;rel880(d,n).count++}
+ saveDay84();render()
+}
+function details125(d,g){
+ const L=txt12,n=g.peer;
+ let out='<div class="peers125">'+schedule12(d).filter(x=>x.spot===g.spot).map(x=>act12('meet12('+cast.findIndex(c=>c.name===x.n)+')',esc(friendName84(x.n)),x.n===n?'selected125':'')).join('')+'</div>';
+ if(!ideas125[n])return out;
+ const f=diary125(d,n),[ja,en,id,icon]=ideas125[n].split('|');
+ out+='<div class="note125"><small>'+icon+' '+L('Days together','いっしょに','Hari bersama')+' '+f.days+'　'+L('Wins / draws / losses','かち・わけ・まけ','Menang / seri / kalah')+' '+f.w+' / '+f.t+' / '+f.l+'</small>';
+ if(f.day===d.day)return out+'<p>'+(f.reply===1?L('「ありがとう！ また あした。」 Friendship +1','ありがとう！ また あした。♡ +1','「ありがとう！ また あした。」 Pertemanan +1'):L('「まけないよ！」 Challenge accepted.','まけないよ！ しょうぶだ！','「まけないよ！」 Tantangan diterima.'))+'</p></div>';
+ if(f.days)out+='<p>'+(f.reply===2?L('Ready for a rematch?','また しょうぶする？','Siap tanding lagi?'):L('Thanks for helping last time!','このまえは ありがとう！','Terima kasih sudah membantu!'))+'</p>';
+ return out+'<p>'+ja+'<br><small>'+L(en,'',id)+'</small></p>'+act12('chat125(1)',L('Help out · ♡','てつだう · ♡','Bantu · ♡'))+act12('chat125(2)',L('Suggest a challenge','しょうぶしよう','Ajak bertanding'))+'</div>'
+}
+function duel125(d,g){
+ const f=diary125(d,g.peer);
+ f[g.score>g.target?'w':g.score===g.target?'t':'l']++;saveDay84()
+}
+const cache125=new Map(),base125=fetch110;
+fetch110=function(n){
+ return base125(n).then(()=>{
+ if(!Object.hasOwn(ideas125,n))return;
+ if(!cache125.has(n))cache125.set(n,fetch('packs125/'+encodeURIComponent(n)+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{
+ const pack=VOICEPACK910[n]??={clips:[]};
+ for(const x of rows)if(!voice910Match(n,x.text))pack.clips.push(x);
+ v101Decorate()
+ }).catch(()=>cache125.delete(n)));
+ return cache125.get(n)
+ })
+};
+let warn125=false;
+function warning125(){
+ if(warn125)return;warn125=true;
+ alert(txt12('Storage unavailable or full. Export your progress in Settings before leaving.','ほぞんできません。せっていから セーブを かきだしてください。','Penyimpanan gagal. Ekspor progres lewat Pengaturan.'))
+}
+function backup125(){
+ try{const s=JSON.parse(localStorage.getItem(liveKey12()+'.previous125'));
+ return validSave1000({format:'mojimo-academy-save-1',edition:'i',player:chosen,story:s})?s:null}catch{return null}
+}
+storeStory=function(s){
+ if(testing12()){lab12.copy=s;return}
+ const k=liveKey12();storyCache[k]=s;
+ if(s?.schedule?.pause143&&typeof key143==='function'&&s.schedule.pause143.key!==key143(s.schedule))delete s.schedule.pause143;
+ try{
+ const raw=JSON.stringify(s),old=localStorage.getItem(k);
+ if(old===raw){warn125=false;return}
+ if(old&&old!=='null'){
+ try{if(JSON.parse(old)?.schedule)localStorage.setItem(k+'.previous125',old)}catch{localStorage.removeItem(k+'.previous125')}
+ }
+ try{localStorage.setItem(k,raw)}catch{localStorage.removeItem(k+'.previous125');localStorage.setItem(k,raw)}
+ warn125=false
+ }catch{warning125()}
+};
+function recover125(){
+ if(testing12())return;
+ const s=backup125();if(!s||!confirm(txt12('Restore the previous save?','まえの セーブに もどりますか。','Pulihkan simpanan sebelumnya?')))return;
+ storeStory(s);if(!warn125)location.reload()
+}
+const settings125=menuContent841;
+menuContent841=function(...args){
+ const m=settings125(...args);
+ if(m?.kind==='settings'&&!testing12()){
+ const s=backup125();if(s)m.html+=act12('recover125()',txt12('Restore previous save · Day','まえの セーブに もどる・日','Pulihkan simpanan · Hari')+' '+s.schedule.day)
+ }return m
+};
+const eyes125=["Jorja","Jun","Peter","Haru","Miles","Bima","Caio","Tobi","Yui","Hazel","Febri","Iara","Amara","Elio","Nils","Nito","Luc","Seo-yun","Giulia","Linnea","Maria","Inès"];
+const coords125=[[99,62,115,58],[90,64,108,58],[92,63,112,60],[88,78,110,70],[87,69,107,64],[88,64,107,58],[82,63,102,57],[82,68,106,61],[94,54,114,49],[99,62,118,55],[89,61,109,54],[99,63,117,57],[88,50,107,46],[96,62,115,58],[93,67,113,60],[94,61,115,58],[81,69,104,61],[101,60,118,55],[92,63,111,55],[93,56,112,49],[92,54,110,48],[89,72,108,66]];
+function blink125(img,n){
+ const pts=coords125[eyes125.indexOf(n)];if(!pts)return;
+ function blink(){
+ if(!img.isConnected)return;
+ if(!document.hidden&&img.complete&&img.naturalWidth&&img.getAttribute('src')===vnPortrait845(n,'listen')){
+ const r=img.getBoundingClientRect(),f=Math.min(r.width/img.naturalWidth,r.height/img.naturalHeight),w=img.naturalWidth*f,h=img.naturalHeight*f;
+ const c=document.createElement('canvas');c.width=480;c.height=600;
+ c.style.cssText='position:fixed;pointer-events:none;z-index:5;left:'+(r.left+(r.width-w)/2)+'px;top:'+(r.bottom-h)+'px;width:'+w+'px;height:'+h+'px';
+ const p=c.getContext('2d');p.scale(3,3);
+ for(let j=0;j<4;j+=2){
+ const x=pts[j],y=pts[j+1],a=j?3.6:6;
+ p.fillStyle=['Miles','Amara','Iara','Tobi'].includes(n)?'#ac6846':'#eeaf87';p.beginPath();p.ellipse(x,y,a,5,-.26,0,7);p.fill();
+ p.strokeStyle='#56312c';p.lineWidth=1.25;p.beginPath();p.moveTo(x-a,y+1);p.quadraticCurveTo(x,y+3,x+a,y-1);p.stroke()
+ }document.body.append(c);c.style.transformOrigin='50% '+(pts[1]/2)+'%';c.animate?.([{opacity:0},{opacity:1,offset:.28},{opacity:1,offset:.65},{opacity:0}],145);setTimeout(()=>c.remove(),145)
+ }setTimeout(blink,3000+Math.random()*3000)
+ }setTimeout(blink,1700+Math.random()*1700)
+}
+const envelopes125=new WeakMap();
+function mouth125(a){
+ if(!envelopes125.has(a)){
+ envelopes125.set(a,null);
+ try{
+ const ctx=new OfflineAudioContext(1,1,16000);
+ if(a.src.startsWith('data:audio/'))fetch(a.src).then(r=>r.arrayBuffer()).then(b=>ctx.decodeAudioData(b)).then(buf=>{
+ const pcm=buf.getChannelData(0),v=[];
+ for(let i=0;i<pcm.length;i+=1120){let sum=0;for(let j=i;j<i+1120&&j<pcm.length;j++)sum+=pcm[j]*pcm[j];v.push(sum)}
+ const cutoff=Math.max(...v)*.047;
+ envelopes125.set(a,v.map(x=>x>cutoff))
+ }).catch(()=>{})
+ }catch{}
+ }
+ const v=envelopes125.get(a);
+ return (v?v[Math.floor(a.currentTime/.07)]:Math.floor(a.currentTime*7)%2)?'talk':'listen'
+}
+const draw125=render;
+render=function(){
+ const out=draw125();
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const im=app.querySelector('.friend12'),right=app.querySelector('.walkCast110 .right844');
+ if(im&&visit12?.peer)blink125(im,visit12.peer);
+ if(right&&current11())blink125(right,current11().n)
+ }return out
+};
+const L13=txt12,B13=act12;
+const labels13=[['Study group','べんきょうかい','Kelompok belajar'],['Report card','せいせき','Rapor'],['School festival','ぶんかさい','Festival sekolah'],['Friends','ともだち','Teman']];
+const events13=[
+ ['Cherry blossom welcome café','さくらカフェ','Kafe sakura'],
+ ['Lantern night & taiko','なつまつり','Malam lentera dan taiko'],
+ ['Autumn art fair','あきの てんらんかい','Pameran seni'],
+ ['New Year wishes','おしょうがつ','Harapan Tahun Baru']
+];
+function term13(d){
+ const dt=date814(d),s=seasonIndex12(d),y=dt.getUTCFullYear()-(s===3?1:0);
+ return y+'-'+s+'-'+band1000()
+}
+function log13(d){return state12(d).terms13??={}}
+function termData13(d){return log13(d)[term13(d)]??={study:0}}
+function hub13(tab=0,idx=-1){
+ const d=schedule84();if(!available12(d))return;
+ if(!visit12||ui841.open!=='campus12'){
+ visit12={back:ui841.open,x:44,y:83,spot:1,last:0};ui841.open='campus12';ui841.hide=false
+ }
+ const g=visit12,group=schedule12(d),name=cast[idx]?.name;
+ g.peer=group.find(x=>x.n===name)?.n||group.find(x=>x.n===g.peer)?.n||invite12(d)?.n;
+ Object.assign(g,{phase:'desk13',task14:null,spot:[1,1,[2,4,3,0][seasonIndex12(d)],0][tab],tab,wrong:false,round:null});render()
+}
+function name13(n){return esc(friendName84(n))}
+function idx13(n){return cast.findIndex(c=>c.name===n)}
+function type13(kind){
+ return L13(...({mid:['Midterm','ちゅうかん','Ujian tengah'],final:['Final','きまつ','Ujian akhir'],group:labels13[0],fest:labels13[2]})[kind])
+}
+function ranking13(d,score,kind){
+ const seed=(term13(d)+kind).split('').reduce((v,x)=>(v*31+x.charCodeAt(0))%997,7);
+ const list=cast.map(({name:n},i)=>({n,score:n===chosen?score:40+((seed*(i+7)+i*i*19)%56)})).sort((a,b)=>b.score-a.score);
+ return {score,day:d.day,rank:1+list.filter(x=>x.score>score).length,list}
+}
+function paper13(d,g,kind){
+ const level=(band1000()-1)*5,base=scenes110.slice(level,level+5);
+ const situations=(base.map((x,i)=>({prompt:L13(...x.slice(2)),options:[x[0],base[(i+1)%5][0],base[(i+3)%5][0]],correct:0,hint:x[1]})));
+ if(kind==='fest')return [sceneTask12(5+seasonIndex12(d)),sceneTask12(g.spot),situations[[0,3,2,4][seasonIndex12(d)]]];
+ const rec=mastery860(d).records;
+ const learned=shuffle820(objectives860.filter(o=>ids1000().includes(o.unit)&&rec[o.mid]?.seen&&o.cat!=='listening'&&o.options?.length>=2)).sort((a,b)=>Number(!!rec[b.mid].lastWrong)-Number(!!rec[a.mid].lastWrong)).map(o=>({prompt:esc(local84(o.p)),options:o.options.slice(),correct:o.correct,hint:teaching861[o.mid]?.example||o.options[o.correct],mid:o.mid}));
+ const extra=shuffle820([0,1,2,3,4].map(sceneTask12));
+ if(kind==='group')return [situations[g.spot%5],...learned,...extra].slice(0,3);
+ return shuffle820([...learned.slice(0,kind==='mid'?3:5),...shuffle820(situations),...extra].slice(0,kind==='mid'?5:10))
+}
+function start13(kind){
+ const d=schedule84(),g=visit12;if(!available12(d)||g?.phase!=='desk13'||!['mid','final','fest','group'].includes(kind))return;
+ const t=termData13(d);
+ if(kind==='mid'&&t.mid||kind==='final'&&(!t.mid||t.final)||kind==='fest'&&state12(d).fest13?.[term13(d).slice(0,-2)])return;
+ const qs=paper13(d,g,kind);for(const q of qs)q.order=shuffle820(q.options.map((_,i)=>i));
+ g.round={kind,qs,i:0,score:0,miss:[]};g.phase='paper13';render()
+}
+function mark13(i,k){
+ const g=visit12,r=g?.round,d=schedule84();
+ if(!available12(d)||g?.phase!=='paper13'||r.i!==k||r.answer!==undefined)return;
+ const q=r.qs[k];if(!q.order.includes(i))return;
+ r.answer=i;g.wrong=i!==q.correct;
+ if(g.wrong)r.miss.push(q.options[q.correct]);else r.score++;
+ if(q.mid&&r.kind==='group')evidence860(d,q.mid,!g.wrong,'conversation');
+ render()
+}
+function advance13(){
+ const g=visit12,r=g?.round,d=schedule84();if(!available12(d)||g?.phase!=='paper13'||r.answer===undefined)return;
+ g.wrong=false;delete r.answer;
+ if(++r.i<r.qs.length){render();return}
+ const t=termData13(d),s=state12(d),score=Math.round(r.score/r.qs.length*100);
+ g.phase='done13';r.percent=score;
+ const companion=pet14[getStory().chosen]||pet14.Nekorin;
+ life14(d).mood=companion[4]+' '+(score>=80?'すごい！':score>=60?'やったね！':'いっしょに れんしゅうしよう！');
+ if(r.kind==='mid'||r.kind==='final'){
+ if(!t[r.kind])t[r.kind]={...ranking13(d,score,r.kind),miss:r.miss}
+ }else if(r.kind==='group'){
+ if(t.last!==d.day&&r.score>=2){t.study++;t.last=d.day;r.gain='♡ +1';d.bond=(d.bond||0)+1;
+ if(g.peer){rel880(d,g.peer).count++;d.links??={};d.links[g.peer]=(d.links[g.peer]||0)+1}}
+ }else if(r.score>=2){
+ const key=term13(d).slice(0,-2),book=s.fest13??={};
+ if(!book[key]){book[key]={season:seasonIndex12(d),peer:g.peer,day:d.day};d.tickets=(d.tickets||0)+3;r.gain='🎟 +3 '+season12[seasonIndex12(d)][3]}
+ }
+ saveDay84();render()
+}
+function result13(t,kind){
+ const a=t[kind];if(!a)return '';
+ return '<details class="card13"><summary>'+type13(kind)+' · '+a.score+'%　#'+a.rank+' / '+a.list.length+'</summary>'+ (a.miss?.length?'<p>'+L13('Review','ふくしゅう','Ulasan')+' · '+a.miss.map(esc).join('　')+'</p>':'')+a.list.map(x=>'<div class="row13 '+(x.n===chosen?'mine13':'')+'"><span>#'+(1+a.list.filter(v=>v.score>x.score).length)+'　'+name13(x.n)+'</span><b>'+x.score+'%</b></div>').join('')+'</details>'
+}
+function report13(d){
+ const t=termData13(d);
+ let h='<p>'+L13('One attempt per exam each season and level. These grades do not change JLPT placement.','きせつと レベルごとに １かい。JLPTの レベルは かわりません。','Satu kesempatan per ujian tiap musim dan level. Tidak mengubah tingkat JLPT.')+'</p>';
+ for(const k of ['mid','final'])h+=result13(t,k)||((k==='mid'||t.mid)?B13("start13('"+k+"')",type13(k)+' · '+(k==='mid'?5:10)):'');
+ if(t.final)h+='<h3>'+L13('Average','へいきん','Rata-rata')+' · '+(t.mid.score+t.final.score)/2+'%</h3>';
+ for(const [id,v] of Object.entries(log13(d)).reverse())if(id!==term13(d)&&v.mid){
+ const [year,s,b]=id.split('-');h+='<details><summary>'+esc(year)+' '+season12[+s][3]+' N'+(6-b)+'</summary>'+result13(v,'mid')+result13(v,'final')+'</details>'
+ }
+ return h
+}
+function header13(d,g){
+ return B13('gate12()','‹ '+L13('Campus','がっこう','Sekolah'))+' <small>'+date814(d).getUTCFullYear()+' · '+season12[seasonIndex12(d)][3]+' '+bandName1000()+'</small><nav class="tabs13">'+labels13.map((l,i)=>B13('hub13('+i+')',L13(...l),g.tab===i?'selected125':'')).join('')+'</nav>'
+}
+function board13(d,g){
+ const t=termData13(d),s=state12(d),n=g.peer,j=seasonIndex12(d);
+ let h=header13(d,g);
+ if(g.tab===1)return h+report13(d);
+ if(g.tab===2){
+ const book=s.fest13||{},won=book[term13(d).slice(0,-2)];
+ return h+'<h2>'+season12[j][3]+' '+L13(...events13[j])+'</h2><p>'+L13('Welcome visitors with your class. Get two of three right to collect a festival stamp.','おきゃくさんを むかえよう。３もんのうち ２もんで スタンプ！','Sambut pengunjung. Jawab dua dari tiga soal untuk mendapat stempel.')+'</p>'+(won?'✓ '+name13(won.peer||chosen):B13("start13('fest')",'🎟 +3 · '+L13('Join in','さんか','Ikut')))+'<p>'+Object.values(book).map(v=>season12[v.season][3]).join(' ')+'</p>'
+ }
+ h+='<div class="peers125">'+schedule12(d).map(x=>B13('hub13('+g.tab+','+idx13(x.n)+')',name13(x.n),x.n===n?'selected125':'')).join('')+'</div>';
+ if(g.tab===3)return h+(n?friend13(d,n):L13('Meet classmates first.','ともだちに あおう。','Temui teman dahulu.'));
+ return h+'<h2>'+(n?name13(n):L13('Solo','ひとり','Sendiri'))+' · '+t.study+' ♡</h2><p>'+L13('Review mistakes and practice a real situation. Two correct answers earn one bond per day.','まちがえた もんだいを れんしゅう。２もん せいかいで １にち１かい ♡。','Ulangi kesalahan. Dua jawaban benar memberi satu ikatan per hari.')+'</p>'+B13("start13('group')",type13('group')+' · 3'+(t.last===d.day?' ✓':''))
+}
+function examUI13(d,g){
+ const r=g.round,title='<h2>'+type13(r.kind)+' · '+bandName1000()+'</h2>';
+ if(g.phase==='done13')return title+'<h3>'+r.score+' / '+r.qs.length+' · '+r.percent+'% '+(r.gain||'')+'</h3>'+result13(termData13(d),r.kind)+'<p>'+r.miss.map(esc).join('　')+'</p>'+B13('hub13('+g.tab+')','‹ '+L13(...labels13[g.tab]));
+ const q=r.qs[r.i],group=r.kind==='group',graded=['mid','final'].includes(r.kind);
+ let h=title+'<small>'+(r.i+1)+' / '+r.qs.length+'</small><p>'+q.prompt+'</p>';
+ if(r.answer!==undefined)return h+(graded?'✓ '+esc(q.options[r.answer]):'<p>'+(g.wrong?'↺ ':'✓ ')+esc(q.options[q.correct])+'</p>')+B13('advance13()',L13('Next','つぎ','Lanjut'));
+ return h+q.order.map(i=>B13('mark13('+i+','+r.i+')',esc(q.options[i]))).join('')+(group?'<details><summary>♡ '+name13(g.peer||chosen)+'</summary>'+esc(q.hint)+'</details>':'')
+}
+
+function friend13(d,n){
+ const s=state12(d),f=diary125(d,n),a=rel880(d,n).count||0,i=idx13(n),best=s.best13===n;
+ const rank=best?L13('Best friend','しんゆう','Sahabat'):a>=4?L13('Close friend','なかよし','Teman dekat'):L13('Classmate','クラスメート','Teman kelas');
+ return '<h2>'+name13(n)+' · '+rank+'　♡ '+a+'</h2><p>'+L13(...stories110[n])+'</p><p>'+L13('Story chapters','おはなし','Bab cerita')+' '+path11(d,n).length+' / 3　'+(s.rival13===n?'⚔ ':'')+f.w+'–'+f.t+'–'+f.l+'</p>'+
+ prompt13(n)+
+ (path11(d,n).length<3&&path11(d,n).at(-1)?.day===d.day?L13('Next chapter tomorrow','つづきは あした','Lanjut besok'):B13('story13()',L13('Personal story','おはなし','Cerita pribadi')))+
+ (a>=5?B13('pin13(0)',best?'♡ ✓':L13('Choose best friend','しんゆうに する','Pilih sahabat')):'<small>♡ 5 · '+L13('Best friend','しんゆう','Sahabat')+'</small>')+
+ B13('pin13(1)',s.rival13===n?'⚔ ✓':L13('Choose rival','ライバルに する','Pilih rival'))+
+ B13('meet12('+i+')',L13('Meet on campus','あいにいく','Temui di sekolah'))
+}
+function pin13(i){
+ const g=visit12,d=schedule84(),s=state12(d),n=g?.peer;if(!n||g.phase!=='desk13'||!available12(d)||(!i&&rel880(d,n).count<5))return;
+ const k=i?'rival13':'best13';s[k]=s[k]===n?null:n;saveDay84();render()
+}
+function story13(){
+ const d=schedule84(),n=visit12?.peer;if(!n||!ready11(d,n))return;
+ visit12=null;openRelationships880(n);walk11()
+}
+function crowd13(d){
+ const all=schedule12(d),lead=invite12(d);
+ return places12.map((_,spot)=>{
+ const x=lead?.spot===spot?lead:all.find(y=>y.spot===spot);if(!x)return '';
+ return '<button class="npc13" style="left:'+(10+20*spot)+'%;animation-delay:-'+(spot*1.8)+'s;animation-duration:'+(7+spot)+'s" onclick="event.stopPropagation();meet12('+idx13(x.n)+')"><img data-peer13="'+idx13(x.n)+'" alt="" src="'+sprite844(x.n,0)+'"><span>'+(x===lead?'✉ ':'')+name13(x.n)+'</span></button>'
+ }).join('')
+}
+const inviteBase13=invite12;
+invite12=function(d){
+ const s=state12(d),a=schedule12(d),n=[s.best13,s.rival13,null][(d.day+d.slot)%3];
+ return a.find(x=>x.n===n)||inviteBase13(d)
+};
+function pop13(d,g){
+ const lead=invite12(d);if(!lead||g.prompted)return;
+ g.prompted=true;
+ setTimeout(()=>{
+ const field=document.getElementById('path12');
+ if(!field||g!==visit12||g.phase!=='walk')return;
+ const b=document.createElement('button');b.className='bubble13';
+ b.textContent=friendName84(lead.n)+'  ·  '+ideas125[lead.n].split('|')[0];
+ b.onclick=e=>{e.stopPropagation();meet12(idx13(lead.n))};field.append(b);setTimeout(()=>b.remove(),5500)
+ },2600)
+}
+const prePanel13=panel12;
+panel12=function(d,g){
+ if(g.phase==='studio13')return studio13(d,g);if(g.phase==='desk13')return board13(d,g);
+ if(g.phase==='paper13'||g.phase==='done13')return examUI13(d,g);
+ let h=prePanel13(d,g);
+ if(g.phase==='visit'&&g.peer){
+ const n=g.peer,f=diary125(d,n),s=state12(d);
+ const line=s.best13===n?5:s.rival13===n?3:f.days>=3?4:seasonDialogue13.has(n)?0:6;
+ h=h.replace('<div class="note125">','<div class="note125">'+B13('play13(this,'+line+')','♪ '+esc(line===6?ideas125[n].split('|')[0]:trails11[line][0]))+B13('hub13(3)',L13('Friendship','ゆうじょう','Pertemanan')))
+ }
+ if(g.phase==='album')h=header13(d,g)+h;
+ if(g.phase==='ceremony'){
+ const s=state12(d),a=Object.values(log13(d)).filter(t=>t.final);
+ h+='<div class="card13"><h3>'+L13('Graduating class','そつぎょうせい','Angkatan kelulusan')+' · '+date814(d).getUTCFullYear()+'</h3><p>'+Object.values(s.fest13||{}).map(x=>season12[x.season][3]).join(' ')+'</p><p>'+[s.best13,s.rival13].filter(Boolean).map(name13).join(' · ')+'</p>'+a.map(x=>result13(x,'final')).join('')+B13('sign13()',s.signed13?'✓ '+name13(chosen):L13('Sign the yearbook','サインする','Tanda tangan'))+'</div>'
+ }
+ return h
+};
+function sign13(){
+ const d=schedule84();if(visit12?.phase!=='ceremony'||!d.graduated1000)return;
+ state12(d).signed13??=d.day;saveDay84();render()
+}
+const beforeMenu13=menuContent841;
+menuContent841=function(...args){
+ return beforeMenu13(...args)
+};
+const oldFetch13=fetch110,cache13=new Map();
+fetch110=function(n){
+ return oldFetch13(n).then(()=>{
+ if(n==='Elio'||!Object.hasOwn(ideas125,n))return;
+ if(!cache13.has(n))cache13.set(n,fetch('voices13/'+encodeURIComponent(n)+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{
+ const p=VOICEPACK910[n]??={clips:[]};for(const x of rows)if(!voice910Match(n,x.text))p.clips.push(x);v101Decorate()
+ }).catch(()=>cache13.delete(n)));
+ return cache13.get(n)
+ })
+};
+async function play13(b,i){
+ const g=visit12,n=g?.peer;if(!n)return;
+ if(!voice910CanHear()){b.textContent=L13('Enable voices in Settings','ボイスを オンにしてね','Aktifkan suara');return}
+ const line=i===6?ideas125[n].split('|')[0]:trails11[i][0];
+ await v101Load(n);if(!b.isConnected||visit12!==g||n!==g.peer)return;
+ if(!v101Play(n,line,b)){b.textContent='↻ '+L13('Try again','もういちど','Coba lagi');return false}
+ const img=app.querySelector('.friend12'),a=voice910.audio;if(!img||!a||matchMedia('(prefers-reduced-motion: reduce)').matches)return a;
+ const tick=()=>{
+ if(!img.isConnected)return;if(voice910.audio!==a){img.classList.remove('speak15');img.src=vnPortrait845(n,'listen');return}
+ const stop=a.paused||a.ended;img.classList.toggle('speak15',!stop);
+ const src=vnPortrait845(n,stop?'listen':mouth125(a));if(img.getAttribute('src')!==src)img.src=src;
+ if(!stop)setTimeout(tick,70)
+ };if(a.paused)a.addEventListener('playing',tick,{once:true});else tick();return a
+}
+const priorDraw13=render;
+render=function(){
+ const out=priorDraw13(),g=visit12;
+ if(g?.phase==='walk'&&ui841.open==='campus12'){pop13(schedule84(),g);animateCrowd13()}
+ return out
+};
+const seasonDialogue13=new Set();
+function prompt13(n){
+ const i=seasonDialogue13.has(n)?0:6;
+ return B13('play13(this,'+i+')','♪ '+esc(i===6?ideas125[n].split('|')[0]:trails11[0][0]))
+}
+const preSchedule13=schedule12;
+schedule12=function(d){
+ const a=preSchedule13(d);
+ if(!a.length)return a;
+ const order=[[0,1,2,3,4],[1,0,2,4,3],[2,1,0,3,4],[1,3,0,2,4],[4,3,2,0,1],[2,4,3,0,1]][d.slot]||[0,1,2,3,4];
+ const sorted=a.slice().sort((x,y)=>idx13(x.n)-idx13(y.n));
+ for(const [i,x] of sorted.entries())x.spot=order[(i+Math.floor((d.day-1)/7))%5];
+ return a
+}
+function animateCrowd13(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const field=document.getElementById('path12');if(!field)return;
+ const faces=Array.from(field.querySelectorAll('[data-peer13]'));
+ let last=0;
+ function step(t){
+ if(!field.isConnected||!faces.length)return;
+ if(t-last>=155){
+ last=t;
+ for(const im of faces){
+ const n=cast[+im.dataset.peer13]?.name;if(!motionFrames844[n])continue;
+ const anim=im.parentElement.getAnimations?.()[0],p=anim?.effect?.getComputedTiming?.(),back=(p?.currentIteration||0)%2;
+ im.style.transform=back?'scaleX(-1)':'';
+ const moving=p&&p.progress>.12&&p.progress<.85;
+ const frame=motionFrame844({moving,phase:t/62,run:false});if(im.dataset.frame!==String(frame)){im.src=sprite844(n,frame);im.dataset.frame=frame}
+ }
+ }requestAnimationFrame(step)
+ }requestAnimationFrame(step)
+}
+
+const toolsPrev13=tools12;
+tools12=function(msg=''){
+ toolsPrev13(msg);
+ if(!testing12())return;
+ const el=document.getElementById('devTools12'),footer=el.querySelector('footer');
+ if(!footer)return;
+ const pick=cast.map((c,i)=>c.name===chosen?'':'<option value="'+i+'">'+name13(c.name)+'</option>').join('');
+ const b=(t,k,i=0)=>B13("dev13('"+k+"',"+i+")",t);
+ footer.insertAdjacentHTML('beforebegin','<details><summary style="cursor:pointer;padding:12px">13.0 · Events, stories, marks & portraits</summary><p>'+events13.map((x,i)=>b(x[0],'event',i)).join('')+'</p><select id="who13">'+pick+'</select>'+b('Best friend','best')+b('Rival','rival')+'<p>'+[1,2,3].map(i=>b('Chapter '+i,'story',i)).join('')+'</p><p>'+[0,1,2,3,4].map(i=>b('Year '+(i+1),'year',i)).join('')+'</p>'+b('Portrait & voice','voice')+'<p>Simulate midterm and final</p>'+[0,40,70,100].map(i=>b(i+'%','score',i)).join('')+b('Clear exams','reset')+b('Ceremony','grad')+'</details>')
+};
+function dev13(cmd,value){
+ if(!testing12())return;
+ const s=lab12.copy,d=s.schedule,before=clone12(s),i=Number(document.getElementById('who13').value),n=cast[i]?.name;
+ try{
+ if(!n||n===chosen)return;
+ if(cmd==='event'){
+ const y=date814(d).getUTCFullYear(),m=[3,6,9,0][value];
+ const day=1+Math.round((Date.UTC(y+(m===0?1:0),m,15)-Date.UTC(2025,3,7))/86400000);
+ jumpDev12(d,day,2);if(d.life12?.fest13)delete d.life12.fest13[term13(d).slice(0,-2)]
+ }else if(cmd==='year'){jumpDev12(d,1+(Date.UTC(2025+value,3,14)-Date.UTC(2025,3,7))/86400000,2);levelDev12(s,value+1)}
+ else jumpDev12(d,d.day,2);
+ const f=friendState851(d);f.contacts=friendNames851();f.quota=f.contacts.length;f.firstComplete=true;f.draft=[];
+ const a=state12(d),r=rel880(d,n);d.links??={};
+ if(cmd==='best'||cmd==='story'){r.count=d.links[n]=8;a.best13=n}
+ if(cmd==='story')r.walks11=Array.from({length:value-1},(_,j)=>({day:d.day-3+j,branch:0}));
+ if(cmd==='rival')a.rival13=n;
+ if(cmd==='score'||cmd==='reset'){
+ const t=termData13(d);for(const k of ['mid','final'])if(cmd==='score')t[k]=ranking13(d,value,k);else delete t[k]
+ }
+ if(cmd==='grad'){levelDev12(s,5);d.graduated1000={day:d.day,score:100,mastery:100}}
+ lab12.undo=before;devResume12();
+ hub13(cmd==='score'||cmd==='reset'?1:cmd==='event'?2:3,i);
+ if(cmd==='story')story13();
+ if(cmd==='grad')ceremony12();
+ if(cmd==='voice'||cmd==='year'){visit12.phase='studio13';visit12.pose='listen';render()}
+ }catch(e){lab12.copy=before;tools12(e.message)}
+}
+function pose13(i){
+ if(!testing12()||visit12?.phase!=='studio13')return;
+ visit12.pose=['listen','talk','happy','worried'][i];render()
+}
+function studio13(d,g){
+ return header13(d,g)+'<h2>'+name13(g.peer)+' · '+(schoolYear851(d)+1)+'</h2>'+['Listen','Talk','Happy','Worried'].map((x,i)=>B13('pose13('+i+')',x)).join('')+'<p>'+[...trails11.map(x=>x[0]),...seasonDialogue13.has(g.peer)?[]:[ideas125[g.peer].split('|')[0]]].map((x,i)=>B13('play13(this,'+i+')','♪ '+esc(x))).join('')+'</p>'
+}
+const tabs14=[['My room','へや','Kamar'],['Messages','メール','Pesan'],['Jobs','バイト','Kerja'],['Clubs','ぶかつ','Klub'],['Yearbook','アルバム','Album']];
+const pet14={Nekorin:['Curious','しりたがり','Penasaran',1,'🐾'],Inumaru:['Playful','げんき','Ceria',0,'🎾'],Upamaru:['Dreamy','のんびり','Pemimpi',2,'🫧'],Usamochi:['Affectionate','あまえんぼう','Manja',0,'🌷'],Fukumaru:['Studious','まじめ','Tekun',1,'📚'],Kirarin:['Shy','はずかしがり','Pemalu',2,'✨'],Kitsune:['Mischievous','いたずらずき','Usil',1,'🦊']};
+const jobs14=[['Café','カフェ','Kafe'],['Convenience store','コンビニ','Minimarket'],['Restaurant','レストラン','Restoran']];
+const clubs14=[['Music','おんがく','Musik','Peter','Miles'],['Cooking','りょうり','Memasak','Giulia','Jorja'],['Art','びじゅつ','Seni','Febri','Haru'],['Sports','スポーツ','Olahraga','Tobi','Nito'],['Photography','しゃしん','Fotografi','Bima','Hazel']];
+const weather14=[['Sunny','はれ','Cerah','☀'],['Rain','あめ','Hujan','☂'],['Cloudy','くもり','Berawan','☁'],['Snow','ゆき','Salju','❄']];
+const decor14=[['Plant','うえき','Tanaman','🪴',300],['Floor lamp','ライト','Lampu','🏮',500],['Reading chair','いす','Kursi','🪑',800]];
+const questions14=[
+['コーヒーを ふたつ ください。','コーヒーを ふたつですね。','おちゃを ふたつですね。','コーヒーを ひとつですね。'],
+['ミルクは ありますか。','はい、あります。','はい、いきます。','はい、います。'],
+['ここで のんでも いいですか。','どうぞ、こちらへ。','きのうです。','いちまいです。'],
+['ふくろを ください。','はい、どうぞ。','はい、たべます。','あさです。'],
+['この おにぎりは いくらですか。','１５０えんです。','３じです。','みぎです。'],
+['カードで はらえますか。','はい、つかえます。','さんにんです。','あした きます。'],
+['ふたりです。','おふたりですね。こちらへ。','おひとりですね。','ふたつ ください。'],
+['おみずを おねがいします。','はい、すぐ もってきます。','きょうは はれです。','おちゃですね。'],
+['おかいけいを おねがいします。','ぜんぶで ２０００えんです。','きいろです。','６じです。'],
+['ピーターと たいこを たたこう。','いいね。ばちを もってくるね。','たまごを わります。','カメラを かします。'],
+['マイルズの ラッパが きこえる？','うん、いい おとだね。','あまいね。','おいしいね。'],
+['きょうの ライブは なんじ？','７じだよ。','７にんだよ。','７えんだよ。'],
+['ジュリアと ケーキを つくろう。','たまごを わるね。','ボールを けるね。','うたを うたうね。'],
+['ジョージャに なにを つくる？','カレーは どう？','９じだよ。','あそこだよ。'],
+['あじは どう？','おいしい！','ひろいね。','はやいね。'],
+['フェブリの さくらは なにいろ？','ピンクだよ。','５じだよ。','きのうだよ。'],
+['はると うみを かこう。','あおい えのぐを つかおう。','パンを やこう。','たいこを たたこう。'],
+['えを どこに かざる？','ろうかに かざろう。','３まいだよ。','きれいだね。'],
+['トビが ボールを さがしているよ。','ベンチの したに あるよ。','はらいます。','おいしいね。'],
+['ニトと はしろう。','うん、くつを はくね。','えのぐを まぜるね。','ごはんを つくるね。'],
+['しあいは どこ？','こうていだよ。','３じだよ。','５にんだよ。'],
+['ビマの カメラを かりたい。なんていう？','かして ください。','たべて ください。','よんで ください。'],
+['ヘイゼルの はっぱを とろう。','カメラを もってくるね。','ピアノを ひくね。','パンを やくね。'],
+['しゃしんを なんまい とった？','５まいだよ。','５にんだよ。','５さいだよ。'],
+['いい てんきだね。さんぽしない？','うん、こうえんに いこう。','あかいです。','３えんです。'],
+['あめだね。かさ、ある？','うん、いっしょに はいろう。','ねこが すき。','１０えんだよ。'],
+['くもってるね。カフェに いかない？','いいね。おちゃを のもう。','きのうだよ。','３まいです。'],
+['ゆきだ！なにを つくろう？','ゆきだるまを つくろう！','９じだよ。','みぎだよ。'],
+['みんなで べんきょうしよう。どこが いい？','としょかんは どう？','あまいね。','ふたつだよ。'],
+['おなかが すいたね。なにを たべる？','カレーに しよう！','６じです。','きれいだね。']
+];
+function life14(d){return d.life14??={yen:0,decor:[0,0,0],clubs:[0,0,0,0,0],mail:[],meals:{},care:{}}}
+function sky14(d){const k=(d.day*7+Math.floor(d.slot/2)*3)%10;return testing12()&&d.sky14!=null?d.sky14:k<3?(seasonIndex12(d)===3?3:1):k<6?2:0}
+function label14(x){return L13(...x.slice(0,3))}
+function open14(tab=0){
+ const d=schedule84();if(!available12(d))return;
+ if(!visit12||ui841.open!=='campus12'){visit12={back:ui841.open,x:44,y:83,last:0};ui841.open='campus12';ui841.hide=false}
+ const g=visit12,lead=invite12(d)?.n;Object.assign(g,{phase:'life14',round:null,page14:tab,spot:[0,0,2,1,1][tab],peer:tab===1?lead:null,wrong:false,task14:null,notice:''});render()
+}
+function earn14(d,n){
+ if(!n||!contact880(d,n))return;
+ d.links??={};d.links[n]=(d.links[n]||0)+1;rel880(d,n).count++
+}
+function save14(note=''){visit12.notice=note;saveDay84();render()}
+function buy14(i){
+ const d=schedule84(),v=life14(d),item=decor14[i];if(visit12?.phase!=='life14'||!item)return;
+ if(!v.decor[i]){if(v.yen<item[4])return save14(L13('Earn yen at a job first.','バイトで おかねを ためよう。','Cari uang lewat kerja.'));v.yen-=item[4];v.decor[i]=1}
+ else v.decor[i]*=-1;save14()
+}
+function care14(i){
+ const d=schedule84(),v=life14(d),p=pet14[getStory().chosen];if(!p||visit12?.phase!=='life14'||v.care[i]===d.day)return;
+ if(i===1)return task14('study',0);
+ if(i===2&&d.slot<4)return save14(L13('Bedtime starts in the evening.','よるに おやすみ。','Tidur saat malam.'));
+ finishCare14(d,i);save14(v.mood)
+}
+function finishCare14(d,i){
+ const v=life14(d),p=pet14[getStory().chosen];if(v.care[i]===d.day)return;
+ v.care[i]=d.day;const b=p[3]===i?2:1;d.bond=(d.bond||0)+b;v.mood=p[4]+' '+['ごちそうさま！','やったね！','おやすみ…'][i]+' ♡ +'+b
+}
+function task14(kind,i){
+ const d=schedule84(),g=visit12,v=life14(d);if(!available12(d)||g?.phase!=='life14'||g.task14)return;
+ const j=kind==='job',c=kind==='club',m=kind==='mail',a=kind==='study';
+ if(!j&&!c&&!m&&!a||j&&(!jobs14[i]||v.work===d.day)||c&&(!clubs14[i]||v.clubDay===d.day)||a&&v.care[1]===d.day||m&&(!g.peer||v.mail.some(x=>x.day===d.day&&x.i===i)))return;
+ let n=g.peer,rows;
+ if(j){rows=[3*i,3*i+1,3*i+2];g.spot=[2,3,2][i]}
+ if(c){const club=clubs14[i],stage=v.clubs[i]%3;rows=[9+3*i+stage];n=club[3+stage%2];if(n===chosen)n=club[4-stage%2];g.peer=n}
+ if(m)rows=[i===0?24+sky14(d):i===1?28:29];
+ const qs=a?paper13(d,g,'group'):rows.map(k=>({prompt:questions14[k][0],options:questions14[k].slice(1),correct:0}));
+ for(const q of qs)q.order=shuffle820(q.options.map((_,k)=>k));
+ g.task14={kind,i,n,qs,at:0,score:0};g.notice='';render()
+}
+function answer14(index,k){
+ const g=visit12,r=g?.task14,d=schedule84();if(!available12(d)||g?.phase!=='life14'||!r||index!==r.at||r.feedback)return;
+ const q=r.qs[index];if(!q.order.includes(k))return;
+ g.wrong=k!==q.correct;r.feedback=true;if(!g.wrong)r.score++;
+ if(q.mid)evidence860(d,q.mid,!g.wrong,'conversation');render()
+}
+function next14(){
+ const g=visit12,r=g?.task14,d=schedule84();if(!available12(d)||!r?.feedback||g.phase!=='life14')return;
+ r.feedback=false;g.wrong=false;if(++r.at<r.qs.length)return render();
+ const v=life14(d),{kind,i,n,score}=r;g.task14=null;
+ let note=score+' / '+r.qs.length+'　';
+ if(kind==='job'&&v.work!==d.day&&score){v.work=d.day;v.yen+=score*200;note+='+¥'+score*200}
+ if(kind==='club'&&v.clubDay!==d.day&&score){v.clubDay=d.day;v.clubs[i]++;earn14(d,n);note+=name13(n)+' · '+['はじめまして！','また いっしょに やろう！','ぶんかさい、だいせいこう！'][(v.clubs[i]-1)%3];if(v.clubs[i]%3===0){d.tickets=(d.tickets||0)+1;note+=' 🎟 +1'}}
+ if(kind==='study'&&score>=2){finishCare14(d,1);note+=v.mood}
+ if(kind==='mail'&&score){v.mail.unshift({day:d.day,i,n,q:r.qs[0].prompt,a:r.qs[0].options[0],spot:i===1?1:i===2?2:[0,0,2,0][sky14(d)]});v.mail.length=Math.min(24,v.mail.length);earn14(d,n);if(i===2)v.meals[n]=d.day;note+='♡ +1'}
+ if(!score||kind==='study'&&score<2)note+='もういちど！';
+ g.peer=g.page14===1?n:null;save14(note)
+}
+function meet14(i){
+ const d=schedule84(),x=life14(d).mail[i];if(!x||x.day!==d.day||!available12(d)||!contact880(d,x.n))return;
+ if(x.i===1)return hub13(0,idx13(x.n));
+ arrive12(x.spot,x.n,true)
+}
+function portrait14(n,senior){
+ const i=eyes125.indexOf(n);if(i<0)return '';
+ return senior?'<div class="photo14" style="background-image:url(academy14/'+Math.floor(i/4)+'.webp);background-position:'+(i%2*100)+'% '+(Math.floor(i/2)%2*100)+'%"></div>':'<img class="photo14" alt="" src="'+vnPortrait845(n,'listen')+'">'
+}
+function page14(d,g){
+ const v=life14(d),w=weather14[sky14(d)],id=getStory().chosen,p=pet14[id]||pet14.Nekorin,n=g.peer,r=g.task14;
+ let h='<small>'+season12[seasonIndex12(d)][3]+' '+w[3]+' '+label14(w)+'　¥'+v.yen+'　♡ '+(d.bond||0)+'</small><nav class="tabs13">'+tabs14.map((x,i)=>B13('open14('+i+')',label14(x),g.page14===i?'selected125':'')).join('')+'</nav>';
+ if(r){
+ const q=r.qs[r.at];return h.split('<nav')[0]+'<small>'+(r.at+1)+' / '+r.qs.length+' · '+(n?name13(n):label14(tabs14[g.page14]))+'</small><h2>'+q.prompt+'</h2>'+(r.feedback?'<p>'+(g.wrong?'↺ ':'✓ ')+esc(q.options[q.correct])+'</p>'+B13('next14()',L13('Next','つぎ','Lanjut')):q.order.map(i=>B13('answer14('+r.at+','+i+')',esc(q.options[i]))).join(''))
+ }
+ if(g.notice)h+='<p class="mine13" role="status">'+g.notice+'</p>';
+ if(!g.page14)return h+'<h2>'+esc(petName(id))+' · '+label14(p)+'</h2><p>'+(v.mood||p[4]+' ただいま！')+'</p>'+[['Feed','ごはん','Beri makan'],['Study','べんきょう','Belajar'],['Bedtime','おやすみ','Tidur']].map((x,i)=>B13('care14('+i+')',label14(x)+(v.care[i]===d.day?' ✓':p[3]===i?' ♡₂':''))).join('')+'<h3>'+L13('Furnishings','インテリア','Perabot')+'</h3>'+decor14.map((x,i)=>B13('buy14('+i+')',x[3]+' '+label14(x)+(v.decor[i]?(v.decor[i]>0?' ✓':' +'):' ¥'+x[4]))).join('');
+ if(g.page14===1){
+ if(!n)return h+L13('Meet classmates first.','ともだちに あおう。','Temui teman dahulu.');
+ return h+'<h2>'+name13(n)+'</h2>'+prompt13(n)+(v.meals[n]&&v.meals[n]<d.day?'<p>また カレーを たべよう！</p>':'')+[w[3]+' '+name13(n),L13('Class chat','クラス','Grup kelas'),L13('Lunch','ひるごはん','Makan siang')].map((x,i)=>v.mail.some(m=>m.day===d.day&&m.i===i)?'':B13("task14('mail',"+i+")",x+' · '+questions14[i===0?24+sky14(d):27+i][0])).join('')+v.mail.map((m,i)=>'<div class="card13"><small>'+m.day+' · '+name13(m.n)+'</small><p>'+esc(m.q)+'</p><p class="mine13">'+esc(m.a)+'</p>'+(m.i===1?schedule12(d).filter(x=>x.n!==m.n).slice(0,2).map(x=>name13(x.n)+'　いいね！').join('<br>'):'')+(m.day===d.day?B13('meet14('+i+')','→ '+label14(places12[m.spot])):'')+'</div>').join('')
+ }
+ if(g.page14===2)return h+'<h2>'+label14(tabs14[2])+'</h2><p>'+L13('One shift a day. Earn ¥200 per correct reply.','１にち１かい。１もん せいかいで ２００えん。','Satu sif per hari. ¥200 tiap jawaban benar.')+'</p>'+(v.work===d.day?'✓ '+L13('Shift complete','おつかれさま！','Sif selesai'):jobs14.map((x,i)=>B13("task14('job',"+i+")",label14(x))).join(''));
+ if(g.page14===3)return h+'<p>'+L13('One practice a day. Earn a ticket every three meetings.','１にち１かい。３かいで チケット１まい。','Sekali sehari. Satu tiket tiap tiga pertemuan.')+'</p>'+clubs14.map((x,i)=>'<div class="row13">'+(v.clubDay===d.day?label14(x):B13("task14('club',"+i+")",label14(x)))+'<small>'+name13(x[3])+' · '+name13(x[4])+'　'+v.clubs[i]%3+'/3　🎟 '+Math.floor(v.clubs[i]/3)+'</small></div>').join('');
+ return h+'<h2>'+bandName1000()+' · '+(14+band1000())+' '+L13('years old','さい','tahun')+'</h2>'+B13('album12()',L13('School memories','おもいで','Kenangan'))+'<div class="grid14">'+cast.map(x=>'<div>'+portrait14(x.name,band1000()>=4||!!d.graduated1000)+'<small>'+name13(x.name)+'</small></div>').join('')+'</div>'
+}
+const basePanel14=panel12;
+panel12=function(d,g){
+ if(g.phase==='life14')return page14(d,g);
+ let h=basePanel14(d,g);
+ if(g.phase==='done13')h='<p>'+esc(petName(getStory().chosen))+' · '+life14(d).mood+'</p>'+h;if(g.phase==='ceremony')h=portrait14(chosen,true)+h;
+ if(g.phase==='desk13'&&g.tab===3&&g.peer)h=portrait14(g.peer,true)+h;
+ if(g.phase==='album')h=B13('open14(4)',label14(tabs14[4]))+h;
+ if(g.phase==='visit'&&g.peer&&life14(d).meals[g.peer])h+='<p>カレー、おいしかったね！</p>';
+ return h
+};
+const stageBase14=stage841;
+stage841=function(d,a){
+ let h=stageBase14(d,a),g=visit12;if(!g||ui841.open!=='campus12')return h;
+ if(g.phase==='life14'&&!g.page14){
+ const v=life14(d),id=getStory().chosen;
+ h=h.replace('--scene-bg841:url('+sceneArt842.campus+')','--scene-bg841:url(academy14/room.webp)').replace('<article','<div class="room14">'+petImg(id,'baby',petName(id))+'</div>'+decor14.map((x,i)=>v.decor[i]>0?'<span class="deco14 d14'+i+'">'+x[3]+'</span>':'').join('')+'<article')
+ }else if(g.phase==='walk'||g.phase==='visit'&&g.spot===0){
+ const k=sky14(d);h=h.replace('<header>','<div aria-hidden="true" class="sky14 sky'+k+' time'+d.slot+'">'+Array.from({length:18},(_,i)=>'<i style="left:'+i*5.8+'%;animation-delay:-'+i*.37+'s">'+(k===1?'│':k===3?'❄':['✿','·','🍂','·'][seasonIndex12(d)])+'</i>').join('')+'</div><header>')
+ }return h
+};
+const menuBase14=menuContent841;
+menuContent841=function(d,...rest){
+ const m=menuBase14(d,...rest);
+ return m
+};
+const prevTools14=tools12;
+tools12=function(msg=''){
+ prevTools14(msg);if(!testing12())return;
+ document.querySelector('#devTools12 footer')?.insertAdjacentHTML('beforebegin','<details><summary>14.0 · Weather and home</summary>'+weather14.map((x,i)=>B13('lab14('+i+')',x[0])).join('')+B13('lab14(4)','Auto')+B13('lab14(5)','¥2,000 + reset daily limits')+B13('lab14(6)','Senior portraits')+'</details>')
+};
+function lab14(i){
+ if(!testing12())return;
+ const s=lab12.copy,d=s.schedule;lab12.undo=clone12(s);jumpDev12(d,d.day,4);
+ if(i<5)d.sky14=i===4?null:i;
+ if(i===5){const v=life14(d);v.yen+=2000;v.care={};v.work=v.clubDay=null;v.mail=v.mail.filter(x=>x.day!==d.day)}
+ if(i===6)levelDev12(s,5);
+ const f=friendState851(d);f.contacts=friendNames851();f.firstComplete=true;f.quota=f.contacts.length;
+ devResume12();if(i<5)open12();else open14(i===6?4:0)
+}
+const voiceBase14=fetch110;
+let voices14;
+fetch110=function(n){
+ const ready=voiceBase14(n);
+ if(!['Giulia','Luc','Hazel','Nils'].includes(n))return ready;
+ voices14??=fetch('academy14/voices.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{for(const name of Object.keys(data))register110(name,data[name]);v101Decorate()}).catch(()=>{voices14=null});
+ return Promise.all([ready,voices14])
+};
+function active143(g){
+ return !!g&&(g.phase==='paper13'||g.phase==='quiz'||g.phase==='feedback'||g.phase==='life14'&&!!g.task14)
+}
+function key143(d){return [chosen,d.day,d.slot,band1000(),testing12()].join('/')}
+function paused143(d){
+ const p=d.pause143;if(!p||p.key!==key143(d)||!active143(p.game))return null;const g=p.game,r=g.task14||g.round||g;return Array.isArray(r.qs)&&r.qs.length&&r.qs.every(q=>typeof q.prompt==='string'&&!/[<>]/.test(q.prompt)&&Array.isArray(q.options)&&Array.isArray(q.order)&&q.order.every(Number.isInteger))&&Number.isInteger(r.at??r.index??r.i)?g:null
+}
+function pause143(){
+ const d=schedule84(),g=visit12;if(!available12(d)||!active143(g))return;
+ d.pause143={key:key143(d),game:JSON.parse(JSON.stringify(g))};saveDay84();exit12()
+}
+function resume143(){
+ const d=schedule84(),g=paused143(d);if(!available12(d)||!g)return;
+ visit12=g;g.back=ui841.open==='campus12'?g.back:ui841.open;delete d.pause143;ui841.open='campus12';ui841.hide=false;saveDay84();render()
+}
+function discard143(){
+ if(!confirm(L13('Discard the paused activity?','ちゅうだんした かつどうを やめますか。','Hapus kegiatan tertunda?')))return;
+ delete schedule84().pause143;saveDay84();render()
+}
+function resumeBar143(d){
+ const g=paused143(d);if(!g)return '';
+ const q=g.task14||g.round||g;
+ const label=g.task14?label14(tabs14[g.page14]):g.round?type13(q.kind):label14(places12[g.spot]);
+ return '<div class="resume143">'+B13('resume143()',L13('Resume','つづき','Lanjut')+' · '+label+' '+((q.at??q.index??q.i??0)+1)+'/'+q.qs.length)+B13('discard143()',L13('Discard','やめる','Hapus'))+'</div>'
+}
+function nav143(d){
+ const w=weather14[sky14(d)],v=life14(d);
+ return '<section class="nav143"><div><strong>'+bandName1000()+'　'+dayDate841(d)+'</strong><span>'+w[3]+' '+label14(w)+'　¥'+v.yen+'</span></div>'+resumeBar143(d)+'<nav>'+B13('open12()',L13('Campus','がっこう','Sekolah'))+B13('hub13()',L13('School board','けいじばん','Papan sekolah'))+B13('hub13(2)',season12[seasonIndex12(d)][3]+' '+label14(events13[seasonIndex12(d)]))+tabs14.slice(0,4).map((x,i)=>B13('open14('+i+')',label14(x))).join('')+B13('open14(4)',label14(tabs14[4]))+'</nav></section>'
+}
+const prev143=menuContent841;
+menuContent841=function(d,...args){
+ const m=prev143(d,...args);if(!m||!available12(d))return m;
+ if(['choose','calendar','bond','phone','settings'].includes(m.kind)){
+ const full=m.kind==='choose'||m.kind==='phone';
+ m.html=(full?nav143(d):'<details class="compact143"><summary>'+L13('Academy shortcuts','ショートカット','Pintasan sekolah')+'</summary>'+nav143(d)+'</details>')+m.html
+ }return m
+};
+function header143(d,g){
+ if(active143(g))return B13('pause143()','Ⅱ '+L13('Pause & save','ちゅうだん','Jeda dan simpan'))+'<strong>'+bandName1000()+' · '+dayDate841(d)+'</strong>';
+ return B13('exit12()','‹ '+L13('School day','もどる','Hari sekolah'))+B13('gate12()',L13('Campus','がっこう','Sekolah'),g.phase==='walk'?'current143':'')+B13('open14(0)',label14(tabs14[0]),g.phase==='life14'?'current143':'')+B13('hub13()',L13('Board','けいじばん','Papan'),g.phase==='desk13'?'current143':'')+B13('album12()',L13('Album','アルバム','Album'),g.phase==='album'?'current143':'')
+}
+function lock143(d){
+ if(!paused143(d))return false;
+ if(confirm(L13('Resume the paused activity first?','ちゅうだんした かつどうを つづけますか。','Lanjutkan kegiatan sebelumnya?')))resume143();return true
+}
+const oldStart143=start13,oldTask143=task14,oldBegin143=begin12;
+start13=function(k){if(!lock143(schedule84()))oldStart143(k)};
+task14=function(k,i){if(!lock143(schedule84()))oldTask143(k,i)};
+begin12=function(k){if(!lock143(schedule84()))oldBegin143(k)};
+const voicePrior143=fetch110;
+let fixPack143;
+fetch110=function(n){
+ const p=voicePrior143(n);
+ if(!['Luc','Iara','Caio','Elio'].includes(n))return p;
+ fixPack143??=fetch('voices143.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(pack=>{
+ for(const [name,rows] of Object.entries(pack)){
+ const dest=VOICEPACK910[name]??={clips:[]};
+ for(const row of rows)if(!voice910Match(name,row.text))dest.clips.push(row)
+ }v101Decorate()
+ }).catch(()=>{fixPack143=null});
+ return Promise.all([p,fixPack143])
+};
+const baseExpected143=v101Expected;
+v101Expected=function(n){
+ const a=baseExpected143(n),line=ideas125[n]?.split('|')[0];
+ if(line&&!a.some(x=>v101norm(x)===v101norm(line)))a.push(line);
+ return a
+};
+const oldVoicePanel143=v101Panel;
+let scan143=false,miss143=false;
+async function scanClips143(){
+ if(scan143)return;
+ scan143=true;render();
+ try{
+ const queue=v101roles().slice();
+ await Promise.all(Array.from({length:3},async()=>{while(queue.length){const n=queue.shift();if(!voice101.loaded.has(n))voice101.cache.delete(n);await v101Load(n)}}))
+ }finally{scan143=false;if(ui841.open==='voice101')render()}
+}
+function sceneVoice143(b,k){
+ const n=voice101.filter,line=v101Expected(n)[k];if(!line)return;
+ if(!voice910CanHear()){b.textContent=L13('Enable sound in Settings','ボイスを オンにしてね','Aktifkan suara');return}
+ v101Play(n,line,b)
+}
+v101Panel=function(){
+ const all=v101roles().map(n=>{const rows=v101Expected(n);return {n,rows,count:rows.filter(s=>voice910Match(n,s)?.clip?.file).length}});
+ const picked=all.find(x=>x.n===voice101.filter)||all[0];
+ if(!picked)return oldVoicePanel143();
+ voice101.filter=picked.n;
+ return '<div class="voices143">'+B13('v101Close()','‹ '+L13('Settings','せってい','Pengaturan'))+'<h2>'+L13('Student voices','みんなの ボイス','Suara siswa')+'</h2><p>'+L13('Playable tracked lines on this device','この ききで きける せりふ','Dialog terlacak yang dapat diputar')+' · '+all.reduce((a,x)=>a+x.count,0)+' / '+all.reduce((a,x)=>a+x.rows.length,0)+'</p>'+B13('scanClips143()',scan143?'…':L13('Load & check','よみこむ','Muat dan cek'))+B13('miss143=!miss143;render()',miss143?L13('Show all','すべて','Semua'):L13('Missing only','みろくおん','Belum tersedia'))+'<nav>'+all.map(x=>B13('v101Pick(cast['+idx13(x.n)+'].name)',name13(x.n)+' '+x.count+'/'+x.rows.length,x===picked?'current143':'')).join('')+'</nav><h3>'+name13(picked.n)+'</h3>'+picked.rows.map((s,i)=>voice910Match(picked.n,s)?.clip?.file?(miss143?'':B13('sceneVoice143(this,'+i+')','▶ '+esc(s))):'<p>○ '+esc(s)+'</p>').join('')+'</div>'
+};
+
+const lessons15=[
+['みずを ください。','みずを','みずに','Water, please.','おみせで みずを たのむ','Minta air.','を ください','みず','water','air'],
+['えきは どこですか。','えきは','えきが','Where is the station?','えきの ばしょを きく','Tanya lokasi stasiun.','は どこですか','えき','station','stasiun'],
+['あした あいましょう。','あいましょう','あいました','Let’s meet tomorrow.','あした あう やくそく','Ajak bertemu besok.','ましょう','あした','tomorrow','besok'],
+['ここで まっても いいですか。','まっても','まったら','May I wait here?','ここで まつ きょか','Minta izin menunggu di sini.','てもいい','まつ','wait','menunggu'],
+['雨が ふりそうです。','ふりそう','ふりたい','It looks like rain.','そらを みて よそうする','Sepertinya akan hujan.','そうです','雨','rain','hujan'],
+['切符を 買って おきます。','買って','買う','I’ll buy the tickets in advance.','さきに 切符を 買う','Beli tiket lebih dulu.','ておく','切符','ticket','tiket'],
+['電車が 遅れたので、電話しました。','遅れたので','遅れるために','I called because the train was late.','電話した理由を説明する','Menelepon karena kereta terlambat.','ので','遅れる','be late','terlambat'],
+['忘れないように、メモします。','忘れないように','忘れたのに','I’ll make a note so I remember.','忘れないための工夫','Catat supaya tidak lupa.','ように','忘れる','forget','lupa'],
+['この店は予約が必要らしい。','必要らしい','必要したい','Apparently this place requires a reservation.','聞いた情報を伝える','Katanya perlu reservasi.','らしい','予約','reservation','reservasi'],
+['天候に応じて、予定を変更します。','に応じて','に反して','We will adjust the schedule according to the weather.','天候に合わせて変更する','Sesuaikan jadwal dengan cuaca.','に応じて','天候','weather conditions','kondisi cuaca'],
+['参加者に限り、資料を配布します。','に限り','に先立ち','Only participants receive materials.','配布の対象を限定する','Materi khusus peserta.','に限り','配布','distribution','pembagian'],
+['準備に追われ、昼食どころではない。','どころではない','に違いない','I’m too busy preparing to have lunch.','昼食を取る余裕がない','Terlalu sibuk untuk makan siang.','どころではない','昼食','lunch','makan siang'],
+['結果のいかんにかかわらず、報告します。','いかんにかかわらず','いかんによっては','I will report regardless of the outcome.','結果に左右されず報告する','Laporkan apa pun hasilnya.','いかんにかかわらず','結果','outcome','hasil'],
+['現場を見ずして、判断はできない。','見ずして','見たが最後','I cannot judge without seeing the site.','視察が判断の前提だ','Harus melihat lokasi sebelum menilai.','ずして','現場','site','lokasi'],
+['皆様のご協力あっての成功です。','あっての','をよそに','Success was possible only through your help.','協力が不可欠だったと感謝する','Berhasil berkat bantuan Anda.','あっての','協力','cooperation','kerja sama']
+];
+
+function book15(d){return d.academy15??={records:{},partners:{},stars:0}}
+function enter15(i=-1,peer=null){
+ const d=schedule84();if(!available12(d)||lock143(d))return;
+ const b=book15(d),base=(band1000()-1)*3;
+ if(i<0)i=[base,base+1,base+2].sort((x,y)=>(b.records[x]?.last||0)-(b.records[y]?.last||0))[0];
+ if(!Number.isInteger(i)||i<base||i>=base+3)return;
+ const roster=schedule12(d),n=roster.find(x=>x.n===peer)?.n||invite12(d)?.n||chosen;
+ const back=visit12?.back??(ui841.open==='campus12'?'choose':ui841.open);
+ visit12={back,x:44,y:83,phase:'class15',spot:1,peer:n,unit:i,step:0,raised:false,reveal:false,points:0,heard:false,wrong:false,attempts:[],order:shuffle820([0,1,2])};
+ ui841.open='campus12';ui841.hide=false;render()
+}
+function drill15(g){
+ const row=lessons15[g.unit],base=Math.floor(g.unit/3)*3,voice=(g.unit+idx13(g.peer)+6)%6;
+ const line=trails11[voice],meaning=x=>L13(x[1],x[0],x[2]);
+ const others=[base,base+1,base+2].filter(i=>i!==g.unit);
+ const meaning15=r=>L13(r[8],r[7],r[9]);
+ return [
+ [row[7],[row,...others.map(i=>lessons15[i])].map(meaning15)],
+ [row[0].replace(row[1],'＿＿＿'),[row[1],row[2],row[7]+'だった']],
+ [L13('Listen to your partner','こえを きこう','Dengarkan teman'),[line,trails11[(voice+1)%6],trails11[(voice+3)%6]].map(meaning),voice],
+ [L13(...row.slice(3,6)),[row[0],...others.map(i=>lessons15[i][0])]]
+ ][g.step]
+}
+function raise15(){const g=visit12;if(g?.phase!=='class15'||g.step>=4)return;g.raised=true;render()}
+async function hear15(b){
+ const g=visit12;if(g?.phase!=='class15'||g.step!==2)return;
+ const i=drill15(g)[2];const track=await play13(b,i);
+ if(track&&track===voice910.audio&&g===visit12&&b.isConnected&&voice910.audio&&voice910.active?.name===g.peer){
+ const ready=()=>{if(g===visit12&&g.step===2){g.heard=true;b.textContent='✓  ▶ '+L13('Replay','もういちど','Ulang')}};
+ if(!voice910.audio.paused&&voice910.audio.readyState>=3)ready();else voice910.audio.addEventListener('playing',ready,{once:true})
+ }
+}
+function reveal15(){const g=visit12;if(g?.phase==='class15'&&g.step===2){g.reveal=true;render()}}
+function reply15(i,s){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='class15'||s!==g.step||s>=4||!g.raised||g.answered||!g.order.includes(i))return;
+ if(s===2&&!g.reveal&&!g.heard){g.promptAudio=true;render();return}
+ g.answered=true;g.wrong=i!==0;g.attempts.push(g.wrong?0:g.reveal?1:2);
+ if(!g.wrong&&!g.reveal)g.points++;render()
+}
+function next15(){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='class15'||!g.answered)return;
+ Object.assign(g,{step:g.step+1,answered:false,reveal:false,raised:false,wrong:false,order:shuffle820([0,1,2])});
+ if(g.step===4){
+ const b=book15(d),r=b.records[g.unit]??={best:0};r.best=Math.max(r.best,g.points);r.last=d.day;r.review=g.attempts;
+ if(g.points>=3&&b.reward!==d.day){b.reward=d.day;b.stars++;g.star=true;d.bond=(d.bond||0)+1}
+ saveDay84()
+ }render()
+}
+function partner15(d,n){return book15(d).partners[n]??={path:[],wins:0}}
+function promise15(choice){
+ const g=visit12,d=schedule84();if(!available12(d)||g?.phase!=='class15'||g.step!==4||g.peer===chosen||![0,1].includes(choice)||!contact880(d,g.peer))return;
+ const p=partner15(d,g.peer);if(p.day===d.day||p.path.length>=3)return;
+ p.day=d.day;p.path.push(choice);if(choice===0)earn14(d,g.peer);else if(g.points>=3){p.wins++;d.tickets=(d.tickets||0)+1}
+ if(p.path.length===3){p.title=p.path.reduce((a,x)=>a+x,0)>=2?'rival':'friend';if(p.title==='friend')earn14(d,g.peer)}
+ saveDay84();render()
+}
+function chapter15(d,g){
+ const n=g.peer;if(n===chosen||!contact880(d,n))return '';
+ const p=partner15(d,n),k=p.path.length;
+ const hobby=hobbies11[n],topic=hobby?L13(...hobby):name13(n);
+ let h='<div class="journal15"><b>'+name13(n)+' · '+topic+'　'+k+'/3</b>';
+ if(p.title)return h+'<p>'+((p.title==='friend')?L13('Study partners · Your friend wants to teach the next class with you.','次も いっしょに おしえよう。','Teman belajar · Ayo mengajar bersama.'):L13('Friendly rivals · Your partner wants a rematch at the festival.','まつりで また しょうぶしよう。','Rival · Tanding lagi di festival.'))+'</p>'+B13('hub13(3,'+idx13(n)+')',L13('See friendship','ともだち','Pertemanan'))+'</div>';
+ if(p.day===d.day)return h+'<p>'+(!p.path.at(-1)?L13('You shared your notes. See you tomorrow!','ノートを ありがとう。また あした！','Terima kasih atas catatannya!'):L13('Challenge accepted. Let’s practice tomorrow.','また あした しょうぶしよう。','Besok kita tanding lagi.'))+'</p></div>';
+ return h+'<p>'+[L13(...stories110[n]),p.path[0]?L13('I practiced all night. Can you beat my score?','きのう れんしゅうしたよ。しょうぶする？','Aku sudah berlatih. Bisa kalahkan aku?'):L13('Your notes helped. Can we rehearse together?','ノート、ありがとう。いっしょに やろう。','Catatanmu membantu. Latihan bersama?'),L13('The festival is here. Share the stage or compete?','まつりだよ。いっしょに やる？ しょうぶする？','Festival tiba. Bersama atau bertanding?')][k]+'</p>'+B13('promise15(0)',L13('Team up','いっしょに','Bersama')+' ♡')+B13('promise15(1)',L13('Compete','しょうぶ','Bertanding')+' · 3/4 🎟')+'</div>'
+}
+
+function title15(){return L13('Live class','じゅぎょう','Kelas interaktif')}
+function shelf15(d,n){
+ const b=book15(d),base=3*(band1000()-1);
+ return '<div class="shelf15"><b>'+title15()+' · '+bandName1000()+'　★ '+b.stars+'</b><div>'+[base,base+1,base+2].map(i=>B13('enter15('+i+',cast['+idx13(n)+']?.name)',lessons15[i][6]+' · '+(b.records[i]?.best||0)+'/4')).join('')+'</div></div>'
+}
+function classUI15(d,g){
+ const r=lessons15[g.unit],L=L13,b=book15(d),n=g.peer;
+ const title='<small>'+title15()+'　·　'+bandName1000()+'　·　'+name13(n)+'</small>';
+ if(g.step===4)return title+'<h2>'+g.points+' / 4 '+(g.star?'★ +1　♡ +1':'')+'</h2><div class="chalk15">'+r[0]+'<small>'+L(...r.slice(3,6))+'</small></div><p>'+g.attempts.map((x,i)=>['本','文','♪','話'][i]+(x===2?' ✓':x?' ◇':' ↺')).join('　')+'</p>'+chapter15(d,g)+shelf15(d,n)+B13('hub13(0)',L('Study group','べんきょうかい','Kelompok belajar'));
+ const q=drill15(g),audio=g.step===2;
+ const label=[L('Vocabulary','ことば','Kosakata'),L('Grammar','ぶんぽう','Tata bahasa'),L('Listening','ききとり','Menyimak'),L('Conversation','かいわ','Percakapan')][g.step];
+ let h=title+'<div class="chalk15"><small>'+label+'　'+(g.step+1)+'/4　'+g.attempts.map(x=>x===2?'●':'○').join(' ')+'</small>'+q[0]+(audio?'<div>'+B13('hear15(this)','▶ '+name13(n))+(g.reveal||g.answered?'<p>'+trails11[q[2]][0]+'</p>':B13('reveal15()',L('Transcript · practice only','もじで れんしゅう','Teks · latihan')) )+'</div>':'')+'</div>';
+ if(g.answered)return h+'<p aria-live="polite"><b>'+L('Hanae Sensei','はなえ先生','Hanae Sensei')+'</b>　'+(g.wrong?L('Try this one','こちらです','Coba ini'):L('Well done!','いいですね！','Bagus!'))+'</p><p>'+q[1][0]+'</p>'+(audio?'':'<small>'+r[0]+' · '+L(...r.slice(3,6))+'</small>')+'<div>'+B13('next15()',L('Next','つぎ','Lanjut')+' →','selected125')+'</div>';
+ if(!g.raised)return h+'<p>'+L('Raise your hand to answer. Three correct answers earn a star once per day.','てを あげよう。３もん せいかいで １にち１かい ★。','Angkat tangan. Tiga jawaban benar memberi satu bintang per hari.')+'</p>'+B13('raise15()','✋ '+L('Raise hand','てを あげる','Angkat tangan'),'selected125');
+ return h+(g.promptAudio?'<p>'+L('Play the recording or open the transcript first.','まず きくか、もじを みてね。','Dengarkan atau buka teks dahulu.')+'</p>':'')+'<div class="answers15">'+g.order.map(i=>B13('reply15('+i+','+g.step+')',q[1][i])).join('')+'</div>'
+}
+const prePanel15=panel12;
+panel12=function(d,g){
+ if(g.phase==='class15')return classUI15(d,g);
+ let h=prePanel15(d,g);
+ if(g.phase==='desk13'&&g.tab===0)h+=shelf15(d,g.peer||chosen);
+ if(g.phase==='desk13'&&g.tab===3&&g.peer){
+ const p=partner15(d,g.peer);h+='<p>'+title15()+' · '+p.path.length+'/3　'+(p.title==='friend'?'♡':p.title==='rival'?'⚔':'')+'</p>'+shelf15(d,g.peer)
+ }
+ if(g.phase==='visit'&&g.spot===1)h=shelf15(d,g.peer||chosen)+h;
+ return h
+};
+const oldPortrait15=portrait14;
+portrait14=function(n,senior){
+ const i=eyes125.indexOf(n),level=band1000();
+ if(level<=1||level>=5||i<0||schedule84()?.graduated1000)return oldPortrait15(n,level===5||!!schedule84()?.graduated1000);
+ return '<div role="img" aria-label="'+name13(n)+' '+(14+level)+'" class="photo14 age15" style="background-image:url(academy15/'+Math.floor(i/4)+'.webp);background-position:'+((i%4)*100/3)+'% '+((level-2)*50)+'%"></div>'
+};
+const navBefore15=nav143;
+nav143=function(d){return navBefore15(d).replace('<nav>','<nav>'+B13('enter15()',title15()+'　★ '+book15(d).stars,'lesson15'))};
+const beforeActive15=active143,oldPaused15=paused143,oldResumeBar15=resumeBar143;
+active143=function(g){return g?.phase==='class15'?g.step<4:beforeActive15(g)};
+paused143=function(d){
+ const g=d.pause143?.game;if(g?.phase!=='class15')return oldPaused15(d);
+ return d.pause143.key===key143(d)&&active143(g)&&Number.isInteger(g.step)&&g.step>=0&&Number.isInteger(g.unit)&&Math.floor(g.unit/3)===band1000()-1&&idx13(g.peer)>=0&&Array.isArray(g.order)&&g.order.slice().sort().join()==='0,1,2'&&Array.isArray(g.attempts)?g:null
+};
+resumeBar143=function(d){
+ const g=paused143(d);return g?.phase==='class15'?'<div class="resume143">'+B13('resume143()',L13('Resume','つづき','Lanjut')+' · '+title15()+' '+(g.step+1)+'/4')+B13('discard143()',L13('Discard','やめる','Hapus'))+'</div>':oldResumeBar15(d)
+};
+const toolsBefore15=tools12;
+tools12=function(msg=''){
+ toolsBefore15(msg);if(!testing12())return;
+ document.querySelector('#devTools12 footer')?.insertAdjacentHTML('beforebegin','<details><summary>15.0 · Class and age preview</summary>'+[1,2,3,4,5].map(i=>B13('preview15('+i+')','N'+(6-i)+' · '+(14+i))).join('')+B13('preview15(0)','Live class')+'</details>')
+};
+function preview15(i){
+ if(!testing12())return;
+ const s=lab12.copy,d=s.schedule;lab12.undo=clone12(s);jumpDev12(d,d.day,2);delete d.pause143;
+ if(i)levelDev12(s,i);
+ const f=friendState851(d);f.contacts=friendNames851();f.quota=f.contacts.length;f.firstComplete=true;
+ devResume12();if(i)open14(4);else enter15()
+}
+
+// Route story autoplay and replay through the same localized narrator.
+// Suppress the legacy Japanese-only button. Japanese uses its existing clip as fallback.
+const originalStory143=storyVoice1001,originalScene143=hanaeReadScene1010;
+storyVoice1001=function(){return ''};
+hanaeReadScene1010=function(){
+ const k=hanaeReadStoryKey1010();
+ if(!k)return originalScene143();
+ const speech=app.querySelector('.story-dialogue843 .story-line');
+ const explicit=speech?.getAttribute('lang')?.split('-')[0];
+ const lang=['en','ja','id'].includes(explicit)?explicit:language;
+ const key=hanaeReadKey1010('story:'+k,lang);
+ const fallback=lang==='ja'?voice910Match('Hanae Sensei',originalStory143())?.clip:null;
+ return {scene:'story:'+k+':'+lang,key,fallback,target:'.story-dialogue843 .story-speaker843'}
+};
+const localizedRender143=render;
+let lastLanguage143=language;
+render=function(){
+ if(language!==lastLanguage143){
+  hanaeReadCancel1010();hanaeRead1010.scene='';lastLanguage143=language
+ }
+ return localizedRender143()
+};
+const old155=render;
+let preview155=false, page155=null, desk155=true, sky155=1, season155=2, hour155=3;
+function icon155(i){
+ const paths=['M2 21h28M5 19V10l11-7 11 7v9M3 11h26M10 13v6m12-6v6m-9 0v-5h6v5M16 5v4','M2 5h28v18H2zM2 5l14 11L30 5M2 23l10-10m18 10L20 13','M17 13a7 7 0 1 1 2 2L7 27l-4-4zM7 19l5 5m-2-8 4 4','M11 21V6l15-3v15M11 10l15-3M11 21a4 3 0 1 1-4-3h4M26 18a4 3 0 1 1-4-3h4','M16 26Q10 21 2 22V5Q10 4 16 9Q22 4 30 5V22Q22 21 16 26V9M5 10l7 2m-7 2 7 2m8-4 7-2m-7 6 7-2','M2 26h28M5 25V13h22v12M3 13l4-8h18l4 8M8 13v-2m6 2v-2m5 2v-2m5 2v-2M9 26v-9h5v9m4-9h6v5h-6z','M16 1v4m0 18v4M3 14h4m18 0h4M7 5l3 3m12 12 3 3M7 23l3-3M22 8l3-3M25 14a9 9 0 1 1-18 0 9 9 0 1 1 18 0M20 14a4 4 0 1 1-8 0 4 4 0 1 1 8 0'];
+ return '<svg aria-hidden="true" viewBox="0 0 32 29"><path d="'+paths[i]+'"/></svg>'
+}
+function pageTurn155(n){page155=(page155+n+Math.ceil(cast.length/6))%Math.ceil(cast.length/6);render()}
+function select155(){
+ const s=localStudent(student()),L=L13;
+ if(page155===null)page155=Math.floor(idx13(chosen)/6);
+ const cards=cast.slice(page155*6,page155*6+6).map(v=>'<button aria-pressed="'+(v.name===chosen)+'" onclick="pick(cast['+idx13(v.name)+'].name)">'+portrait(v)+'<span>'+esc(display(v))+'</span></button>').join('');
+ return '<section class="atelier155 book155"><header>'+icon155(4)+esc(t('choose'))+languagePicker()+'</header><div class="left155"><div>'+cards+'</div><nav><button onclick="pageTurn155(-1)" aria-label="Previous">‹</button>'+ (page155+1)+' / '+Math.ceil(cast.length/6)+'<button onclick="pageTurn155(1)" aria-label="Next">›</button></nav></div><div class="right155"><div class="print155">'+portrait(s)+'</div><strong>'+esc(display(s))+'</strong><i>'+esc(countryName(s.country))+' · '+esc(t('age'))+'</i><div class="bio155">'+esc(s.bio)+'<br>“'+esc(s.quote)+'”</div><button class="seal155" onclick="begin()">'+esc(getStory()?storyT('resume'):L('Begin','はじめる','Mulai'))+' →</button></div><footer><button onclick="demo155()">'+L('Preview day','体験する','Coba sehari')+' ◇</button><button onclick="classic155()">'+L('All profiles','プロフィール','Semua profil')+'</button></footer></section>'
+}
+let classicMode155=false;
+function classic155(){classicMode155=!classicMode155;page155=null;render()}
+function demo155(){
+ if(lab12.copy){tools12();return}
+ const d=createSchedule84();d.day=2;d.slot=2;
+ lab12.player=chosen;lab12.copy={offers:['Nekorin','Kirarin'],chosen:'Nekorin',hatched:true,screen:'journey',page:0,taps:3,placement:{stage:1},schedule:d};lab12.checkpoint=clone12(lab12.copy);
+ preview155=true;desk155=true;closeThen841();view='schoolDay';render()
+}
+function leave155(){voice910Stop();visit12=null;closeThen841();lab12.copy=lab12.checkpoint=lab12.undo=lab12.player=null;preview155=false;view='select';document.getElementById('devBadge12').hidden=true;render()}
+function return155(){desk155=true;closeThen841();render()}
+function day155(){desk155=false;ui841.open='activities';ui841.hide=false;render()}
+function weather155(){sky155=(sky155+1)%4;season155=(season155+1)%4;hour155=(hour155+1)%6;render()}
+function deskView155(d){
+ const L=L13,id=getStory().chosen,duo=chosen==='Febri'&&id==='Nekorin'&&band1000()===1;
+ const k=preview155?sky155:sky14(d),e=preview155?season155:seasonIndex12(d),slot=preview155?hour155:d.slot;
+ const h=[7,9,12,15,17,20][slot],w=weather14[k],tm=h.toString().padStart(2,'0')+':00';
+ const b=book15(d),a=(band1000()-1)*3,unit=[a,a+1,a+2].sort((i,j)=>(b.records[i]?.last||0)-(b.records[j]?.last||0))[0];
+ const buttons=['open12()','open14(1)','open14(0)','open14(3)'].map((fn,i)=>'<button onclick="'+fn+'">'+icon155(i)+(i?label14(tabs14[[0,1,0,3][i]]):L('Campus','がっこう','Sekolah'))+'</button>').join('');
+ const drops=Array.from({length:k===1?48:17},(_,i)=>'<b style="left:'+((i*37)%100)+'%;animation-delay:-'+i*.33+'s"></b>').join('');
+ return '<section class="atelier155 desk155 s'+e+' w'+k+' h'+slot+'"><div class="plate155 '+(duo?'':'empty155')+'"></div><div class="glass155" aria-hidden="true">'+drops+'</div>'+(duo?'':'<img class="reader155" alt="'+name13(chosen)+'" src="'+vnPortrait845(chosen,'listen')+'"><div class="pet155">'+collectionPetArt810(id,'baby')+'</div>')+'<button class="crest155" onclick="day155()">'+icon155(4)+'<span>MOJIMO<br>ACADEMY</span><small>'+name13(chosen)+'　/　'+bandName1000()+'　♡ '+(d.bond||0)+'</small></button><div class="date155"><button onclick="'+(preview155?'weather155()':"toggle841(&quot;calendar&quot;)")+'"><i style="--hour:'+h*30+'deg"></i><span>'+dayDate841(d)+'<br><big>'+tm+'</big> '+w[3]+'</span></button><button aria-label="Settings" onclick="toggle841(&quot;settings&quot;)">'+icon155(6)+'</button></div><nav><button class="post155" onclick="'+(paused143(d)?'resume143()':'enter15()')+'">'+icon155(5)+'<span>'+(paused143(d)?L('Resume','つづき','Lanjut'):title15())+'<small>'+(paused143(d)?'▶':esc(L(...lessons15[unit].slice(3,6))))+' →</small></span></button>'+buttons+'</nav><footer><button onclick="day155()">'+icon155(4)+L('School day','時間割','Jadwal')+' →</button>'+(preview155?'<button onclick="weather155()">'+label14(w)+' ↻</button><button onclick="leave155()">'+L('End preview','体験終了','Akhiri demo')+'</button>':'<button onclick="hub13()">'+L('School board','けいじばん','Papan sekolah')+'</button>')+'</footer></section>'
+}
+render=function(){
+ const out=old155();app.classList.remove('art155');
+ if(view==='select'&&!testing12()){
+ if(classicMode155){app.querySelector('.mast')?.insertAdjacentHTML('afterbegin','<button onclick="classic155()">‹ '+L13('Yearbook','アルバム','Album')+'</button>');return out}
+ const html=select155();app.classList.add('art155');app.innerHTML=html
+ }else if(view==='schoolDay'){
+ const d=schedule84();
+ if(available12(d)&&desk155&&!ui841.open&&!ui841.hide){
+ const html=deskView155(d);app.classList.add('art155');app.innerHTML=html;
+ const im=app.querySelector('.reader155');if(im&&!matchMedia('(prefers-reduced-motion: reduce)').matches)blink125(im,chosen)
+ }else if(ui841.open==='campus12'&&visit12?.phase==='class15'){
+ const room=app.querySelector('.campus12');room?.classList.add('live155');
+ if(visit12.step===4)room?.classList.add('result155')
+ }else if(available12(d)&&!visit12){
+ app.querySelector('.nav143')?.insertAdjacentHTML('afterbegin','<button class="home155" onclick="return155()">‹ Mojimo Academy</button>');
+ if(!app.querySelector('.home155'))app.querySelector('.world841')?.insertAdjacentHTML('beforeend','<button class="home155 float155" onclick="return155()">‹ Mojimo Academy</button>')
+ }
+ if(preview155&&!app.querySelector('.desk155'))app.insertAdjacentHTML('beforeend','<button class="end155" onclick="leave155()">'+L13('End preview','体験終了','Akhiri demo')+'</button>')
+ }
+ return out
+};
+</script>
+<script>
+async function launch(){
+ const status=document.getElementById('status'),retry=document.getElementById('retry');retry.hidden=true;status.textContent='Preparing the Academy…';
+ try {
+ const response=await fetch('mojimo-v9.1.i.html',{cache:'default'});if(!response.ok)throw Error('Base game unavailable');
+ let html=await response.text();const tail='<script>render();opening821.setReady();<'+'/script>';
+ if(!html.includes(tail)||!html.includes('mojimo-voice910.i.js'))throw Error('Unexpected base version');
+ html=html.replace(/9\.1\.i/g,'15.5.i').replace('src="mojimo-voice910.i.js"','src="mojimo-voice910.i.js?v=1001"').replace('</head>','<link rel="stylesheet" href="mojimo-1000.i.css"><link rel="stylesheet" href="mojimo-voice101.i.css"><style>.walk11{height:auto!important;max-height:54dvh!important;overflow:auto!important}.walk11 button{min-height:44px;white-space:normal}.walk11>div{display:flex;flex-wrap:wrap;gap:4px}.walk11>div button{flex:1 1 25%}@media(prefers-reduced-motion:no-preference){.walk11{animation:show11 .25s ease-out}@keyframes show11{from{opacity:.4;transform:translateY(6px)}}}.practice110{max-height:68dvh;overflow:auto;overscroll-behavior:contain;padding:8px 14px 24px;line-height:1.45} .practice110 input{display:block;margin:10px 0;width:97%;font-size:18px;border:1px solid #aa8757;border-radius:8px;padding:10px;background:#fffdf4;color:#283e40} .practice110 details,.practice110 button,.walk11 button,.coach110 button{min-height:44px;touch-action:manipulation} .walk11{max-height:55dvh!important;overflow:auto!important;overscroll-behavior:contain;padding-bottom:max(10px,env(safe-area-inset-bottom))!important} .walk11>div button{font-size:clamp(13px,1.85vw,18px);line-height:1.3} .coach110{margin:4px 0;padding:6px;border-inline-start:3px solid #c6955f} @media(prefers-reduced-motion:no-preference){ .walkCast110 .left844{animation:entry110 .32s ease-out} .walkCast110 .right844{animation:entry110 .35s ease-out,breath110 4.2s ease-in-out .38s infinite} .walkCast110 .right844.talking110{animation:say110 .65s ease-in-out infinite} .growth-art812 .growth-pet812,.growth-art812 .growth-baby812{animation:breath110 3.5s ease-in-out infinite} @keyframes entry110{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}} @keyframes say110{50%{translate:0 -3px;rotate:.35deg}} @keyframes breath110{50%{translate:0 -3px;scale:1.005 1.01}} } .world841:has(.campus12)>.top841,.world841:has(.campus12)>.timeline841,.world841:has(.campus12)>.walk-label841{display:none!important} .world841 .campus12{position:absolute!important;inset:0!important;z-index:380!important;overflow:hidden;pointer-events:auto!important;background:linear-gradient(#15343170,transparent 45%,#132c3880),var(--scene-bg841) center/cover no-repeat;color:#173b39;isolation:isolate} .campus12 header,.campus12 footer{position:absolute;z-index:5;display:flex;align-items:center;justify-content:space-between;left:max(2%,env(safe-area-inset-left));right:max(2%,env(safe-area-inset-right));top:2%;color:#fff8e4;text-shadow:0 2px 6px #102d31;font-size:clamp(14px,2.1vw,22px)} .campus12 footer{top:auto;bottom:1.5%;justify-content:center;pointer-events:none;background:#123b3aba;border-radius:20px;font:500 clamp(12px,1.6vw,18px) system-ui;padding:3px 8px} .campus12 button,.campus12 .paper-small841{position:static;display:inline-block;pointer-events:auto;min-height:44px;max-width:100%;border:1px solid #b39760;border-radius:11px;background:#fff8e7;color:#21514b;box-shadow:0 3px 10px #192f3826;padding:6px 11px;font:600 clamp(13px,1.6vw,18px) system-ui;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation;cursor:pointer;line-height:1.25} .campus12 button:is(:hover,:focus-visible),.campus12 button.invited12{background:#21514b;color:#fff5da} #path12{position:absolute;inset:0;touch-action:manipulation;cursor:pointer;user-select:none;pointer-events:auto;z-index:2} .stops12{position:absolute;top:23%;left:2%;right:2%;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw} .stops12 small{display:block;margin:4px 0 0;font-weight:400} .walker12{position:absolute;transform:translate(-50%,-100%);height:35%;pointer-events:none;filter:drop-shadow(1px 5px 3px #18312a55)} .walker12 img{height:100%;width:auto;object-fit:contain;transform-origin:center bottom;scale:var(--dir,1) 1} #pet12{height:14%}.walker12.stride12 img{animation:stride12 var(--pace) infinite alternate ease-in-out} @keyframes stride12{to{translate:0 -5%;rotate:2deg}} .campus12 .friend12{position:absolute;bottom:0;left:0;width:44%;height:83%;object-fit:contain;object-position:center bottom;z-index:2;pointer-events:none} .campus12 .sheet12{position:absolute;right:max(3%,env(safe-area-inset-right));width:55%;top:max(16%,55px);bottom:4%;border:1px solid #c7ad73;border-radius:18px;background:#fff7e9f7;box-shadow:0 15px 50px #15322b44;padding:clamp(12px,2vw,32px);overflow:auto;overscroll-behavior:contain;pointer-events:auto;z-index:4;line-height:1.45;font:clamp(15px,1.85vw,21px)/1.45 system-ui} .sheet12.wide12{width:70%;right:15%}.sheet12 button{margin:3px}.sheet12 h2{font:600 1.2em Georgia,serif;margin:7px 0}.sheet12 p{margin:8px 0}.sheet12 small{font-size:.87em} @media(prefers-reduced-motion:no-preference){.friend12{animation:entry110 .38s ease-out,breath110 4s infinite ease-in-out}.sheet12{animation:entry110 .22s ease-out}.pet841 img{animation:breath110 3.4s infinite ease-in-out}} #devTools12{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(760px,94vw);max-height:92dvh;overflow:auto;border:1px solid #b99558;background:#fff6e5;color:#193f3d;border-radius:16px;padding:0 16px 14px;box-shadow:0 18px 70px #102a29aa;font:15px/1.4 system-ui;text-align:left;overscroll-behavior:contain;touch-action:pan-y} #devTools12::backdrop{background:#0e2228b8}#devTools12 header,#devTools12 footer{display:flex;justify-content:space-between;align-items:center;background:#fff6e5;position:sticky;z-index:1;top:0;padding:5px 0;border-bottom:1px solid #c4ad89}#devTools12 header b{font:700 20px Georgia}#devTools12 footer{top:auto;bottom:-14px;border-top:1px solid #c4ad89;border-bottom:none;margin-top:10px}#devTools12 p{margin:9px 0}#devTools12 button,#devTools12 input,#devTools12 select,#devBadge12{font:600 15px/1.25 system-ui;border:1px solid #bbab88;background:#fffdf7;color:#1e4c49;border-radius:10px;min-height:44px;min-width:44px;padding:8px 11px;margin:3px;touch-action:manipulation;cursor:pointer}#devTools12 input,#devTools12 select{font-size:16px}#devTools12 button:hover,#devTools12 button.sel,#devTools12 footer button:last-child{background:#20534e;color:#fff}#devBadge12{position:fixed;top:max(2px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:2147483646;background:#9e3c27;color:white;box-shadow:0 2px 7px #0004;min-height:32px;padding:4px 9px}#devBadge12[hidden],#devTools12:not([open]){display:none!important} .peers125{display:flex;flex-wrap:wrap;gap:4px}.peers125 .selected125{background:#20534e;color:white}.note125{background:#fffaeb;border-left:3px solid #bc8943;padding:9px 12px;margin:8px 0;border-radius:6px}.note125 p{margin:6px 0}.note125 small{color:#465e58}.campus12 .sheet12 button{min-height:42px}@media(prefers-reduced-motion:reduce){.friend12,.walkCast110 img{animation:none!important}}.campus12 button.npc13{position:absolute;top:48%;width:15%;height:24%;min-height:44px;background:none;border:0;box-shadow:none;padding:0;animation:stroll13 9s ease-in-out infinite alternate;transform:translateX(-50%);z-index:1}.npc13 img{height:85%;display:block;margin:auto;filter:drop-shadow(0 3px 3px #18312966);animation:step13 .4s infinite alternate}.npc13 span{background:#164942ed;color:#fff6d8;padding:3px 7px;border-radius:15px;font-size:clamp(11px,1.35vw,16px)}@keyframes stroll13{0%,12%{transform:translateX(-70%)}85%,100%{transform:translateX(-30%)}}@keyframes step13{to{translate:0 -2px}}.campus12 button.bubble13{position:absolute;bottom:10%;left:50%;transform:translateX(-50%);z-index:4;max-width:90%;border-radius:22px;background:#fff9e9;color:#20534e}.tabs13{display:flex;flex-wrap:wrap;border-bottom:1px solid #ae895d66;margin:7px 0}.campus12 .selected125,.campus12 .mine13{background:#20534e;color:#fff8da}.card13{padding:10px;background:#fffdf4;border:1px solid #d4b88b;border-radius:12px;margin:8px 0}.card13 summary,.sheet12 summary{cursor:pointer;padding:8px}.row13{display:flex;justify-content:space-between;padding:6px;border-bottom:1px solid #bea37d44}.campus12 .friend12{height:calc(80% + var(--age13,0)*1%)}.campus12 .badge13{position:absolute;left:3%;bottom:4%;background:#143d39eb;color:white;padding:6px 14px;border-radius:16px;z-index:3;pointer-events:none}.campus12 .stops12{z-index:2}@media(prefers-reduced-motion:reduce){.campus12 button.npc13,.npc13 img{animation:none!important}}.campus12 .sky14{position:absolute;inset:0;overflow:hidden;pointer-events:none;background:#ffe3a610}.sky14.sky1,.sky14.sky2{background:#3458714d}.sky14.sky3{background:#c6e1f46b}.sky14.time4,.sky14.time5{box-shadow:inset 0 0 55vh #5c284892}.sky14 i{position:absolute;color:#fff9f5;animation:fall14 7s linear infinite;opacity:.7}.sky14.sky1 i{animation-duration:.85s}.sky14.sky3 i{animation-duration:5s}@keyframes fall14{from{transform:translate(0,-5vh)}to{transform:translate(-8vw,105vh)}}.room14{position:absolute;bottom:7%;left:9%;width:25%;height:40%;display:grid;place-items:end center;pointer-events:none;filter:drop-shadow(0 6px 6px #4d240f42)}.room14 img,.room14>*{width:100%;height:100%;object-fit:contain;max-height:39vh}.deco14{position:absolute;font:9vh system-ui;bottom:23%;left:2%;filter:drop-shadow(0 4px 3px #4322)}.d141{left:27%;bottom:57%;font-size:7vh}.d142{left:32%;bottom:28%;font-size:13vh}.photo14{width:100%;max-width:160px;aspect-ratio:1;object-fit:contain;background-size:201% 201%;border:3px solid #fffdf9;border-radius:9px;box-shadow:0 3px 9px #5e330f33}.grid14{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}.campus12 .sheet12 .mine13{padding:8px;border-radius:8px}.campus12 .sheet12 button{min-height:44px}.campus12 .sheet12{scrollbar-gutter:stable;padding-bottom:max(16px,env(safe-area-inset-bottom))}.campus12 .row13{align-items:center;flex-wrap:wrap}@media(max-height:460px){.campus12 header strong{font-size:12px}.campus12 .sheet12{top:56px;bottom:2%;padding:9px}.campus12 .tabs13 button{font-size:13px;padding:4px 7px}.campus12 .sheet12.wide12{width:86%;right:7%}}@media(prefers-reduced-motion:reduce){.sky14 i{animation:none;top:17%}}.nav143{margin:6px 0 12px;padding:10px 12px;border:1px solid #c7ac76;border-radius:16px;background:linear-gradient(120deg,#173f3b,#286059);color:#fff6df;box-shadow:0 4px 12px #152e281e}.nav143>div,.resume143{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:7px;font:600 clamp(12px,1.5vw,16px) system-ui}.nav143 nav,.voices143 nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:5px}.nav143 .paper-small841,.voices143 .paper-small841,.compact143 summary{position:static;white-space:normal;cursor:pointer;min-height:44px;line-height:1.25;max-width:100%;touch-action:manipulation;padding:6px 8px;font:600 clamp(13px,1.45vw,17px) system-ui}.nav143 nav button,.voices143 nav button{background:#fffaee;color:#204944;border-radius:10px;border:1px solid #dbc394;margin:0}.nav143 button:active,.nav143 button:hover,.voices143 button.current143,.campus12 header button.current143{background:#e4bc77;color:#233930}.compact143 summary{display:list-item;padding:12px 5px}.voices143 nav{max-height:27vh;overflow:auto;margin:9px 0}.voices143>button{margin:3px}.campus12 header{gap:5px;overflow-x:auto;scrollbar-width:thin}.campus12 header button{flex-shrink:0}.campus12 button:focus-visible,.nav143 button:focus-visible,.voices143 button:focus-visible{outline:3px solid #df9130;outline-offset:-3px}.campus12 .sheet12{touch-action:pan-y}.campus12 .tabs13{position:sticky;top:0;z-index:1;background:#fff8ea;padding-bottom:4px}.campus12 .sheet12 .tabs13 button{flex:1 0 auto}.campus12 .sheet12 button{overflow-wrap:anywhere}@media(max-height:500px){.campus12 .tabs13{position:static}.campus12 header button{padding:4px 7px;font-size:13px}.nav143 nav{grid-template-columns:repeat(4,minmax(0,1fr))}.nav143{padding:7px}.nav143 nav button{padding:4px}}.photo14.age15{background-size:401% 301%;box-sizing:border-box;aspect-ratio:1}.chalk15{margin:12px 0;padding:clamp(12px,2vw,26px);border:5px solid #9b6c42;border-radius:9px;box-shadow:inset 0 0 22px #001c2466,0 4px 10px #5a361b30;background:linear-gradient(135deg,#204a43,#173a36);font:600 clamp(18px,2.1vw,29px)/1.5 Georgia,serif;color:#fffbe6}.chalk15 small{display:block;color:#f7d995;font:600 clamp(13px,1.3vw,17px)/1.5 system-ui;margin:5px 0}.answers15{display:grid;gap:3px}.answers15 button{text-align:left}.journal15,.shelf15{padding:10px 12px;background:#fffdf3;border:1px solid #c9ab73;border-radius:12px;margin:10px 0}.nav143 nav .lesson15{background:#ffdea2;grid-column:span 2}.grid14>div{content-visibility:auto;contain-intrinsic-size:auto 150px}.campus12 .friend12{transform-origin:50% 95%}.campus12 .friend12.speak15{animation:say110 .65s infinite ease-in-out}.campus12 .friend12.yes15{animation:nod15 .45s ease-out,breath110 4s .45s infinite}.campus12 .friend12.no15{animation:tilt15 .55s ease-out,breath110 4s .55s infinite}@keyframes nod15{45%{translate:0 1.2%;rotate:1.3deg}}@keyframes tilt15{40%{rotate:-2deg}75%{rotate:1deg}}@media(prefers-reduced-motion:reduce){.campus12 .friend12,.npc13 img,.walker12 img{animation:none!important}}:root{--folio:#132322;--gilt:#d4b278;--ivory:#fff1d1;--leaf:linear-gradient(115deg,#fff6dfFA,#ead7b4FA);--glass:linear-gradient(110deg,#102222f5,#1c2b29e8);--type:Georgia,"Yu Mincho","Noto Serif JP",serif} body{background:#0d1819;color-scheme:dark} body :is(h1,h2,h3,.brand,.paper-head,.overlay-title841,.student strong,.story-speaker843,.day-kicker,.paper-tab841,.time841,.story-line,.motion-button844,.paper-small841,.activity-ribbon841 strong,.campus12 button,.story-primary,.motion-primary844){font-family:var(--type)!important;letter-spacing:.022em} body :is(.mast,.details,.story-panel,.daily-vn-dialogue844,.motion-dialogue844,.chalk15,.story-speaker843,.vn-name842,.paper-tab841,.paper-icon841,.motion-button844,.story-chapter843,.time841.active841,.primary,.story-primary,.paper-confirm,.motion-primary844,.day-primary,.loading){background:var(--glass)!important;color:var(--ivory)!important;border:1px solid var(--gilt)!important;border-radius:2px!important;box-shadow:0 4px 14px #07171352,inset 0 0 0 3px #172522,inset 0 0 0 4px #ceab6755!important} body :is(.student,.motion-choice844,.paper-option,.card13,.journal15,.shelf15,.note125,.contact841,.activity-ribbon841,.paper-small841,.lang-pick,.secondary,.grid14>div){border-radius:2px!important;border-color:#b69761!important} body :is(.student.selected,.motion-choice844.active844){outline:2px solid #edc17a;outline-offset:-3px;filter:brightness(1.08)} body :is(.exam-sheet,.story-dialogue843,.motion-select-panel844,.vn-dialogue842,.campus12 .sheet12,.overlay841:not(.vn841,.choose841,.handset841,.memory880841,.activity841),.activity-ribbon841){background:var(--leaf)!important;border:1px solid #b79760!important;border-radius:2px!important;box-shadow:0 9px 28px #07191b59,inset 0 0 0 4px #f8ecd0,inset 0 0 0 5px #ae894f80!important;color:#34291e!important} body .story-dialogue843 .story-line{font-family:var(--type);color:#30271d} body .story-speaker843:before{content:"✧ ";color:var(--gilt)} body .campus12 header{background:var(--glass);border-block:1px solid #cbab72a8;padding:3px 6px} body .campus12 header button:not(.current143){background:transparent;color:var(--ivory);border:0;border-bottom:1px solid #c4a36b} body .campus12 .tabs13{background:#eedfc2;border-bottom:1px solid #af8956} body .campus12 .tabs13 .sel,body .campus12 header button.current143{background:#ebd2a2;color:#1d302d} body .nav143{border-radius:1px;background:var(--glass);border:1px solid #c3a168;color:var(--ivory);padding:clamp(7px,1cqw,17px);box-shadow:0 8px 22px #08171b55,inset 0 0 0 4px #132120,inset 0 0 0 5px #d8b57944;flex:none} body .nav143>div{font-family:var(--type);color:#efd3a1;letter-spacing:.04em} body .nav143 nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px} body .nav143 nav button{background:transparent;color:#fff1d0;text-align:left;border:0;border-bottom:1px solid #c7a56f70;border-radius:0;box-shadow:none;font-weight:400;font-size:clamp(14px,1.42cqw,23px);overflow-wrap:anywhere;line-height:1.2;padding:6px;min-height:42px} body .nav143 nav button:not(.lesson15):before{content:"◇";color:#dfbd83;margin-right:.55em} body .nav143 nav button.lesson15{grid-column:1/-1;background:linear-gradient(107deg,#e2c699,#fff1d2 55%,#e6cca0);color:#392d20;border:3px double #967348!important;text-align:center;min-height:clamp(54px,6cqw,105px);font-size:clamp(18px,2cqw,32px);font-style:italic;letter-spacing:.055em;text-transform:uppercase;margin:5px 0;transform:rotate(-1deg)} body .nav143 .lesson15:before{content:"✉";display:inline-block;margin-right:.65em;transform:rotate(-10deg);color:#8a4934} body .nav143 nav button:hover{background-color:#9c875744;color:white} body .nav143 nav button.lesson15:hover{color:#702e16;filter:brightness(1.06)} body :is(button,select,summary):focus-visible{outline:3px solid #f6a647!important;outline-offset:-3px} @media(orientation:landscape){ body .world841 .overlay841.choose841:has(.nav143){left:auto!important;right:1.8%!important;width:39%!important;top:13%;bottom:14%} body .choose841:has(.nav143) .overlay-body841{display:block;overflow-y:auto;padding:5px;scrollbar-color:#c7a569 #16262699} body .choose841 .nav143>div:first-child{padding-right:max(32px,3cqw)} body .world841:has(.choose841 .nav143) .player841:not(.walk841){left:35%!important} body .world841:has(.choose841 .nav143) .pet841:not(.walk841){left:52%!important} body .world841:has(.choose841 .nav143):before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#30180922,transparent 42%,#1122238c)} } @media(max-height:520px) and (orientation:landscape){body .world841 .overlay841.choose841:has(.nav143){width:44%!important}body .nav143 nav button{min-height:37px;padding:4px;font-size:14px}body .nav143 nav button.lesson15{min-height:43px;margin:2px 0}} @media(prefers-reduced-motion:no-preference){body .nav143,body .campus12 .sheet12{animation:folioIn .32s ease-out} @keyframes folioIn{from{opacity:.3;translate:0 5px}to{opacity:1;translate:0 0}}} body :is(.paper-tab841,.paper-icon841,.time841.active841,.story-chapter843) :is(b,small,i,strong,span:not(.phone-badge841)){color:var(--ivory)!important} body .mast{padding:.6cqw 1cqw} body .nav143 nav button:focus-visible{outline-offset:-3px} body .nav143 nav button.lesson15{background-color:#f1dfba} body .nav143 nav button.lesson15:active{transform:rotate(0deg)} body .nav143 nav button:active{filter:brightness(1.12)} body .campus12 .sheet12 :is(h2,h3),body .overlay-title841{font-variant:small-caps} #app.art155,#app:has(.live155){width:min(100vw,177.77dvh)!important;height:min(56.25vw,100dvh)!important;padding:0!important;gap:0;border:0} .atelier155{position:absolute;inset:0;color:#ffebbe;font:2cqw Georgia,serif;isolation:isolate;overflow:hidden;background:#18251f} .atelier155 button,.home155,.end155{font:inherit;color:inherit;background:none;border:0;padding:0;display:flex;align-items:center;justify-content:center;gap:1cqw;cursor:pointer} .atelier155 svg{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;width:4.5cqw;height:4.4cqw;flex:none} .atelier155 button:hover{filter:brightness(1.18);text-shadow:0 0 10px #ffde9194} .atelier155 button:active{scale:.97} .plate155,.book155:before,#app .campus12.live155{background-image:url(academy155.webp)!important;background-size:200.6% 200.9%!important;background-position:0 0!important;background-repeat:no-repeat!important} .plate155,.book155:before,.desk155:after{content:"";position:absolute;inset:0;z-index:-4;pointer-events:none} .plate155.empty155{background-position:100% 0!important} .desk155:after{z-index:-1;background:linear-gradient(90deg,transparent 60%,#0e2121a8 78%,#0e1b1ce6),radial-gradient(ellipse 26% 24% at 5% 3%,#071817ef,transparent),linear-gradient(0deg,#120e0e7a,transparent 20%)} .book155:before{background-position:100% 100%!important} .book155 header{position:absolute;inset:0 0 auto;height:10%;display:flex;align-items:center;justify-content:center;gap:1cqw;background:#121d1af2;border-bottom:1px solid #d4b16e;font-size:2.55cqw;letter-spacing:.04em} .book155 header svg{width:3.2cqw} .book155 select{position:absolute;right:2%;font:1.5cqw Georgia;color:#ffeac4;background:#142322;padding:.5cqw;max-width:20%} .left155,.right155{position:absolute;top:14%;bottom:12%;left:13.2%;width:34%;display:flex;align-items:center;flex-direction:column;color:#422916} .left155>div{width:100%;height:89%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:1.2cqw .75cqw} .left155>div button{display:block;position:relative;border:3px double #946c3d;box-shadow:0 .2cqw .5cqw #53371761;background:#ccb58a;overflow:hidden} .left155>div button[aria-pressed=true]{outline:.28cqw solid #ffd679;box-shadow:0 0 1cqw #c47004} .left155 span{position:absolute;bottom:0;left:0;right:0;background:#15201edb;font-size:1.45cqw;padding:.3cqw 0;color:#fff0cb} .left155 nav{display:flex;align-items:center;justify-content:space-between;width:85%;height:11%;font-size:1.5cqw} .left155 nav button{font-size:3.5cqw;width:7cqw;height:4cqw} .right155{left:53%;gap:.4cqw} .print155{width:57%;height:48%;border:4px double #92643b;box-shadow:0 .5cqw 1cqw #693d2245;rotate:1deg;flex:none} .right155 strong{font:italic 3.1cqw/1 Georgia} .right155 i{font-size:1.45cqw} .bio155{font:1.4cqw/1.25 Georgia;overflow:auto;text-align:center;flex:1;scrollbar-width:thin} .atelier155 footer{display:flex;position:absolute;left:1.5%;bottom:2%;gap:.6cqw} .book155 footer{left:0;right:0;bottom:0;justify-content:center} .atelier155 footer button,.atelier155 .seal155,.home155,.end155{color:#ffeac2;background:#122322ef;border:1px solid #c8a16b;border-radius:.3cqw;padding:.65cqw 1.6cqw;font:1.52cqw Georgia;min-height:3.8cqw} .atelier155 footer svg{width:2.5cqw;height:2.5cqw} .atelier155 .seal155{font-size:1.85cqw;min-width:18cqw;box-shadow:inset 0 0 0 2px #312419,inset 0 0 0 3px #bf965c} .desk155 .crest155{position:absolute;left:2%;top:2%;text-align:left;font-size:2.35cqw;letter-spacing:.1em;line-height:.96;text-shadow:0 1px 4px #000} .crest155 svg{width:6cqw;height:6cqw;border:3px double;border-radius:50%;padding:.7cqw} .crest155 small{position:absolute;top:112%;left:0;white-space:nowrap;font:italic 1.35cqw Georgia;letter-spacing:.04em;border-block:1px solid #edd49894;background:#18181199;padding:.35cqw 1cqw} .date155{position:absolute;right:1.8%;top:1.8%;display:flex;align-items:center;text-transform:uppercase;font-size:1.45cqw;gap:1.4cqw} .date155 big{font-size:2.5cqw;letter-spacing:.1em} .date155 svg{width:3.5cqw} .date155 i{width:5.7cqw;height:5.7cqw;border-radius:50%;border:.4cqw double #634626;background:radial-gradient(circle,#f6ddb2 54%,transparent 55%),repeating-conic-gradient(#49311c 0deg 2deg,#dab984 2deg 30deg);position:relative;box-shadow:0 .2cqw .5cqw #0009} .date155 i:before,.date155 i:after{position:absolute;content:"";width:2px;background:#36291e;bottom:50%;left:50%;height:40%;transform-origin:bottom} .date155 i:after{height:28%;rotate:var(--hour)} .desk155 nav{position:absolute;right:3%;top:16.5%;width:25%;bottom:10%;display:flex;flex-direction:column} .desk155 nav button{flex:1;width:94%;border-bottom:1px solid #c4a66f9e;justify-content:flex-start;font-size:2.35cqw;gap:2cqw;padding-left:1.6cqw;text-align:left} .desk155 nav button:not(.post155):hover{background:linear-gradient(90deg,#d6b57e33,transparent)} .desk155 nav .post155{flex:0 0 34%;width:115%;margin:0 0 1.5cqw -14%;background:linear-gradient(120deg,#d4b286,#fff1ce 55%,#e9c99e);color:#3c2719;border:4px double #997752;box-shadow:0 .5cqw 1cqw #0007,inset 0 0 1.2cqw #ab7948;rotate:-6deg;gap:1.1cqw;position:relative;padding:1cqw} .post155:after{content:"";position:absolute;top:-8%;left:12%;width:18%;height:10%;background:linear-gradient(#7f5527,#f9d182,#96662e);border:1px solid #7d582d;box-shadow:0 2px 3px #54270670} .post155 svg{width:9cqw;height:8cqw;stroke-width:.65;color:#7c5437} .post155 span{font:italic 2.85cqw/1 Georgia;text-transform:uppercase;overflow-wrap:anywhere} .post155 small{display:block;border-top:1px solid;padding-top:.4cqw;margin-top:.45cqw;font:italic 1.4cqw/1.15 Georgia;text-transform:none} .reader155,.pet155{position:absolute;bottom:8%;left:6%;width:42%;height:77%;object-fit:contain;object-position:bottom;transform-origin:bottom;filter:drop-shadow(0 5px 8px #25160966);z-index:-2} .pet155{bottom:15%;left:43%;width:18%;height:30%;display:grid;place-items:end center} .pet155>*{width:100%;height:100%;object-fit:contain;max-height:17cqw} .glass155{position:absolute;inset:0 26% 36% 37%;overflow:hidden;z-index:-3;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 32%,#000 80%,transparent)} .glass155 b{position:absolute;top:-10%;width:.35cqw;height:.35cqw;border-radius:80% 0;background:#f9d58c;opacity:.65;animation:drift155 6s linear infinite} .s0 .glass155 b{background:#ffbdc8}.s2 .glass155 b{background:#f09944;width:.7cqw} .w1 .glass155 b{width:1px;height:2cqw;background:#eefaff8a;animation-duration:.85s} .w3 .glass155 b{background:white;border-radius:50%} .s0 .plate155{--tint:hue-rotate(-12deg)}.s2 .plate155{--tint:saturate(1.22)}.s3 .plate155{--tint:saturate(.67)} .h0 .plate155{--light:brightness(1.1)}.h4 .plate155{--light:sepia(.35) brightness(.87)}.h5 .plate155{--light:brightness(.58) contrast(1.12)} .w2 .plate155,.w3 .plate155{--air:saturate(.7) brightness(.9)} .plate155{filter:var(--light,brightness(1)) var(--tint,brightness(1)) var(--air,brightness(1))} #app .campus12.live155{background-position:0 100%!important} #app .live155 header{top:1%;background:linear-gradient(90deg,#10201ee6,#10201eb5);padding:.3cqw .75cqw} #app .live155 .friend12{width:20%;height:35%;left:17%;bottom:0;object-fit:contain;object-position:bottom} #app .live155 .badge13{display:none} #app .live155 .sheet12{top:14%;right:6%;bottom:10%;width:55%;background:linear-gradient(120deg,#162f29f7,#142622f7)!important;color:#ffedc8!important;border:3px double #bf985c!important;box-shadow:0 .6cqw 2cqw #1a110ca1!important;font:1.65cqw/1.3 Georgia;padding:1.4cqw 2cqw;overflow:auto} #app .live155 .chalk15{border:0!important;background:none!important;box-shadow:none!important;font-size:2.7cqw;padding:.4cqw 0} #app .live155 .sheet12 :is(p,h2,small){color:#ffedc8;font-family:Georgia,serif;margin:.6cqw 0} #app .live155 .sheet12 button{background:#f6e2bb;color:#2b2219;min-height:4cqw;font:1.67cqw/1.22 Georgia;padding:.65cqw 1.3cqw} #app .live155 .sheet12 .selected125{background:#ecd199;color:#33230d} #app .live155 .shelf15,#app .live155 .journal15{background:#263c32} .end155,.float155{position:absolute;z-index:450;left:1%;bottom:.4%;font-size:1.2cqw;min-height:2.8cqw} .float155{bottom:14%;font-size:1.5cqw} .home155{margin:0 0 .6cqw} @keyframes drift155{to{translate:-5cqw 46cqw;rotate:25deg}} @keyframes turn155{from{opacity:.45;transform:perspective(80cqw) rotateY(-14deg)}} @keyframes rise155{from{opacity:.1;translate:0 1cqw}} @keyframes inhale155{50%{translate:0 -.34cqw}} @media(prefers-reduced-motion:no-preference){.left155>div,.print155{animation:turn155 .38s ease-out;transform-origin:right}.desk155 nav,.live155 .answers15,.post155{animation:rise155 .4s ease-out}.reader155,.pet155{animation:inhale155 4.3s ease-in-out infinite}.pet155{animation-delay:-1.6s}.atelier155 button{transition:scale .16s,filter .25s}} @media(prefers-reduced-motion:reduce){.glass155{display:none}} </style></head>').replace(tail,'<script>'+document.getElementById('study11').textContent+'<'+'/script><script src="hanae-read-10.i.js?v=1012"><'+'/script><script src="voices15.i.js"><'+'/script>'+'<script>'+document.getElementById('stories11').textContent+'<'+'/script>'+tail);
+ document.open();document.write(html);document.close();
+ }catch(e){status.textContent='The game could not finish loading. Check your connection and retry.';retry.hidden=false;console.error(e)}
+}
+launch();
+</script></body></html>
+
