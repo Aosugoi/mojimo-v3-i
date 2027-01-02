@@ -2062,7 +2062,7 @@ function tidyPrefs17(body){
  const grid=document.createElement('div');grid.className='prefs17';
  const groups=keys.map((key,i)=>{
  const part=document.createElement('details');part.name='prefs17';part.open=key===(ui841.pref17||'display');
- const title=document.createElement('summary');title.textContent=labels[i];part.append(title);
+ const title=document.createElement('summary');title.innerHTML=labels[i];part.append(title);
  part.ontoggle=()=>{if(part.open&&part.isConnected){ui841.pref17=key;for(const other of groups)if(other!==part)other.open=false}};
  grid.append(part);return part
  });
