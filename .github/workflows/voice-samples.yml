@@ -53,7 +53,7 @@ jobs:
           mkdir -p samples
           for f in out/*.wav; do ffmpeg -loglevel error -y -i "$f" -af loudnorm=I=-16:TP=-1.5 -ar 44100 -b:a 96k "samples/$(basename "${f%.wav}").mp3"; done
           for f in $(find refs -name '*.wav'); do ffmpeg -loglevel error -y -i "$f" -b:a 96k "samples/$(basename "${f%.wav}").mp3"; done
-          cp out/report.json samples/ || true
+          cp out/report-7.json samples/ || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add samples && git commit -qm "Add voice samples" && git push
