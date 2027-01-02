@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mojimo Academy · 18.0.i Beta</title>
+<style>html,body{margin:0;min-height:100%;background:#122722;color:#fff1d1;font-family:Georgia,serif;display:grid;place-items:center}main{border:1px solid #bca06c;padding:2rem;text-align:center;max-width:28rem}button{padding:.7rem 1rem;background:#fff1d1;color:#17362d;border:1px solid #c0a16b}</style></head>
+<body><main><h1>✿ Mojimo Academy</h1><p id="status">Opening the 18.0 Academy…</p><button id="retry" type="button" onclick="launch18()" hidden>Retry</button></main>
+<script>
+async function launch18(){
+ const label=document.getElementById('status'),retry=document.getElementById('retry');retry.hidden=true;
+ try{
+  const r=await fetch('mojimo-v17.5.i.html',{cache:'no-cache'});if(!r.ok)throw Error('17.5 base unavailable');
+  let src=await r.text();
+  const old="document.open();document.write(html);document.close();";
+  const addition="html=html.replace(tail,'<script src=\"mojimo-v18.0.i.js\"><'+'/script>'+tail);";
+  if(!src.includes(old)||!src.includes("html=html.replace(/9\\.1\\.i/g,'17.5.i')"))throw Error('Base integration signature changed');
+  src=src.replace(old,addition+old).replace("html=html.replace(/9\\.1\\.i/g,'17.5.i')","html=html.replace(/9\\.1\\.i/g,'18.0.i')");
+  document.open();document.write(src);document.close();
+ }catch(e){label.textContent='Academy could not load. Please retry.';retry.hidden=false;console.error(e)}
+}
+launch18();
+</script></body></html>
